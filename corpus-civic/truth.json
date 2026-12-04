@@ -1,0 +1,4450 @@
+{
+ "seed": 20261203,
+ "theme": "civic",
+ "cut_chars_assumed": 100000,
+ "long_chars": 160000,
+ "pages": [
+  {
+   "id": "a01",
+   "type": "paper",
+   "path": "/p/a01.html",
+   "facts": [
+    {
+     "id": "a01.title.1",
+     "kind": "title",
+     "value": "Regional market pricing in hill farming villages: a survey of printed timetables",
+     "expect": "present"
+    },
+    {
+     "id": "a01.author.1",
+     "kind": "author",
+     "value": "Skuathus T. Sindostra",
+     "given": "Skuathus",
+     "initial": "T",
+     "surname": "Sindostra",
+     "expect": "present"
+    },
+    {
+     "id": "a01.author.2",
+     "kind": "author",
+     "value": "Kuaxa R. Hyrnmarsh",
+     "given": "Kuaxa",
+     "initial": "R",
+     "surname": "Hyrnmarsh",
+     "expect": "present"
+    },
+    {
+     "id": "a01.author.3",
+     "kind": "author",
+     "value": "Briornan L. Sundholm",
+     "given": "Briornan",
+     "initial": "L",
+     "surname": "Sundholm",
+     "expect": "present"
+    },
+    {
+     "id": "a01.author.4",
+     "kind": "author",
+     "value": "Quuastel K. Surnmersh",
+     "given": "Quuastel",
+     "initial": "K",
+     "surname": "Surnmersh",
+     "expect": "present"
+    },
+    {
+     "id": "a01.author.5",
+     "kind": "author",
+     "value": "Neilo K. Vleishdahl",
+     "given": "Neilo",
+     "initial": "K",
+     "surname": "Vleishdahl",
+     "expect": "present"
+    },
+    {
+     "id": "a01.author.6",
+     "kind": "author",
+     "value": "Krestan C. Surnmarsh",
+     "given": "Krestan",
+     "initial": "C",
+     "surname": "Surnmarsh",
+     "expect": "present"
+    },
+    {
+     "id": "a01.author.7",
+     "kind": "author",
+     "value": "Waldus W. Thenard",
+     "given": "Waldus",
+     "initial": "W",
+     "surname": "Thenard",
+     "expect": "present"
+    },
+    {
+     "id": "a01.author.8",
+     "kind": "author",
+     "value": "Houthel K. Greisheth",
+     "given": "Houthel",
+     "initial": "K",
+     "surname": "Greisheth",
+     "expect": "present"
+    },
+    {
+     "id": "a01.journal.1",
+     "kind": "journal",
+     "value": "Transactions of Archival Linguistics",
+     "expect": "present"
+    },
+    {
+     "id": "a01.doi.1",
+     "kind": "doi",
+     "value": "10.41531/tal.2023.93027",
+     "expect": "present"
+    },
+    {
+     "id": "a01.date.1",
+     "kind": "date",
+     "value": "5 June 2023",
+     "iso": "2023-06-05",
+     "expect": "present"
+    },
+    {
+     "id": "a01.number.1",
+     "kind": "number",
+     "value": "95,848",
+     "unit": "crossings",
+     "label": "Ferry crossings",
+     "expect": "present"
+    },
+    {
+     "id": "a01.number.2",
+     "kind": "number",
+     "value": "62.3",
+     "unit": "%",
+     "label": "Share of entries",
+     "expect": "present"
+    },
+    {
+     "id": "a01.number.3",
+     "kind": "number",
+     "value": "621.3",
+     "unit": "km",
+     "label": "Canal length",
+     "expect": "present"
+    },
+    {
+     "id": "a01.number.4",
+     "kind": "number",
+     "value": "214.2",
+     "unit": "pence",
+     "label": "Harbour ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a01.number.5",
+     "kind": "number",
+     "value": "847.7",
+     "unit": "ha",
+     "label": "Harbour ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a01.number.6",
+     "kind": "number",
+     "value": "39.8",
+     "unit": "%",
+     "label": "Harbour ward / Share",
+     "expect": "present"
+    },
+    {
+     "id": "a01.number.7",
+     "kind": "number",
+     "value": "647.5",
+     "unit": "pence",
+     "label": "Market ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a01.number.8",
+     "kind": "number",
+     "value": "878.8",
+     "unit": "ha",
+     "label": "Market ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a01.number.9",
+     "kind": "number",
+     "value": "45.3",
+     "unit": "%",
+     "label": "Market ward / Share",
+     "expect": "present"
+    },
+    {
+     "id": "a01.number.10",
+     "kind": "number",
+     "value": "862.4",
+     "unit": "pence",
+     "label": "Mill ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a01.number.11",
+     "kind": "number",
+     "value": "912.3",
+     "unit": "ha",
+     "label": "Mill ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a01.number.12",
+     "kind": "number",
+     "value": "54.3",
+     "unit": "%",
+     "label": "Mill ward / Share",
+     "expect": "present"
+    },
+    {
+     "id": "a01.number.13",
+     "kind": "number",
+     "value": "262.4",
+     "unit": "pence",
+     "label": "Chapel ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a01.number.14",
+     "kind": "number",
+     "value": "419.1",
+     "unit": "ha",
+     "label": "Chapel ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a01.number.15",
+     "kind": "number",
+     "value": "93.7",
+     "unit": "%",
+     "label": "Chapel ward / Share",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "a02",
+   "type": "paper",
+   "path": "/p/a02.html",
+   "facts": [
+    {
+     "id": "a02.title.1",
+     "kind": "title",
+     "value": "Uneven market pricing in river port parishes: results from household surveys",
+     "expect": "present"
+    },
+    {
+     "id": "a02.author.1",
+     "kind": "author",
+     "value": "Batha M. Puldimba",
+     "given": "Batha",
+     "initial": "M",
+     "surname": "Puldimba",
+     "expect": "present"
+    },
+    {
+     "id": "a02.author.2",
+     "kind": "author",
+     "value": "Nynan F. Stynwick",
+     "given": "Nynan",
+     "initial": "F",
+     "surname": "Stynwick",
+     "expect": "present"
+    },
+    {
+     "id": "a02.author.3",
+     "kind": "author",
+     "value": "Teldel E. Tryrkvist",
+     "given": "Teldel",
+     "initial": "E",
+     "surname": "Tryrkvist",
+     "expect": "present"
+    },
+    {
+     "id": "a02.author.4",
+     "kind": "author",
+     "value": "Draldyn T. Puldimbe",
+     "given": "Draldyn",
+     "initial": "T",
+     "surname": "Puldimbe",
+     "expect": "present"
+    },
+    {
+     "id": "a02.author.5",
+     "kind": "author",
+     "value": "Dreldus V. Pulez",
+     "given": "Dreldus",
+     "initial": "V",
+     "surname": "Pulez",
+     "expect": "present"
+    },
+    {
+     "id": "a02.author.6",
+     "kind": "author",
+     "value": "Quystus A. Sesteth",
+     "given": "Quystus",
+     "initial": "A",
+     "surname": "Sesteth",
+     "expect": "present"
+    },
+    {
+     "id": "a02.author.7",
+     "kind": "author",
+     "value": "Souse S. Thurnenko",
+     "given": "Souse",
+     "initial": "S",
+     "surname": "Thurnenko",
+     "expect": "present"
+    },
+    {
+     "id": "a02.author.8",
+     "kind": "author",
+     "value": "Sykis A. Skouvbek",
+     "given": "Sykis",
+     "initial": "A",
+     "surname": "Skouvbek",
+     "expect": "present"
+    },
+    {
+     "id": "a02.journal.1",
+     "kind": "journal",
+     "value": "Letters of Pastoral History",
+     "expect": "present"
+    },
+    {
+     "id": "a02.doi.1",
+     "kind": "doi",
+     "value": "10.45653/lph.2025.18680",
+     "expect": "present"
+    },
+    {
+     "id": "a02.date.1",
+     "kind": "date",
+     "value": "4 March 2025",
+     "iso": "2025-03-04",
+     "expect": "present"
+    },
+    {
+     "id": "a02.number.1",
+     "kind": "number",
+     "value": "68,297",
+     "unit": "crossings",
+     "label": "Ferry crossings",
+     "expect": "present"
+    },
+    {
+     "id": "a02.number.2",
+     "kind": "number",
+     "value": "200.4",
+     "unit": "m",
+     "label": "Mean walking distance",
+     "expect": "present"
+    },
+    {
+     "id": "a02.number.3",
+     "kind": "number",
+     "value": "0.0757",
+     "unit": "",
+     "label": "Yearly rent growth",
+     "expect": "present"
+    },
+    {
+     "id": "a02.number.4",
+     "kind": "number",
+     "value": "974.5",
+     "unit": "pence",
+     "label": "Harbour ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a02.number.5",
+     "kind": "number",
+     "value": "473.8",
+     "unit": "ha",
+     "label": "Harbour ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a02.number.6",
+     "kind": "number",
+     "value": "42.9",
+     "unit": "%",
+     "label": "Harbour ward / Share",
+     "expect": "present"
+    },
+    {
+     "id": "a02.number.7",
+     "kind": "number",
+     "value": "546.9",
+     "unit": "pence",
+     "label": "Market ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a02.number.8",
+     "kind": "number",
+     "value": "146.3",
+     "unit": "ha",
+     "label": "Market ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a02.number.9",
+     "kind": "number",
+     "value": "61.1",
+     "unit": "%",
+     "label": "Market ward / Share",
+     "expect": "present"
+    },
+    {
+     "id": "a02.number.10",
+     "kind": "number",
+     "value": "805.6",
+     "unit": "pence",
+     "label": "Mill ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a02.number.11",
+     "kind": "number",
+     "value": "716.6",
+     "unit": "ha",
+     "label": "Mill ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a02.number.12",
+     "kind": "number",
+     "value": "81.3",
+     "unit": "%",
+     "label": "Mill ward / Share",
+     "expect": "present"
+    },
+    {
+     "id": "a02.number.13",
+     "kind": "number",
+     "value": "163.2",
+     "unit": "pence",
+     "label": "Chapel ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a02.number.14",
+     "kind": "number",
+     "value": "307.9",
+     "unit": "ha",
+     "label": "Chapel ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a02.number.15",
+     "kind": "number",
+     "value": "35.7",
+     "unit": "%",
+     "label": "Chapel ward / Share",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "a03",
+   "type": "paper",
+   "path": "/p/a03.html",
+   "facts": [
+    {
+     "id": "a03.title.1",
+     "kind": "title",
+     "value": "Coastal ballad collecting in northern market towns: results from household surveys",
+     "expect": "present"
+    },
+    {
+     "id": "a03.author.1",
+     "kind": "author",
+     "value": "Skiosus F. Vlyrnbek",
+     "given": "Skiosus",
+     "initial": "F",
+     "surname": "Vlyrnbek",
+     "expect": "present"
+    },
+    {
+     "id": "a03.author.2",
+     "kind": "author",
+     "value": "Floushel S. Liveth",
+     "given": "Floushel",
+     "initial": "S",
+     "surname": "Liveth",
+     "expect": "present"
+    },
+    {
+     "id": "a03.author.3",
+     "kind": "author",
+     "value": "Tiokus N. Sourcdahl",
+     "given": "Tiokus",
+     "initial": "N",
+     "surname": "Sourcdahl",
+     "expect": "present"
+    },
+    {
+     "id": "a03.author.4",
+     "kind": "author",
+     "value": "Lioxyn H. Vylmander",
+     "given": "Lioxyn",
+     "initial": "H",
+     "surname": "Vylmander",
+     "expect": "present"
+    },
+    {
+     "id": "a03.author.5",
+     "kind": "author",
+     "value": "Wenan W. Veirbek",
+     "given": "Wenan",
+     "initial": "W",
+     "surname": "Veirbek",
+     "expect": "present"
+    },
+    {
+     "id": "a03.author.6",
+     "kind": "author",
+     "value": "Kine H. Sourkdahl",
+     "given": "Kine",
+     "initial": "H",
+     "surname": "Sourkdahl",
+     "expect": "present"
+    },
+    {
+     "id": "a03.journal.1",
+     "kind": "journal",
+     "value": "Transactions of Regional Economics",
+     "expect": "present"
+    },
+    {
+     "id": "a03.doi.1",
+     "kind": "doi",
+     "value": "10.43026/tre.2023.41144",
+     "expect": "present"
+    },
+    {
+     "id": "a03.date.1",
+     "kind": "date",
+     "value": "19 March 2023",
+     "iso": "2023-03-19",
+     "expect": "present"
+    },
+    {
+     "id": "a03.number.1",
+     "kind": "number",
+     "value": "78,864",
+     "unit": "pages",
+     "label": "Ledger pages",
+     "expect": "present"
+    },
+    {
+     "id": "a03.number.2",
+     "kind": "number",
+     "value": "236.1",
+     "unit": "m",
+     "label": "Mean walking distance",
+     "expect": "present"
+    },
+    {
+     "id": "a03.number.3",
+     "kind": "number",
+     "value": "48,040",
+     "unit": "stalls",
+     "label": "Market stalls",
+     "expect": "present"
+    },
+    {
+     "id": "a03.number.4",
+     "kind": "number",
+     "value": "439.3",
+     "unit": "pence",
+     "label": "Harbour ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a03.number.5",
+     "kind": "number",
+     "value": "344.8",
+     "unit": "ha",
+     "label": "Harbour ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a03.number.6",
+     "kind": "number",
+     "value": "15.7",
+     "unit": "%",
+     "label": "Harbour ward / Share",
+     "expect": "present"
+    },
+    {
+     "id": "a03.number.7",
+     "kind": "number",
+     "value": "291.8",
+     "unit": "pence",
+     "label": "Market ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a03.number.8",
+     "kind": "number",
+     "value": "263.6",
+     "unit": "ha",
+     "label": "Market ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a03.number.9",
+     "kind": "number",
+     "value": "60.3",
+     "unit": "%",
+     "label": "Market ward / Share",
+     "expect": "present"
+    },
+    {
+     "id": "a03.number.10",
+     "kind": "number",
+     "value": "239.5",
+     "unit": "pence",
+     "label": "Mill ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a03.number.11",
+     "kind": "number",
+     "value": "793.1",
+     "unit": "ha",
+     "label": "Mill ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a03.number.12",
+     "kind": "number",
+     "value": "43.8",
+     "unit": "%",
+     "label": "Mill ward / Share",
+     "expect": "present"
+    },
+    {
+     "id": "a03.number.13",
+     "kind": "number",
+     "value": "580.5",
+     "unit": "pence",
+     "label": "Chapel ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a03.number.14",
+     "kind": "number",
+     "value": "999.3",
+     "unit": "ha",
+     "label": "Chapel ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a03.number.15",
+     "kind": "number",
+     "value": "14.5",
+     "unit": "%",
+     "label": "Chapel ward / Share",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "a04",
+   "type": "paper",
+   "path": "/p/a04.html",
+   "facts": [
+    {
+     "id": "a04.title.1",
+     "kind": "title",
+     "value": "Early ferry timetables in hill farming villages: a study of archive ledgers",
+     "expect": "present"
+    },
+    {
+     "id": "a04.author.1",
+     "kind": "author",
+     "value": "Zoris W. Vioshstro",
+     "given": "Zoris",
+     "initial": "W",
+     "surname": "Vioshstro",
+     "expect": "present"
+    },
+    {
+     "id": "a04.author.2",
+     "kind": "author",
+     "value": "Laestel W. Boushenko",
+     "given": "Laestel",
+     "initial": "W",
+     "surname": "Boushenko",
+     "expect": "present"
+    },
+    {
+     "id": "a04.author.3",
+     "kind": "author",
+     "value": "Flualmel J. Fuasbek",
+     "given": "Flualmel",
+     "initial": "J",
+     "surname": "Fuasbek",
+     "expect": "present"
+    },
+    {
+     "id": "a04.author.4",
+     "kind": "author",
+     "value": "Tilmel F. Zichwick",
+     "given": "Tilmel",
+     "initial": "F",
+     "surname": "Zichwick",
+     "expect": "present"
+    },
+    {
+     "id": "a04.author.5",
+     "kind": "author",
+     "value": "Minis B. Jonstro",
+     "given": "Minis",
+     "initial": "B",
+     "surname": "Jonstro",
+     "expect": "present"
+    },
+    {
+     "id": "a04.author.6",
+     "kind": "author",
+     "value": "Molde A. Grornimba",
+     "given": "Molde",
+     "initial": "A",
+     "surname": "Grornimba",
+     "expect": "present"
+    },
+    {
+     "id": "a04.author.7",
+     "kind": "author",
+     "value": "Visus H. Brindeth",
+     "given": "Visus",
+     "initial": "H",
+     "surname": "Brindeth",
+     "expect": "present"
+    },
+    {
+     "id": "a04.author.8",
+     "kind": "author",
+     "value": "Menia M. Zishwick",
+     "given": "Menia",
+     "initial": "M",
+     "surname": "Zishwick",
+     "expect": "present"
+    },
+    {
+     "id": "a04.journal.1",
+     "kind": "journal",
+     "value": "Transactions of Regional Folklore",
+     "expect": "present"
+    },
+    {
+     "id": "a04.doi.1",
+     "kind": "doi",
+     "value": "10.47960/trf.2020.95826",
+     "expect": "present"
+    },
+    {
+     "id": "a04.date.1",
+     "kind": "date",
+     "value": "22 June 2020",
+     "iso": "2020-06-22",
+     "expect": "present"
+    },
+    {
+     "id": "a04.number.1",
+     "kind": "number",
+     "value": "111.1",
+     "unit": "m",
+     "label": "Street length",
+     "expect": "present"
+    },
+    {
+     "id": "a04.number.2",
+     "kind": "number",
+     "value": "62,243",
+     "unit": "households",
+     "label": "Households counted",
+     "expect": "present"
+    },
+    {
+     "id": "a04.number.3",
+     "kind": "number",
+     "value": "779.7",
+     "unit": "pence",
+     "label": "Median rent",
+     "expect": "present"
+    },
+    {
+     "id": "a04.number.4",
+     "kind": "number",
+     "value": "700.1",
+     "unit": "pence",
+     "label": "Harbour ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a04.number.5",
+     "kind": "number",
+     "value": "825.6",
+     "unit": "ha",
+     "label": "Harbour ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a04.number.6",
+     "kind": "number",
+     "value": "11.1",
+     "unit": "%",
+     "label": "Harbour ward / Share",
+     "expect": "present"
+    },
+    {
+     "id": "a04.number.7",
+     "kind": "number",
+     "value": "278.7",
+     "unit": "pence",
+     "label": "Market ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a04.number.8",
+     "kind": "number",
+     "value": "276.5",
+     "unit": "ha",
+     "label": "Market ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a04.number.9",
+     "kind": "number",
+     "value": "79.6",
+     "unit": "%",
+     "label": "Market ward / Share",
+     "expect": "present"
+    },
+    {
+     "id": "a04.number.10",
+     "kind": "number",
+     "value": "699.2",
+     "unit": "pence",
+     "label": "Mill ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a04.number.11",
+     "kind": "number",
+     "value": "564.1",
+     "unit": "ha",
+     "label": "Mill ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a04.number.12",
+     "kind": "number",
+     "value": "54.6",
+     "unit": "%",
+     "label": "Mill ward / Share",
+     "expect": "present"
+    },
+    {
+     "id": "a04.number.13",
+     "kind": "number",
+     "value": "139.7",
+     "unit": "pence",
+     "label": "Chapel ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a04.number.14",
+     "kind": "number",
+     "value": "303.5",
+     "unit": "ha",
+     "label": "Chapel ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a04.number.15",
+     "kind": "number",
+     "value": "18.5",
+     "unit": "%",
+     "label": "Chapel ward / Share",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "a05",
+   "type": "paper",
+   "path": "/p/a05.html",
+   "facts": [
+    {
+     "id": "a05.title.1",
+     "kind": "title",
+     "value": "Civic festival attendance in northern market towns: a comparison of town minutes",
+     "expect": "present"
+    },
+    {
+     "id": "a05.author.1",
+     "kind": "author",
+     "value": "Tera V. Salostra",
+     "given": "Tera",
+     "initial": "V",
+     "surname": "Salostra",
+     "expect": "present"
+    },
+    {
+     "id": "a05.author.2",
+     "kind": "author",
+     "value": "Gritha K. Rakard",
+     "given": "Gritha",
+     "initial": "K",
+     "surname": "Rakard",
+     "expect": "present"
+    },
+    {
+     "id": "a05.author.3",
+     "kind": "author",
+     "value": "Jilde S. Zhikostra",
+     "given": "Jilde",
+     "initial": "S",
+     "surname": "Zhikostra",
+     "expect": "present"
+    },
+    {
+     "id": "a05.author.4",
+     "kind": "author",
+     "value": "Brethel N. Drevhulm",
+     "given": "Brethel",
+     "initial": "N",
+     "surname": "Drevhulm",
+     "expect": "present"
+    },
+    {
+     "id": "a05.author.5",
+     "kind": "author",
+     "value": "Fioshel E. Drevholm",
+     "given": "Fioshel",
+     "initial": "E",
+     "surname": "Drevholm",
+     "expect": "present"
+    },
+    {
+     "id": "a05.author.6",
+     "kind": "author",
+     "value": "Viora M. Vourkard",
+     "given": "Viora",
+     "initial": "M",
+     "surname": "Vourkard",
+     "expect": "present"
+    },
+    {
+     "id": "a05.author.7",
+     "kind": "author",
+     "value": "Miryn M. Dounvist",
+     "given": "Miryn",
+     "initial": "M",
+     "surname": "Dounvist",
+     "expect": "present"
+    },
+    {
+     "id": "a05.journal.1",
+     "kind": "journal",
+     "value": "Letters of Maritime Musicology",
+     "expect": "present"
+    },
+    {
+     "id": "a05.doi.1",
+     "kind": "doi",
+     "value": "10.43674/lmm.2020.87429",
+     "expect": "present"
+    },
+    {
+     "id": "a05.date.1",
+     "kind": "date",
+     "value": "5 January 2020",
+     "iso": "2020-01-05",
+     "expect": "present"
+    },
+    {
+     "id": "a05.number.1",
+     "kind": "number",
+     "value": "505.8",
+     "unit": "pence",
+     "label": "Median rent",
+     "expect": "present"
+    },
+    {
+     "id": "a05.number.2",
+     "kind": "number",
+     "value": "421.8",
+     "unit": "km",
+     "label": "Canal length",
+     "expect": "present"
+    },
+    {
+     "id": "a05.number.3",
+     "kind": "number",
+     "value": "956.1",
+     "unit": "m",
+     "label": "Street length",
+     "expect": "present"
+    },
+    {
+     "id": "a05.number.4",
+     "kind": "number",
+     "value": "423.6",
+     "unit": "pence",
+     "label": "Harbour ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a05.number.5",
+     "kind": "number",
+     "value": "627.2",
+     "unit": "ha",
+     "label": "Harbour ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a05.number.6",
+     "kind": "number",
+     "value": "96.9",
+     "unit": "%",
+     "label": "Harbour ward / Share",
+     "expect": "present"
+    },
+    {
+     "id": "a05.number.7",
+     "kind": "number",
+     "value": "311.8",
+     "unit": "pence",
+     "label": "Market ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a05.number.8",
+     "kind": "number",
+     "value": "938.7",
+     "unit": "ha",
+     "label": "Market ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a05.number.9",
+     "kind": "number",
+     "value": "95.5",
+     "unit": "%",
+     "label": "Market ward / Share",
+     "expect": "present"
+    },
+    {
+     "id": "a05.number.10",
+     "kind": "number",
+     "value": "421.1",
+     "unit": "pence",
+     "label": "Mill ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a05.number.11",
+     "kind": "number",
+     "value": "563.2",
+     "unit": "ha",
+     "label": "Mill ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a05.number.12",
+     "kind": "number",
+     "value": "41.7",
+     "unit": "%",
+     "label": "Mill ward / Share",
+     "expect": "present"
+    },
+    {
+     "id": "a05.number.13",
+     "kind": "number",
+     "value": "193.9",
+     "unit": "pence",
+     "label": "Chapel ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a05.number.14",
+     "kind": "number",
+     "value": "860.6",
+     "unit": "ha",
+     "label": "Chapel ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a05.number.15",
+     "kind": "number",
+     "value": "43.7",
+     "unit": "%",
+     "label": "Chapel ward / Share",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "a06",
+   "type": "paper",
+   "path": "/p/a06.html",
+   "facts": [
+    {
+     "id": "a06.title.1",
+     "kind": "title",
+     "value": "Civic tram route planning in border market squares: a study of archive ledgers",
+     "expect": "present"
+    },
+    {
+     "id": "a06.author.1",
+     "kind": "author",
+     "value": "Jualmyn J. Graerostra",
+     "given": "Jualmyn",
+     "initial": "J",
+     "surname": "Graerostra",
+     "expect": "present"
+    },
+    {
+     "id": "a06.author.2",
+     "kind": "author",
+     "value": "Luara E. Drioshenko",
+     "given": "Luara",
+     "initial": "E",
+     "surname": "Drioshenko",
+     "expect": "present"
+    },
+    {
+     "id": "a06.author.3",
+     "kind": "author",
+     "value": "Nolel F. Stionoqoe",
+     "given": "Nolel",
+     "initial": "F",
+     "surname": "Stionoqoe",
+     "expect": "present"
+    },
+    {
+     "id": "a06.author.4",
+     "kind": "author",
+     "value": "Kruasan K. Stionoque",
+     "given": "Kruasan",
+     "initial": "K",
+     "surname": "Stionoque",
+     "expect": "present"
+    },
+    {
+     "id": "a06.author.5",
+     "kind": "author",
+     "value": "Stano B. Quyvbek",
+     "given": "Stano",
+     "initial": "B",
+     "surname": "Quyvbek",
+     "expect": "present"
+    },
+    {
+     "id": "a06.author.6",
+     "kind": "author",
+     "value": "Wuanan F. Kasimba",
+     "given": "Wuanan",
+     "initial": "F",
+     "surname": "Kasimba",
+     "expect": "present"
+    },
+    {
+     "id": "a06.journal.1",
+     "kind": "journal",
+     "value": "Journal of Maritime Linguistics",
+     "expect": "present"
+    },
+    {
+     "id": "a06.doi.1",
+     "kind": "doi",
+     "value": "10.48975/jml.2025.27485",
+     "expect": "present"
+    },
+    {
+     "id": "a06.date.1",
+     "kind": "date",
+     "value": "8 February 2025",
+     "iso": "2025-02-08",
+     "expect": "present"
+    },
+    {
+     "id": "a06.number.1",
+     "kind": "number",
+     "value": "89,535",
+     "unit": "crossings",
+     "label": "Ferry crossings",
+     "expect": "present"
+    },
+    {
+     "id": "a06.number.2",
+     "kind": "number",
+     "value": "408.2",
+     "unit": "pence",
+     "label": "Average fare",
+     "expect": "present"
+    },
+    {
+     "id": "a06.number.3",
+     "kind": "number",
+     "value": "404.5",
+     "unit": "m",
+     "label": "Street length",
+     "expect": "present"
+    },
+    {
+     "id": "a06.number.4",
+     "kind": "number",
+     "value": "660.2",
+     "unit": "pence",
+     "label": "Harbour ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a06.number.5",
+     "kind": "number",
+     "value": "159.8",
+     "unit": "ha",
+     "label": "Harbour ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a06.number.6",
+     "kind": "number",
+     "value": "88.4",
+     "unit": "%",
+     "label": "Harbour ward / Share",
+     "expect": "present"
+    },
+    {
+     "id": "a06.number.7",
+     "kind": "number",
+     "value": "845.6",
+     "unit": "pence",
+     "label": "Market ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a06.number.8",
+     "kind": "number",
+     "value": "512.6",
+     "unit": "ha",
+     "label": "Market ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a06.number.9",
+     "kind": "number",
+     "value": "56.5",
+     "unit": "%",
+     "label": "Market ward / Share",
+     "expect": "present"
+    },
+    {
+     "id": "a06.number.10",
+     "kind": "number",
+     "value": "184.7",
+     "unit": "pence",
+     "label": "Mill ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a06.number.11",
+     "kind": "number",
+     "value": "687.6",
+     "unit": "ha",
+     "label": "Mill ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a06.number.12",
+     "kind": "number",
+     "value": "70.8",
+     "unit": "%",
+     "label": "Mill ward / Share",
+     "expect": "present"
+    },
+    {
+     "id": "a06.number.13",
+     "kind": "number",
+     "value": "534.2",
+     "unit": "pence",
+     "label": "Chapel ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a06.number.14",
+     "kind": "number",
+     "value": "544.2",
+     "unit": "ha",
+     "label": "Chapel ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a06.number.15",
+     "kind": "number",
+     "value": "55.5",
+     "unit": "%",
+     "label": "Chapel ward / Share",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "a07",
+   "type": "paper",
+   "path": "/p/a07.html",
+   "facts": [
+    {
+     "id": "a07.title.1",
+     "kind": "title",
+     "value": "Coastal tram route planning in coastal ferry towns: evidence from parish registers",
+     "expect": "present"
+    },
+    {
+     "id": "a07.author.1",
+     "kind": "author",
+     "value": "Zhuakel P. Wesander",
+     "given": "Zhuakel",
+     "initial": "P",
+     "surname": "Wesander",
+     "expect": "present"
+    },
+    {
+     "id": "a07.author.2",
+     "kind": "author",
+     "value": "Vysyn A. Trathoque",
+     "given": "Vysyn",
+     "initial": "A",
+     "surname": "Trathoque",
+     "expect": "present"
+    },
+    {
+     "id": "a07.author.3",
+     "kind": "author",
+     "value": "Vlaeshus V. Mirkostra",
+     "given": "Vlaeshus",
+     "initial": "V",
+     "surname": "Mirkostra",
+     "expect": "present"
+    },
+    {
+     "id": "a07.author.4",
+     "kind": "author",
+     "value": "Zouna P. Wolmucci",
+     "given": "Zouna",
+     "initial": "P",
+     "surname": "Wolmucci",
+     "expect": "present"
+    },
+    {
+     "id": "a07.author.5",
+     "kind": "author",
+     "value": "Kruandyn T. Wesender",
+     "given": "Kruandyn",
+     "initial": "T",
+     "surname": "Wesender",
+     "expect": "present"
+    },
+    {
+     "id": "a07.journal.1",
+     "kind": "journal",
+     "value": "Letters of Maritime History",
+     "expect": "present"
+    },
+    {
+     "id": "a07.doi.1",
+     "kind": "doi",
+     "value": "10.48790/lmh.2024.48573",
+     "expect": "present"
+    },
+    {
+     "id": "a07.date.1",
+     "kind": "date",
+     "value": "20 May 2024",
+     "iso": "2024-05-20",
+     "expect": "present"
+    },
+    {
+     "id": "a07.number.1",
+     "kind": "number",
+     "value": "14.4",
+     "unit": "%",
+     "label": "Survey response",
+     "expect": "present"
+    },
+    {
+     "id": "a07.number.2",
+     "kind": "number",
+     "value": "905.6",
+     "unit": "km",
+     "label": "Canal length",
+     "expect": "present"
+    },
+    {
+     "id": "a07.number.3",
+     "kind": "number",
+     "value": "0.0131",
+     "unit": "",
+     "label": "Yearly rent growth",
+     "expect": "present"
+    },
+    {
+     "id": "a07.number.4",
+     "kind": "number",
+     "value": "663.2",
+     "unit": "pence",
+     "label": "Harbour ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a07.number.5",
+     "kind": "number",
+     "value": "555.5",
+     "unit": "ha",
+     "label": "Harbour ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a07.number.6",
+     "kind": "number",
+     "value": "96.2",
+     "unit": "%",
+     "label": "Harbour ward / Share",
+     "expect": "present"
+    },
+    {
+     "id": "a07.number.7",
+     "kind": "number",
+     "value": "841.3",
+     "unit": "pence",
+     "label": "Market ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a07.number.8",
+     "kind": "number",
+     "value": "408.2",
+     "unit": "ha",
+     "label": "Market ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a07.number.9",
+     "kind": "number",
+     "value": "90.9",
+     "unit": "%",
+     "label": "Market ward / Share",
+     "expect": "present"
+    },
+    {
+     "id": "a07.number.10",
+     "kind": "number",
+     "value": "588.1",
+     "unit": "pence",
+     "label": "Mill ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a07.number.11",
+     "kind": "number",
+     "value": "158.5",
+     "unit": "ha",
+     "label": "Mill ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a07.number.12",
+     "kind": "number",
+     "value": "91.6",
+     "unit": "%",
+     "label": "Mill ward / Share",
+     "expect": "present"
+    },
+    {
+     "id": "a07.number.13",
+     "kind": "number",
+     "value": "285.9",
+     "unit": "pence",
+     "label": "Chapel ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a07.number.14",
+     "kind": "number",
+     "value": "258.2",
+     "unit": "ha",
+     "label": "Chapel ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a07.number.15",
+     "kind": "number",
+     "value": "86.5",
+     "unit": "%",
+     "label": "Chapel ward / Share",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "a08",
+   "type": "paper",
+   "path": "/p/a08.html",
+   "facts": [
+    {
+     "id": "a08.title.1",
+     "kind": "title",
+     "value": "Rural dialect borrowing in river port parishes: results from household surveys",
+     "expect": "present"
+    },
+    {
+     "id": "a08.author.1",
+     "kind": "author",
+     "value": "Staekia E. Sdathstro",
+     "given": "Staekia",
+     "initial": "E",
+     "surname": "Sdathstro",
+     "expect": "present"
+    },
+    {
+     "id": "a08.author.2",
+     "kind": "author",
+     "value": "Turnyn W. Nioshimba",
+     "given": "Turnyn",
+     "initial": "W",
+     "surname": "Nioshimba",
+     "expect": "present"
+    },
+    {
+     "id": "a08.author.3",
+     "kind": "author",
+     "value": "Skastyn G. Stathstro",
+     "given": "Skastyn",
+     "initial": "G",
+     "surname": "Stathstro",
+     "expect": "present"
+    },
+    {
+     "id": "a08.author.4",
+     "kind": "author",
+     "value": "Routho A. Wualdwick",
+     "given": "Routho",
+     "initial": "A",
+     "surname": "Wualdwick",
+     "expect": "present"
+    },
+    {
+     "id": "a08.author.5",
+     "kind": "author",
+     "value": "Vlomo E. Jalmard",
+     "given": "Vlomo",
+     "initial": "E",
+     "surname": "Jalmard",
+     "expect": "present"
+    },
+    {
+     "id": "a08.author.6",
+     "kind": "author",
+     "value": "Niolis T. Sisez",
+     "given": "Niolis",
+     "initial": "T",
+     "surname": "Sisez",
+     "expect": "present"
+    },
+    {
+     "id": "a08.author.7",
+     "kind": "author",
+     "value": "Zhourus P. Grandstro",
+     "given": "Zhourus",
+     "initial": "P",
+     "surname": "Grandstro",
+     "expect": "present"
+    },
+    {
+     "id": "a08.author.8",
+     "kind": "author",
+     "value": "Bathis R. Riorkard",
+     "given": "Bathis",
+     "initial": "R",
+     "surname": "Riorkard",
+     "expect": "present"
+    },
+    {
+     "id": "a08.journal.1",
+     "kind": "journal",
+     "value": "Bulletin of Maritime Linguistics",
+     "expect": "present"
+    },
+    {
+     "id": "a08.doi.1",
+     "kind": "doi",
+     "value": "10.43603/bml.2021.92158",
+     "expect": "present"
+    },
+    {
+     "id": "a08.date.1",
+     "kind": "date",
+     "value": "1 January 2021",
+     "iso": "2021-01-01",
+     "expect": "present"
+    },
+    {
+     "id": "a08.number.1",
+     "kind": "number",
+     "value": "837.2",
+     "unit": "pence",
+     "label": "Median rent",
+     "expect": "present"
+    },
+    {
+     "id": "a08.number.2",
+     "kind": "number",
+     "value": "1,587",
+     "unit": "pages",
+     "label": "Ledger pages",
+     "expect": "present"
+    },
+    {
+     "id": "a08.number.3",
+     "kind": "number",
+     "value": "786.2",
+     "unit": "km",
+     "label": "Canal length",
+     "expect": "present"
+    },
+    {
+     "id": "a08.number.4",
+     "kind": "number",
+     "value": "593.6",
+     "unit": "pence",
+     "label": "Harbour ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a08.number.5",
+     "kind": "number",
+     "value": "760.2",
+     "unit": "ha",
+     "label": "Harbour ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a08.number.6",
+     "kind": "number",
+     "value": "87.2",
+     "unit": "%",
+     "label": "Harbour ward / Share",
+     "expect": "present"
+    },
+    {
+     "id": "a08.number.7",
+     "kind": "number",
+     "value": "680.3",
+     "unit": "pence",
+     "label": "Market ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a08.number.8",
+     "kind": "number",
+     "value": "137.1",
+     "unit": "ha",
+     "label": "Market ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a08.number.9",
+     "kind": "number",
+     "value": "34.9",
+     "unit": "%",
+     "label": "Market ward / Share",
+     "expect": "present"
+    },
+    {
+     "id": "a08.number.10",
+     "kind": "number",
+     "value": "712.6",
+     "unit": "pence",
+     "label": "Mill ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a08.number.11",
+     "kind": "number",
+     "value": "556.9",
+     "unit": "ha",
+     "label": "Mill ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a08.number.12",
+     "kind": "number",
+     "value": "92.8",
+     "unit": "%",
+     "label": "Mill ward / Share",
+     "expect": "present"
+    },
+    {
+     "id": "a08.number.13",
+     "kind": "number",
+     "value": "827.6",
+     "unit": "pence",
+     "label": "Chapel ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "a08.number.14",
+     "kind": "number",
+     "value": "422.2",
+     "unit": "ha",
+     "label": "Chapel ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "a08.number.15",
+     "kind": "number",
+     "value": "27.4",
+     "unit": "%",
+     "label": "Chapel ward / Share",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "b01s",
+   "type": "long",
+   "path": "/p/b01s.html",
+   "facts": [
+    {
+     "id": "b01s.title.1",
+     "kind": "title",
+     "value": "Rural street naming in border market squares: results from household surveys",
+     "expect": "present"
+    },
+    {
+     "id": "b01s.author.1",
+     "kind": "author",
+     "value": "Thoundis T. Breiroque",
+     "given": "Thoundis",
+     "initial": "T",
+     "surname": "Breiroque",
+     "expect": "present"
+    },
+    {
+     "id": "b01s.author.2",
+     "kind": "author",
+     "value": "Drunyn P. Zhaernucci",
+     "given": "Drunyn",
+     "initial": "P",
+     "surname": "Zhaernucci",
+     "expect": "present"
+    },
+    {
+     "id": "b01s.author.3",
+     "kind": "author",
+     "value": "Bryldis E. Zheivucci",
+     "given": "Bryldis",
+     "initial": "E",
+     "surname": "Zheivucci",
+     "expect": "present"
+    },
+    {
+     "id": "b01s.author.4",
+     "kind": "author",
+     "value": "Feisia G. Misoqoe",
+     "given": "Feisia",
+     "initial": "G",
+     "surname": "Misoqoe",
+     "expect": "present"
+    },
+    {
+     "id": "b01s.author.5",
+     "kind": "author",
+     "value": "Wiothia P. Misoque",
+     "given": "Wiothia",
+     "initial": "P",
+     "surname": "Misoque",
+     "expect": "present"
+    },
+    {
+     "id": "b01s.doi.1",
+     "kind": "doi",
+     "value": "10.48411/trh.2024.37567",
+     "expect": "present"
+    },
+    {
+     "id": "b01s.date.1",
+     "kind": "date",
+     "value": "27 November 2024",
+     "iso": "2024-11-27",
+     "expect": "present"
+    },
+    {
+     "id": "b01s.number.1",
+     "kind": "number",
+     "value": "157.6",
+     "unit": "pence",
+     "label": "Average fare",
+     "expect": "present"
+    },
+    {
+     "id": "b01s.number.2",
+     "kind": "number",
+     "value": "30.9",
+     "unit": "%",
+     "label": "Share of entries",
+     "expect": "present"
+    },
+    {
+     "id": "b01s.number.3",
+     "kind": "number",
+     "value": "242.1",
+     "unit": "m",
+     "label": "Mean walking distance",
+     "expect": "present"
+    },
+    {
+     "id": "b01s.number.4",
+     "kind": "number",
+     "value": "72.4",
+     "unit": "%",
+     "label": "Survey response",
+     "expect": "present"
+    }
+   ],
+   "position": "start"
+  },
+  {
+   "id": "b01m",
+   "type": "long",
+   "path": "/p/b01m.html",
+   "facts": [
+    {
+     "id": "b01m.title.1",
+     "kind": "title",
+     "value": "Rural street naming in border market squares: results from household surveys",
+     "expect": "present"
+    },
+    {
+     "id": "b01m.author.1",
+     "kind": "author",
+     "value": "Thoundis T. Breiroque",
+     "given": "Thoundis",
+     "initial": "T",
+     "surname": "Breiroque",
+     "expect": "present"
+    },
+    {
+     "id": "b01m.author.2",
+     "kind": "author",
+     "value": "Drunyn P. Zhaernucci",
+     "given": "Drunyn",
+     "initial": "P",
+     "surname": "Zhaernucci",
+     "expect": "present"
+    },
+    {
+     "id": "b01m.author.3",
+     "kind": "author",
+     "value": "Bryldis E. Zheivucci",
+     "given": "Bryldis",
+     "initial": "E",
+     "surname": "Zheivucci",
+     "expect": "present"
+    },
+    {
+     "id": "b01m.author.4",
+     "kind": "author",
+     "value": "Feisia G. Misoqoe",
+     "given": "Feisia",
+     "initial": "G",
+     "surname": "Misoqoe",
+     "expect": "present"
+    },
+    {
+     "id": "b01m.author.5",
+     "kind": "author",
+     "value": "Wiothia P. Misoque",
+     "given": "Wiothia",
+     "initial": "P",
+     "surname": "Misoque",
+     "expect": "present"
+    },
+    {
+     "id": "b01m.doi.1",
+     "kind": "doi",
+     "value": "10.48411/trh.2024.37567",
+     "expect": "present"
+    },
+    {
+     "id": "b01m.date.1",
+     "kind": "date",
+     "value": "27 November 2024",
+     "iso": "2024-11-27",
+     "expect": "present"
+    },
+    {
+     "id": "b01m.number.1",
+     "kind": "number",
+     "value": "157.6",
+     "unit": "pence",
+     "label": "Average fare",
+     "expect": "present"
+    },
+    {
+     "id": "b01m.number.2",
+     "kind": "number",
+     "value": "30.9",
+     "unit": "%",
+     "label": "Share of entries",
+     "expect": "present"
+    },
+    {
+     "id": "b01m.number.3",
+     "kind": "number",
+     "value": "242.1",
+     "unit": "m",
+     "label": "Mean walking distance",
+     "expect": "present"
+    },
+    {
+     "id": "b01m.number.4",
+     "kind": "number",
+     "value": "72.4",
+     "unit": "%",
+     "label": "Survey response",
+     "expect": "present"
+    }
+   ],
+   "position": "middle"
+  },
+  {
+   "id": "b01e",
+   "type": "long",
+   "path": "/p/b01e.html",
+   "facts": [
+    {
+     "id": "b01e.title.1",
+     "kind": "title",
+     "value": "Rural street naming in border market squares: results from household surveys",
+     "expect": "present"
+    },
+    {
+     "id": "b01e.author.1",
+     "kind": "author",
+     "value": "Thoundis T. Breiroque",
+     "given": "Thoundis",
+     "initial": "T",
+     "surname": "Breiroque",
+     "expect": "cut"
+    },
+    {
+     "id": "b01e.author.2",
+     "kind": "author",
+     "value": "Drunyn P. Zhaernucci",
+     "given": "Drunyn",
+     "initial": "P",
+     "surname": "Zhaernucci",
+     "expect": "cut"
+    },
+    {
+     "id": "b01e.author.3",
+     "kind": "author",
+     "value": "Bryldis E. Zheivucci",
+     "given": "Bryldis",
+     "initial": "E",
+     "surname": "Zheivucci",
+     "expect": "cut"
+    },
+    {
+     "id": "b01e.author.4",
+     "kind": "author",
+     "value": "Feisia G. Misoqoe",
+     "given": "Feisia",
+     "initial": "G",
+     "surname": "Misoqoe",
+     "expect": "cut"
+    },
+    {
+     "id": "b01e.author.5",
+     "kind": "author",
+     "value": "Wiothia P. Misoque",
+     "given": "Wiothia",
+     "initial": "P",
+     "surname": "Misoque",
+     "expect": "cut"
+    },
+    {
+     "id": "b01e.doi.1",
+     "kind": "doi",
+     "value": "10.48411/trh.2024.37567",
+     "expect": "cut"
+    },
+    {
+     "id": "b01e.date.1",
+     "kind": "date",
+     "value": "27 November 2024",
+     "iso": "2024-11-27",
+     "expect": "cut"
+    },
+    {
+     "id": "b01e.number.1",
+     "kind": "number",
+     "value": "157.6",
+     "unit": "pence",
+     "label": "Average fare",
+     "expect": "cut"
+    },
+    {
+     "id": "b01e.number.2",
+     "kind": "number",
+     "value": "30.9",
+     "unit": "%",
+     "label": "Share of entries",
+     "expect": "cut"
+    },
+    {
+     "id": "b01e.number.3",
+     "kind": "number",
+     "value": "242.1",
+     "unit": "m",
+     "label": "Mean walking distance",
+     "expect": "cut"
+    },
+    {
+     "id": "b01e.number.4",
+     "kind": "number",
+     "value": "72.4",
+     "unit": "%",
+     "label": "Survey response",
+     "expect": "cut"
+    }
+   ],
+   "position": "end"
+  },
+  {
+   "id": "b02s",
+   "type": "long",
+   "path": "/p/b02s.html",
+   "facts": [
+    {
+     "id": "b02s.title.1",
+     "kind": "title",
+     "value": "Regional tram route planning in island fishing harbours: a survey of printed timetables",
+     "expect": "present"
+    },
+    {
+     "id": "b02s.author.1",
+     "kind": "author",
+     "value": "Jurno N. Thaevdahl",
+     "given": "Jurno",
+     "initial": "N",
+     "surname": "Thaevdahl",
+     "expect": "present"
+    },
+    {
+     "id": "b02s.author.2",
+     "kind": "author",
+     "value": "Brexe K. Fliorkvist",
+     "given": "Brexe",
+     "initial": "K",
+     "surname": "Fliorkvist",
+     "expect": "present"
+    },
+    {
+     "id": "b02s.author.3",
+     "kind": "author",
+     "value": "Teldus V. Moustenko",
+     "given": "Teldus",
+     "initial": "V",
+     "surname": "Moustenko",
+     "expect": "present"
+    },
+    {
+     "id": "b02s.author.4",
+     "kind": "author",
+     "value": "Stolda L. Teinduque",
+     "given": "Stolda",
+     "initial": "L",
+     "surname": "Teinduque",
+     "expect": "present"
+    },
+    {
+     "id": "b02s.author.5",
+     "kind": "author",
+     "value": "Rylma K. Teindoque",
+     "given": "Rylma",
+     "initial": "K",
+     "surname": "Teindoque",
+     "expect": "present"
+    },
+    {
+     "id": "b02s.doi.1",
+     "kind": "doi",
+     "value": "10.44090/tce.2020.88130",
+     "expect": "present"
+    },
+    {
+     "id": "b02s.date.1",
+     "kind": "date",
+     "value": "8 July 2020",
+     "iso": "2020-07-08",
+     "expect": "present"
+    },
+    {
+     "id": "b02s.number.1",
+     "kind": "number",
+     "value": "19,569",
+     "unit": "stalls",
+     "label": "Market stalls",
+     "expect": "present"
+    },
+    {
+     "id": "b02s.number.2",
+     "kind": "number",
+     "value": "544.8",
+     "unit": "km",
+     "label": "Canal length",
+     "expect": "present"
+    },
+    {
+     "id": "b02s.number.3",
+     "kind": "number",
+     "value": "40.7",
+     "unit": "%",
+     "label": "Share of entries",
+     "expect": "present"
+    },
+    {
+     "id": "b02s.number.4",
+     "kind": "number",
+     "value": "158.5",
+     "unit": "m",
+     "label": "Mean walking distance",
+     "expect": "present"
+    }
+   ],
+   "position": "start"
+  },
+  {
+   "id": "b02m",
+   "type": "long",
+   "path": "/p/b02m.html",
+   "facts": [
+    {
+     "id": "b02m.title.1",
+     "kind": "title",
+     "value": "Regional tram route planning in island fishing harbours: a survey of printed timetables",
+     "expect": "present"
+    },
+    {
+     "id": "b02m.author.1",
+     "kind": "author",
+     "value": "Jurno N. Thaevdahl",
+     "given": "Jurno",
+     "initial": "N",
+     "surname": "Thaevdahl",
+     "expect": "present"
+    },
+    {
+     "id": "b02m.author.2",
+     "kind": "author",
+     "value": "Brexe K. Fliorkvist",
+     "given": "Brexe",
+     "initial": "K",
+     "surname": "Fliorkvist",
+     "expect": "present"
+    },
+    {
+     "id": "b02m.author.3",
+     "kind": "author",
+     "value": "Teldus V. Moustenko",
+     "given": "Teldus",
+     "initial": "V",
+     "surname": "Moustenko",
+     "expect": "present"
+    },
+    {
+     "id": "b02m.author.4",
+     "kind": "author",
+     "value": "Stolda L. Teinduque",
+     "given": "Stolda",
+     "initial": "L",
+     "surname": "Teinduque",
+     "expect": "present"
+    },
+    {
+     "id": "b02m.author.5",
+     "kind": "author",
+     "value": "Rylma K. Teindoque",
+     "given": "Rylma",
+     "initial": "K",
+     "surname": "Teindoque",
+     "expect": "present"
+    },
+    {
+     "id": "b02m.doi.1",
+     "kind": "doi",
+     "value": "10.44090/tce.2020.88130",
+     "expect": "present"
+    },
+    {
+     "id": "b02m.date.1",
+     "kind": "date",
+     "value": "8 July 2020",
+     "iso": "2020-07-08",
+     "expect": "present"
+    },
+    {
+     "id": "b02m.number.1",
+     "kind": "number",
+     "value": "19,569",
+     "unit": "stalls",
+     "label": "Market stalls",
+     "expect": "present"
+    },
+    {
+     "id": "b02m.number.2",
+     "kind": "number",
+     "value": "544.8",
+     "unit": "km",
+     "label": "Canal length",
+     "expect": "present"
+    },
+    {
+     "id": "b02m.number.3",
+     "kind": "number",
+     "value": "40.7",
+     "unit": "%",
+     "label": "Share of entries",
+     "expect": "present"
+    },
+    {
+     "id": "b02m.number.4",
+     "kind": "number",
+     "value": "158.5",
+     "unit": "m",
+     "label": "Mean walking distance",
+     "expect": "present"
+    }
+   ],
+   "position": "middle"
+  },
+  {
+   "id": "b02e",
+   "type": "long",
+   "path": "/p/b02e.html",
+   "facts": [
+    {
+     "id": "b02e.title.1",
+     "kind": "title",
+     "value": "Regional tram route planning in island fishing harbours: a survey of printed timetables",
+     "expect": "present"
+    },
+    {
+     "id": "b02e.author.1",
+     "kind": "author",
+     "value": "Jurno N. Thaevdahl",
+     "given": "Jurno",
+     "initial": "N",
+     "surname": "Thaevdahl",
+     "expect": "cut"
+    },
+    {
+     "id": "b02e.author.2",
+     "kind": "author",
+     "value": "Brexe K. Fliorkvist",
+     "given": "Brexe",
+     "initial": "K",
+     "surname": "Fliorkvist",
+     "expect": "cut"
+    },
+    {
+     "id": "b02e.author.3",
+     "kind": "author",
+     "value": "Teldus V. Moustenko",
+     "given": "Teldus",
+     "initial": "V",
+     "surname": "Moustenko",
+     "expect": "cut"
+    },
+    {
+     "id": "b02e.author.4",
+     "kind": "author",
+     "value": "Stolda L. Teinduque",
+     "given": "Stolda",
+     "initial": "L",
+     "surname": "Teinduque",
+     "expect": "cut"
+    },
+    {
+     "id": "b02e.author.5",
+     "kind": "author",
+     "value": "Rylma K. Teindoque",
+     "given": "Rylma",
+     "initial": "K",
+     "surname": "Teindoque",
+     "expect": "cut"
+    },
+    {
+     "id": "b02e.doi.1",
+     "kind": "doi",
+     "value": "10.44090/tce.2020.88130",
+     "expect": "cut"
+    },
+    {
+     "id": "b02e.date.1",
+     "kind": "date",
+     "value": "8 July 2020",
+     "iso": "2020-07-08",
+     "expect": "cut"
+    },
+    {
+     "id": "b02e.number.1",
+     "kind": "number",
+     "value": "19,569",
+     "unit": "stalls",
+     "label": "Market stalls",
+     "expect": "cut"
+    },
+    {
+     "id": "b02e.number.2",
+     "kind": "number",
+     "value": "544.8",
+     "unit": "km",
+     "label": "Canal length",
+     "expect": "cut"
+    },
+    {
+     "id": "b02e.number.3",
+     "kind": "number",
+     "value": "40.7",
+     "unit": "%",
+     "label": "Share of entries",
+     "expect": "cut"
+    },
+    {
+     "id": "b02e.number.4",
+     "kind": "number",
+     "value": "158.5",
+     "unit": "m",
+     "label": "Mean walking distance",
+     "expect": "cut"
+    }
+   ],
+   "position": "end"
+  },
+  {
+   "id": "b03s",
+   "type": "long",
+   "path": "/p/b03s.html",
+   "facts": [
+    {
+     "id": "b03s.title.1",
+     "kind": "title",
+     "value": "Uneven dialect borrowing in hill farming villages: a reading of trade directories",
+     "expect": "present"
+    },
+    {
+     "id": "b03s.author.1",
+     "kind": "author",
+     "value": "Tuarna C. Zholdeth",
+     "given": "Tuarna",
+     "initial": "C",
+     "surname": "Zholdeth",
+     "expect": "present"
+    },
+    {
+     "id": "b03s.author.2",
+     "kind": "author",
+     "value": "Kroura V. Zuanimba",
+     "given": "Kroura",
+     "initial": "V",
+     "surname": "Zuanimba",
+     "expect": "present"
+    },
+    {
+     "id": "b03s.author.3",
+     "kind": "author",
+     "value": "Grolyn C. Josholm",
+     "given": "Grolyn",
+     "initial": "C",
+     "surname": "Josholm",
+     "expect": "present"
+    },
+    {
+     "id": "b03s.author.4",
+     "kind": "author",
+     "value": "Tyrke N. Vlulbek",
+     "given": "Tyrke",
+     "initial": "N",
+     "surname": "Vlulbek",
+     "expect": "present"
+    },
+    {
+     "id": "b03s.author.5",
+     "kind": "author",
+     "value": "Kildel J. Zuaninba",
+     "given": "Kildel",
+     "initial": "J",
+     "surname": "Zuaninba",
+     "expect": "present"
+    },
+    {
+     "id": "b03s.doi.1",
+     "kind": "doi",
+     "value": "10.45954/bch.2024.69502",
+     "expect": "present"
+    },
+    {
+     "id": "b03s.date.1",
+     "kind": "date",
+     "value": "20 December 2024",
+     "iso": "2024-12-20",
+     "expect": "present"
+    },
+    {
+     "id": "b03s.number.1",
+     "kind": "number",
+     "value": "85.3",
+     "unit": "%",
+     "label": "Share of entries",
+     "expect": "present"
+    },
+    {
+     "id": "b03s.number.2",
+     "kind": "number",
+     "value": "888.7",
+     "unit": "pence",
+     "label": "Median rent",
+     "expect": "present"
+    },
+    {
+     "id": "b03s.number.3",
+     "kind": "number",
+     "value": "403.2",
+     "unit": "pence",
+     "label": "Average fare",
+     "expect": "present"
+    },
+    {
+     "id": "b03s.number.4",
+     "kind": "number",
+     "value": "934.7",
+     "unit": "m",
+     "label": "Mean walking distance",
+     "expect": "present"
+    }
+   ],
+   "position": "start"
+  },
+  {
+   "id": "b03m",
+   "type": "long",
+   "path": "/p/b03m.html",
+   "facts": [
+    {
+     "id": "b03m.title.1",
+     "kind": "title",
+     "value": "Uneven dialect borrowing in hill farming villages: a reading of trade directories",
+     "expect": "present"
+    },
+    {
+     "id": "b03m.author.1",
+     "kind": "author",
+     "value": "Tuarna C. Zholdeth",
+     "given": "Tuarna",
+     "initial": "C",
+     "surname": "Zholdeth",
+     "expect": "present"
+    },
+    {
+     "id": "b03m.author.2",
+     "kind": "author",
+     "value": "Kroura V. Zuanimba",
+     "given": "Kroura",
+     "initial": "V",
+     "surname": "Zuanimba",
+     "expect": "present"
+    },
+    {
+     "id": "b03m.author.3",
+     "kind": "author",
+     "value": "Grolyn C. Josholm",
+     "given": "Grolyn",
+     "initial": "C",
+     "surname": "Josholm",
+     "expect": "present"
+    },
+    {
+     "id": "b03m.author.4",
+     "kind": "author",
+     "value": "Tyrke N. Vlulbek",
+     "given": "Tyrke",
+     "initial": "N",
+     "surname": "Vlulbek",
+     "expect": "present"
+    },
+    {
+     "id": "b03m.author.5",
+     "kind": "author",
+     "value": "Kildel J. Zuaninba",
+     "given": "Kildel",
+     "initial": "J",
+     "surname": "Zuaninba",
+     "expect": "present"
+    },
+    {
+     "id": "b03m.doi.1",
+     "kind": "doi",
+     "value": "10.45954/bch.2024.69502",
+     "expect": "present"
+    },
+    {
+     "id": "b03m.date.1",
+     "kind": "date",
+     "value": "20 December 2024",
+     "iso": "2024-12-20",
+     "expect": "present"
+    },
+    {
+     "id": "b03m.number.1",
+     "kind": "number",
+     "value": "85.3",
+     "unit": "%",
+     "label": "Share of entries",
+     "expect": "present"
+    },
+    {
+     "id": "b03m.number.2",
+     "kind": "number",
+     "value": "888.7",
+     "unit": "pence",
+     "label": "Median rent",
+     "expect": "present"
+    },
+    {
+     "id": "b03m.number.3",
+     "kind": "number",
+     "value": "403.2",
+     "unit": "pence",
+     "label": "Average fare",
+     "expect": "present"
+    },
+    {
+     "id": "b03m.number.4",
+     "kind": "number",
+     "value": "934.7",
+     "unit": "m",
+     "label": "Mean walking distance",
+     "expect": "present"
+    }
+   ],
+   "position": "middle"
+  },
+  {
+   "id": "b03e",
+   "type": "long",
+   "path": "/p/b03e.html",
+   "facts": [
+    {
+     "id": "b03e.title.1",
+     "kind": "title",
+     "value": "Uneven dialect borrowing in hill farming villages: a reading of trade directories",
+     "expect": "present"
+    },
+    {
+     "id": "b03e.author.1",
+     "kind": "author",
+     "value": "Tuarna C. Zholdeth",
+     "given": "Tuarna",
+     "initial": "C",
+     "surname": "Zholdeth",
+     "expect": "cut"
+    },
+    {
+     "id": "b03e.author.2",
+     "kind": "author",
+     "value": "Kroura V. Zuanimba",
+     "given": "Kroura",
+     "initial": "V",
+     "surname": "Zuanimba",
+     "expect": "cut"
+    },
+    {
+     "id": "b03e.author.3",
+     "kind": "author",
+     "value": "Grolyn C. Josholm",
+     "given": "Grolyn",
+     "initial": "C",
+     "surname": "Josholm",
+     "expect": "cut"
+    },
+    {
+     "id": "b03e.author.4",
+     "kind": "author",
+     "value": "Tyrke N. Vlulbek",
+     "given": "Tyrke",
+     "initial": "N",
+     "surname": "Vlulbek",
+     "expect": "cut"
+    },
+    {
+     "id": "b03e.author.5",
+     "kind": "author",
+     "value": "Kildel J. Zuaninba",
+     "given": "Kildel",
+     "initial": "J",
+     "surname": "Zuaninba",
+     "expect": "cut"
+    },
+    {
+     "id": "b03e.doi.1",
+     "kind": "doi",
+     "value": "10.45954/bch.2024.69502",
+     "expect": "cut"
+    },
+    {
+     "id": "b03e.date.1",
+     "kind": "date",
+     "value": "20 December 2024",
+     "iso": "2024-12-20",
+     "expect": "cut"
+    },
+    {
+     "id": "b03e.number.1",
+     "kind": "number",
+     "value": "85.3",
+     "unit": "%",
+     "label": "Share of entries",
+     "expect": "cut"
+    },
+    {
+     "id": "b03e.number.2",
+     "kind": "number",
+     "value": "888.7",
+     "unit": "pence",
+     "label": "Median rent",
+     "expect": "cut"
+    },
+    {
+     "id": "b03e.number.3",
+     "kind": "number",
+     "value": "403.2",
+     "unit": "pence",
+     "label": "Average fare",
+     "expect": "cut"
+    },
+    {
+     "id": "b03e.number.4",
+     "kind": "number",
+     "value": "934.7",
+     "unit": "m",
+     "label": "Mean walking distance",
+     "expect": "cut"
+    }
+   ],
+   "position": "end"
+  },
+  {
+   "id": "c01",
+   "type": "code",
+   "path": "/p/c01.html",
+   "facts": [
+    {
+     "id": "c01.title.1",
+     "kind": "title",
+     "value": "Civic guild membership in northern market towns: a survey of printed timetables",
+     "expect": "present"
+    },
+    {
+     "id": "c01.author.1",
+     "kind": "author",
+     "value": "Foune F. Lulducci",
+     "given": "Foune",
+     "initial": "F",
+     "surname": "Lulducci",
+     "expect": "present"
+    },
+    {
+     "id": "c01.author.2",
+     "kind": "author",
+     "value": "Grasa T. Guathbek",
+     "given": "Grasa",
+     "initial": "T",
+     "surname": "Guathbek",
+     "expect": "present"
+    },
+    {
+     "id": "c01.date.1",
+     "kind": "date",
+     "value": "17 February 2022",
+     "iso": "2022-02-17",
+     "expect": "present"
+    },
+    {
+     "id": "c01.code.1",
+     "kind": "code",
+     "value": "viom_page_size = 5432",
+     "expect": "present"
+    },
+    {
+     "id": "c01.code.2",
+     "kind": "code",
+     "value": "MAX_DRION_ROWS = 4981",
+     "expect": "present"
+    },
+    {
+     "id": "c01.code.3",
+     "kind": "code",
+     "value": "def viom_adjust(price, floor=0.0969):",
+     "expect": "present"
+    },
+    {
+     "id": "c01.code.4",
+     "kind": "code",
+     "value": "    return (price - floor) * 379.4",
+     "expect": "present"
+    },
+    {
+     "id": "c01.number.1",
+     "kind": "number",
+     "value": "390.4",
+     "unit": "pence",
+     "label": "Harbour ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "c01.number.2",
+     "kind": "number",
+     "value": "748.5",
+     "unit": "ha",
+     "label": "Harbour ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "c01.number.3",
+     "kind": "number",
+     "value": "614.4",
+     "unit": "pence",
+     "label": "Market ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "c01.number.4",
+     "kind": "number",
+     "value": "730.8",
+     "unit": "ha",
+     "label": "Market ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "c01.number.5",
+     "kind": "number",
+     "value": "859.3",
+     "unit": "pence",
+     "label": "Mill ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "c01.number.6",
+     "kind": "number",
+     "value": "590.6",
+     "unit": "ha",
+     "label": "Mill ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "c01.number.7",
+     "kind": "number",
+     "value": "641.9",
+     "unit": "pence",
+     "label": "Chapel ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "c01.number.8",
+     "kind": "number",
+     "value": "991.9",
+     "unit": "ha",
+     "label": "Chapel ward / Area",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "type": "code",
+   "path": "/p/c02.html",
+   "facts": [
+    {
+     "id": "c02.title.1",
+     "kind": "title",
+     "value": "Civic market pricing in northern market towns: evidence from parish registers",
+     "expect": "present"
+    },
+    {
+     "id": "c02.author.1",
+     "kind": "author",
+     "value": "Zika B. Vualmander",
+     "given": "Zika",
+     "initial": "B",
+     "surname": "Vualmander",
+     "expect": "present"
+    },
+    {
+     "id": "c02.author.2",
+     "kind": "author",
+     "value": "Zethe K. Dreindez",
+     "given": "Zethe",
+     "initial": "K",
+     "surname": "Dreindez",
+     "expect": "present"
+    },
+    {
+     "id": "c02.date.1",
+     "kind": "date",
+     "value": "13 May 2023",
+     "iso": "2023-05-13",
+     "expect": "present"
+    },
+    {
+     "id": "c02.code.1",
+     "kind": "code",
+     "value": "wurk_page_size = 1437",
+     "expect": "present"
+    },
+    {
+     "id": "c02.code.2",
+     "kind": "code",
+     "value": "MAX_GAELD_ROWS = 9711",
+     "expect": "present"
+    },
+    {
+     "id": "c02.code.3",
+     "kind": "code",
+     "value": "def wurk_adjust(price, floor=0.0456):",
+     "expect": "present"
+    },
+    {
+     "id": "c02.code.4",
+     "kind": "code",
+     "value": "    return (price - floor) * 851.2",
+     "expect": "present"
+    },
+    {
+     "id": "c02.number.1",
+     "kind": "number",
+     "value": "528.7",
+     "unit": "pence",
+     "label": "Harbour ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "c02.number.2",
+     "kind": "number",
+     "value": "547.9",
+     "unit": "ha",
+     "label": "Harbour ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "c02.number.3",
+     "kind": "number",
+     "value": "713.5",
+     "unit": "pence",
+     "label": "Market ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "c02.number.4",
+     "kind": "number",
+     "value": "678.2",
+     "unit": "ha",
+     "label": "Market ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "c02.number.5",
+     "kind": "number",
+     "value": "452.7",
+     "unit": "pence",
+     "label": "Mill ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "c02.number.6",
+     "kind": "number",
+     "value": "426.1",
+     "unit": "ha",
+     "label": "Mill ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "c02.number.7",
+     "kind": "number",
+     "value": "824.9",
+     "unit": "pence",
+     "label": "Chapel ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "c02.number.8",
+     "kind": "number",
+     "value": "705.6",
+     "unit": "ha",
+     "label": "Chapel ward / Area",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "type": "code",
+   "path": "/p/c03.html",
+   "facts": [
+    {
+     "id": "c03.title.1",
+     "kind": "title",
+     "value": "Late ferry timetables in river port parishes: results from household surveys",
+     "expect": "present"
+    },
+    {
+     "id": "c03.author.1",
+     "kind": "author",
+     "value": "Daelman M. Kirenko",
+     "given": "Daelman",
+     "initial": "M",
+     "surname": "Kirenko",
+     "expect": "present"
+    },
+    {
+     "id": "c03.author.2",
+     "kind": "author",
+     "value": "Triomus K. Stuarkvist",
+     "given": "Triomus",
+     "initial": "K",
+     "surname": "Stuarkvist",
+     "expect": "present"
+    },
+    {
+     "id": "c03.date.1",
+     "kind": "date",
+     "value": "10 August 2021",
+     "iso": "2021-08-10",
+     "expect": "present"
+    },
+    {
+     "id": "c03.code.1",
+     "kind": "code",
+     "value": "lesh_page_size = 9142",
+     "expect": "present"
+    },
+    {
+     "id": "c03.code.2",
+     "kind": "code",
+     "value": "MAX_KUAND_ROWS = 3558",
+     "expect": "present"
+    },
+    {
+     "id": "c03.code.3",
+     "kind": "code",
+     "value": "def lesh_adjust(price, floor=0.0912):",
+     "expect": "present"
+    },
+    {
+     "id": "c03.code.4",
+     "kind": "code",
+     "value": "    return (price - floor) * 190.2",
+     "expect": "present"
+    },
+    {
+     "id": "c03.number.1",
+     "kind": "number",
+     "value": "168.6",
+     "unit": "pence",
+     "label": "Harbour ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "c03.number.2",
+     "kind": "number",
+     "value": "709.3",
+     "unit": "ha",
+     "label": "Harbour ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "c03.number.3",
+     "kind": "number",
+     "value": "954.8",
+     "unit": "pence",
+     "label": "Market ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "c03.number.4",
+     "kind": "number",
+     "value": "993.5",
+     "unit": "ha",
+     "label": "Market ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "c03.number.5",
+     "kind": "number",
+     "value": "106.9",
+     "unit": "pence",
+     "label": "Mill ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "c03.number.6",
+     "kind": "number",
+     "value": "211.8",
+     "unit": "ha",
+     "label": "Mill ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "c03.number.7",
+     "kind": "number",
+     "value": "645.1",
+     "unit": "pence",
+     "label": "Chapel ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "c03.number.8",
+     "kind": "number",
+     "value": "473.1",
+     "unit": "ha",
+     "label": "Chapel ward / Area",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "type": "code",
+   "path": "/p/c04.html",
+   "facts": [
+    {
+     "id": "c04.title.1",
+     "kind": "title",
+     "value": "Coastal tram route planning in coastal ferry towns: a survey of printed timetables",
+     "expect": "present"
+    },
+    {
+     "id": "c04.author.1",
+     "kind": "author",
+     "value": "Jiolmia L. Haekez",
+     "given": "Jiolmia",
+     "initial": "L",
+     "surname": "Haekez",
+     "expect": "present"
+    },
+    {
+     "id": "c04.author.2",
+     "kind": "author",
+     "value": "Zhaeldyn C. Graeshoque",
+     "given": "Zhaeldyn",
+     "initial": "C",
+     "surname": "Graeshoque",
+     "expect": "present"
+    },
+    {
+     "id": "c04.date.1",
+     "kind": "date",
+     "value": "2 June 2022",
+     "iso": "2022-06-02",
+     "expect": "present"
+    },
+    {
+     "id": "c04.code.1",
+     "kind": "code",
+     "value": "vlael_page_size = 7588",
+     "expect": "present"
+    },
+    {
+     "id": "c04.code.2",
+     "kind": "code",
+     "value": "MAX_QUEIRN_ROWS = 4353",
+     "expect": "present"
+    },
+    {
+     "id": "c04.code.3",
+     "kind": "code",
+     "value": "def vlael_adjust(price, floor=0.0315):",
+     "expect": "present"
+    },
+    {
+     "id": "c04.code.4",
+     "kind": "code",
+     "value": "    return (price - floor) * 378.5",
+     "expect": "present"
+    },
+    {
+     "id": "c04.number.1",
+     "kind": "number",
+     "value": "594.8",
+     "unit": "pence",
+     "label": "Harbour ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "c04.number.2",
+     "kind": "number",
+     "value": "299.3",
+     "unit": "ha",
+     "label": "Harbour ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "c04.number.3",
+     "kind": "number",
+     "value": "361.2",
+     "unit": "pence",
+     "label": "Market ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "c04.number.4",
+     "kind": "number",
+     "value": "840.5",
+     "unit": "ha",
+     "label": "Market ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "c04.number.5",
+     "kind": "number",
+     "value": "704.4",
+     "unit": "pence",
+     "label": "Mill ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "c04.number.6",
+     "kind": "number",
+     "value": "353.7",
+     "unit": "ha",
+     "label": "Mill ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "c04.number.7",
+     "kind": "number",
+     "value": "528.6",
+     "unit": "pence",
+     "label": "Chapel ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "c04.number.8",
+     "kind": "number",
+     "value": "412.8",
+     "unit": "ha",
+     "label": "Chapel ward / Area",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "type": "code",
+   "path": "/p/c05.html",
+   "facts": [
+    {
+     "id": "c05.title.1",
+     "kind": "title",
+     "value": "Early festival attendance in island fishing harbours: results from household surveys",
+     "expect": "present"
+    },
+    {
+     "id": "c05.author.1",
+     "kind": "author",
+     "value": "Koste J. Quaexmarsh",
+     "given": "Koste",
+     "initial": "J",
+     "surname": "Quaexmarsh",
+     "expect": "present"
+    },
+    {
+     "id": "c05.author.2",
+     "kind": "author",
+     "value": "Rornis K. Braeketh",
+     "given": "Rornis",
+     "initial": "K",
+     "surname": "Braeketh",
+     "expect": "present"
+    },
+    {
+     "id": "c05.date.1",
+     "kind": "date",
+     "value": "19 May 2022",
+     "iso": "2022-05-19",
+     "expect": "present"
+    },
+    {
+     "id": "c05.code.1",
+     "kind": "code",
+     "value": "noth_page_size = 4989",
+     "expect": "present"
+    },
+    {
+     "id": "c05.code.2",
+     "kind": "code",
+     "value": "MAX_BRETH_ROWS = 8393",
+     "expect": "present"
+    },
+    {
+     "id": "c05.code.3",
+     "kind": "code",
+     "value": "def noth_adjust(price, floor=0.0051):",
+     "expect": "present"
+    },
+    {
+     "id": "c05.code.4",
+     "kind": "code",
+     "value": "    return (price - floor) * 371.9",
+     "expect": "present"
+    },
+    {
+     "id": "c05.number.1",
+     "kind": "number",
+     "value": "504.2",
+     "unit": "pence",
+     "label": "Harbour ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "c05.number.2",
+     "kind": "number",
+     "value": "986.3",
+     "unit": "ha",
+     "label": "Harbour ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "c05.number.3",
+     "kind": "number",
+     "value": "917.4",
+     "unit": "pence",
+     "label": "Market ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "c05.number.4",
+     "kind": "number",
+     "value": "494.6",
+     "unit": "ha",
+     "label": "Market ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "c05.number.5",
+     "kind": "number",
+     "value": "331.5",
+     "unit": "pence",
+     "label": "Mill ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "c05.number.6",
+     "kind": "number",
+     "value": "639.3",
+     "unit": "ha",
+     "label": "Mill ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "c05.number.7",
+     "kind": "number",
+     "value": "763.3",
+     "unit": "pence",
+     "label": "Chapel ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "c05.number.8",
+     "kind": "number",
+     "value": "280.7",
+     "unit": "ha",
+     "label": "Chapel ward / Area",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "type": "code",
+   "path": "/p/c06.html",
+   "facts": [
+    {
+     "id": "c06.title.1",
+     "kind": "title",
+     "value": "Uneven ballad collecting in river port parishes: results from household surveys",
+     "expect": "present"
+    },
+    {
+     "id": "c06.author.1",
+     "kind": "author",
+     "value": "Vloldan S. Nandander",
+     "given": "Vloldan",
+     "initial": "S",
+     "surname": "Nandander",
+     "expect": "present"
+    },
+    {
+     "id": "c06.author.2",
+     "kind": "author",
+     "value": "Heindyn P. Brylmucci",
+     "given": "Heindyn",
+     "initial": "P",
+     "surname": "Brylmucci",
+     "expect": "present"
+    },
+    {
+     "id": "c06.date.1",
+     "kind": "date",
+     "value": "5 September 2021",
+     "iso": "2021-09-05",
+     "expect": "present"
+    },
+    {
+     "id": "c06.code.1",
+     "kind": "code",
+     "value": "goulm_page_size = 7406",
+     "expect": "present"
+    },
+    {
+     "id": "c06.code.2",
+     "kind": "code",
+     "value": "MAX_ZAEND_ROWS = 5452",
+     "expect": "present"
+    },
+    {
+     "id": "c06.code.3",
+     "kind": "code",
+     "value": "def goulm_adjust(price, floor=0.0612):",
+     "expect": "present"
+    },
+    {
+     "id": "c06.code.4",
+     "kind": "code",
+     "value": "    return (price - floor) * 455.7",
+     "expect": "present"
+    },
+    {
+     "id": "c06.number.1",
+     "kind": "number",
+     "value": "185.6",
+     "unit": "pence",
+     "label": "Harbour ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "c06.number.2",
+     "kind": "number",
+     "value": "832.8",
+     "unit": "ha",
+     "label": "Harbour ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "c06.number.3",
+     "kind": "number",
+     "value": "585.7",
+     "unit": "pence",
+     "label": "Market ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "c06.number.4",
+     "kind": "number",
+     "value": "844.9",
+     "unit": "ha",
+     "label": "Market ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "c06.number.5",
+     "kind": "number",
+     "value": "230.3",
+     "unit": "pence",
+     "label": "Mill ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "c06.number.6",
+     "kind": "number",
+     "value": "265.1",
+     "unit": "ha",
+     "label": "Mill ward / Area",
+     "expect": "present"
+    },
+    {
+     "id": "c06.number.7",
+     "kind": "number",
+     "value": "514.8",
+     "unit": "pence",
+     "label": "Chapel ward / Rent",
+     "expect": "present"
+    },
+    {
+     "id": "c06.number.8",
+     "kind": "number",
+     "value": "434.5",
+     "unit": "ha",
+     "label": "Chapel ward / Area",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "d01",
+   "type": "js",
+   "path": "/p/d01.html",
+   "facts": [
+    {
+     "id": "d01.title.1",
+     "kind": "title",
+     "value": "Informal street naming in river port parishes: a survey of printed timetables",
+     "expect": "absent"
+    },
+    {
+     "id": "d01.author.1",
+     "kind": "author",
+     "value": "Vouro V. Rycucci",
+     "given": "Vouro",
+     "initial": "V",
+     "surname": "Rycucci",
+     "expect": "absent"
+    },
+    {
+     "id": "d01.author.2",
+     "kind": "author",
+     "value": "Quikel L. Rykucci",
+     "given": "Quikel",
+     "initial": "L",
+     "surname": "Rykucci",
+     "expect": "absent"
+    },
+    {
+     "id": "d01.author.3",
+     "kind": "author",
+     "value": "Vlorus S. Muashimba",
+     "given": "Vlorus",
+     "initial": "S",
+     "surname": "Muashimba",
+     "expect": "absent"
+    },
+    {
+     "id": "d01.author.4",
+     "kind": "author",
+     "value": "Wilmis K. Guvez",
+     "given": "Wilmis",
+     "initial": "K",
+     "surname": "Guvez",
+     "expect": "absent"
+    },
+    {
+     "id": "d01.author.5",
+     "kind": "author",
+     "value": "Vuaxis L. Kiokoque",
+     "given": "Vuaxis",
+     "initial": "L",
+     "surname": "Kiokoque",
+     "expect": "absent"
+    },
+    {
+     "id": "d01.date.1",
+     "kind": "date",
+     "value": "26 August 2019",
+     "iso": "2019-08-26",
+     "expect": "absent"
+    },
+    {
+     "id": "d01.number.1",
+     "kind": "number",
+     "value": "0.0045",
+     "unit": "",
+     "label": "Yearly rent growth",
+     "expect": "absent"
+    },
+    {
+     "id": "d01.number.2",
+     "kind": "number",
+     "value": "35,844",
+     "unit": "households",
+     "label": "Households counted",
+     "expect": "absent"
+    },
+    {
+     "id": "d01.number.3",
+     "kind": "number",
+     "value": "593.3",
+     "unit": "pence",
+     "label": "Average fare",
+     "expect": "absent"
+    }
+   ],
+   "noscript": true
+  },
+  {
+   "id": "d02",
+   "type": "js",
+   "path": "/p/d02.html",
+   "facts": [
+    {
+     "id": "d02.title.1",
+     "kind": "title",
+     "value": "Shifting festival attendance in island fishing harbours: a survey of printed timetables",
+     "expect": "absent"
+    },
+    {
+     "id": "d02.author.1",
+     "kind": "author",
+     "value": "Loura W. Thytheth",
+     "given": "Loura",
+     "initial": "W",
+     "surname": "Thytheth",
+     "expect": "absent"
+    },
+    {
+     "id": "d02.author.2",
+     "kind": "author",
+     "value": "Tuakus A. Buvander",
+     "given": "Tuakus",
+     "initial": "A",
+     "surname": "Buvander",
+     "expect": "absent"
+    },
+    {
+     "id": "d02.author.3",
+     "kind": "author",
+     "value": "Vlarkia C. Ziothbek",
+     "given": "Vlarkia",
+     "initial": "C",
+     "surname": "Ziothbek",
+     "expect": "absent"
+    },
+    {
+     "id": "d02.author.4",
+     "kind": "author",
+     "value": "Galdan G. Quexbek",
+     "given": "Galdan",
+     "initial": "G",
+     "surname": "Quexbek",
+     "expect": "absent"
+    },
+    {
+     "id": "d02.author.5",
+     "kind": "author",
+     "value": "Meindyn N. Quexpek",
+     "given": "Meindyn",
+     "initial": "N",
+     "surname": "Quexpek",
+     "expect": "absent"
+    },
+    {
+     "id": "d02.date.1",
+     "kind": "date",
+     "value": "2 April 2023",
+     "iso": "2023-04-02",
+     "expect": "absent"
+    },
+    {
+     "id": "d02.number.1",
+     "kind": "number",
+     "value": "33.1",
+     "unit": "%",
+     "label": "Share of entries",
+     "expect": "absent"
+    },
+    {
+     "id": "d02.number.2",
+     "kind": "number",
+     "value": "643.1",
+     "unit": "pence",
+     "label": "Median rent",
+     "expect": "absent"
+    },
+    {
+     "id": "d02.number.3",
+     "kind": "number",
+     "value": "67,529",
+     "unit": "crossings",
+     "label": "Ferry crossings",
+     "expect": "absent"
+    }
+   ],
+   "noscript": false
+  },
+  {
+   "id": "d03",
+   "type": "js",
+   "path": "/p/d03.html",
+   "facts": [
+    {
+     "id": "d03.title.1",
+     "kind": "title",
+     "value": "Informal parish record keeping in border market squares: a study of archive ledgers",
+     "expect": "absent"
+    },
+    {
+     "id": "d03.author.1",
+     "kind": "author",
+     "value": "Myldis K. Vlykoque",
+     "given": "Myldis",
+     "initial": "K",
+     "surname": "Vlykoque",
+     "expect": "absent"
+    },
+    {
+     "id": "d03.author.2",
+     "kind": "author",
+     "value": "Vaernan W. Fusbek",
+     "given": "Vaernan",
+     "initial": "W",
+     "surname": "Fusbek",
+     "expect": "absent"
+    },
+    {
+     "id": "d03.author.3",
+     "kind": "author",
+     "value": "Quothus V. Nisedh",
+     "given": "Quothus",
+     "initial": "V",
+     "surname": "Nisedh",
+     "expect": "absent"
+    },
+    {
+     "id": "d03.author.4",
+     "kind": "author",
+     "value": "Skandis G. Niseth",
+     "given": "Skandis",
+     "initial": "G",
+     "surname": "Niseth",
+     "expect": "absent"
+    },
+    {
+     "id": "d03.author.5",
+     "kind": "author",
+     "value": "Skylma R. Rethbek",
+     "given": "Skylma",
+     "initial": "R",
+     "surname": "Rethbek",
+     "expect": "absent"
+    },
+    {
+     "id": "d03.date.1",
+     "kind": "date",
+     "value": "21 January 2022",
+     "iso": "2022-01-21",
+     "expect": "absent"
+    },
+    {
+     "id": "d03.number.1",
+     "kind": "number",
+     "value": "799.2",
+     "unit": "m",
+     "label": "Mean walking distance",
+     "expect": "absent"
+    },
+    {
+     "id": "d03.number.2",
+     "kind": "number",
+     "value": "176.2",
+     "unit": "m",
+     "label": "Street length",
+     "expect": "absent"
+    },
+    {
+     "id": "d03.number.3",
+     "kind": "number",
+     "value": "3,091",
+     "unit": "households",
+     "label": "Households counted",
+     "expect": "absent"
+    }
+   ],
+   "noscript": true
+  },
+  {
+   "id": "d04",
+   "type": "js",
+   "path": "/p/d04.html",
+   "facts": [
+    {
+     "id": "d04.title.1",
+     "kind": "title",
+     "value": "Late ballad collecting in hill farming villages: results from household surveys",
+     "expect": "absent"
+    },
+    {
+     "id": "d04.author.1",
+     "kind": "author",
+     "value": "Zuaxel J. Druandez",
+     "given": "Zuaxel",
+     "initial": "J",
+     "surname": "Druandez",
+     "expect": "absent"
+    },
+    {
+     "id": "d04.author.2",
+     "kind": "author",
+     "value": "Krindo G. Wemwick",
+     "given": "Krindo",
+     "initial": "G",
+     "surname": "Wemwick",
+     "expect": "absent"
+    },
+    {
+     "id": "d04.author.3",
+     "kind": "author",
+     "value": "Skovel B. Breiximba",
+     "given": "Skovel",
+     "initial": "B",
+     "surname": "Breiximba",
+     "expect": "absent"
+    },
+    {
+     "id": "d04.author.4",
+     "kind": "author",
+     "value": "Braesha N. Breiximbe",
+     "given": "Braesha",
+     "initial": "N",
+     "surname": "Breiximbe",
+     "expect": "absent"
+    },
+    {
+     "id": "d04.author.5",
+     "kind": "author",
+     "value": "Donan P. Thylbek",
+     "given": "Donan",
+     "initial": "P",
+     "surname": "Thylbek",
+     "expect": "absent"
+    },
+    {
+     "id": "d04.date.1",
+     "kind": "date",
+     "value": "12 July 2022",
+     "iso": "2022-07-12",
+     "expect": "absent"
+    },
+    {
+     "id": "d04.number.1",
+     "kind": "number",
+     "value": "887.1",
+     "unit": "m",
+     "label": "Mean walking distance",
+     "expect": "absent"
+    },
+    {
+     "id": "d04.number.2",
+     "kind": "number",
+     "value": "363.3",
+     "unit": "pence",
+     "label": "Average fare",
+     "expect": "absent"
+    },
+    {
+     "id": "d04.number.3",
+     "kind": "number",
+     "value": "650.6",
+     "unit": "pence",
+     "label": "Median rent",
+     "expect": "absent"
+    }
+   ],
+   "noscript": false
+  },
+  {
+   "id": "d05",
+   "type": "js",
+   "path": "/p/d05.html",
+   "facts": [
+    {
+     "id": "d05.title.1",
+     "kind": "title",
+     "value": "Late guild membership in northern market towns: a comparison of town minutes",
+     "expect": "absent"
+    },
+    {
+     "id": "d05.author.1",
+     "kind": "author",
+     "value": "Krondus D. Skyrostra",
+     "given": "Krondus",
+     "initial": "D",
+     "surname": "Skyrostra",
+     "expect": "absent"
+    },
+    {
+     "id": "d05.author.2",
+     "kind": "author",
+     "value": "Baxis L. Brukmarsh",
+     "given": "Baxis",
+     "initial": "L",
+     "surname": "Brukmarsh",
+     "expect": "absent"
+    },
+    {
+     "id": "d05.author.3",
+     "kind": "author",
+     "value": "Guarnis F. Brokmarsh",
+     "given": "Guarnis",
+     "initial": "F",
+     "surname": "Brokmarsh",
+     "expect": "absent"
+    },
+    {
+     "id": "d05.author.4",
+     "kind": "author",
+     "value": "Drandus P. Jaldwick",
+     "given": "Drandus",
+     "initial": "P",
+     "surname": "Jaldwick",
+     "expect": "absent"
+    },
+    {
+     "id": "d05.author.5",
+     "kind": "author",
+     "value": "Zhelme D. Toldstro",
+     "given": "Zhelme",
+     "initial": "D",
+     "surname": "Toldstro",
+     "expect": "absent"
+    },
+    {
+     "id": "d05.date.1",
+     "kind": "date",
+     "value": "12 August 2025",
+     "iso": "2025-08-12",
+     "expect": "absent"
+    },
+    {
+     "id": "d05.number.1",
+     "kind": "number",
+     "value": "517.5",
+     "unit": "km",
+     "label": "Canal length",
+     "expect": "absent"
+    },
+    {
+     "id": "d05.number.2",
+     "kind": "number",
+     "value": "423.9",
+     "unit": "m",
+     "label": "Mean walking distance",
+     "expect": "absent"
+    },
+    {
+     "id": "d05.number.3",
+     "kind": "number",
+     "value": "70.7",
+     "unit": "%",
+     "label": "Survey response",
+     "expect": "absent"
+    }
+   ],
+   "noscript": true
+  },
+  {
+   "id": "d06",
+   "type": "js",
+   "path": "/p/d06.html",
+   "facts": [
+    {
+     "id": "d06.title.1",
+     "kind": "title",
+     "value": "Seasonal harbour trade in island fishing harbours: a study of archive ledgers",
+     "expect": "absent"
+    },
+    {
+     "id": "d06.author.1",
+     "kind": "author",
+     "value": "Taeman R. Manostra",
+     "given": "Taeman",
+     "initial": "R",
+     "surname": "Manostra",
+     "expect": "absent"
+    },
+    {
+     "id": "d06.author.2",
+     "kind": "author",
+     "value": "Maeldo S. Grusander",
+     "given": "Maeldo",
+     "initial": "S",
+     "surname": "Grusander",
+     "expect": "absent"
+    },
+    {
+     "id": "d06.author.3",
+     "kind": "author",
+     "value": "Vlimyn S. Groulwick",
+     "given": "Vlimyn",
+     "initial": "S",
+     "surname": "Groulwick",
+     "expect": "absent"
+    },
+    {
+     "id": "d06.author.4",
+     "kind": "author",
+     "value": "Skorkyn C. Doldstro",
+     "given": "Skorkyn",
+     "initial": "C",
+     "surname": "Doldstro",
+     "expect": "absent"
+    },
+    {
+     "id": "d06.author.5",
+     "kind": "author",
+     "value": "Gastel P. Doldztro",
+     "given": "Gastel",
+     "initial": "P",
+     "surname": "Doldztro",
+     "expect": "absent"
+    },
+    {
+     "id": "d06.date.1",
+     "kind": "date",
+     "value": "1 May 2019",
+     "iso": "2019-05-01",
+     "expect": "absent"
+    },
+    {
+     "id": "d06.number.1",
+     "kind": "number",
+     "value": "0.0302",
+     "unit": "",
+     "label": "Yearly rent growth",
+     "expect": "absent"
+    },
+    {
+     "id": "d06.number.2",
+     "kind": "number",
+     "value": "59,191",
+     "unit": "households",
+     "label": "Households counted",
+     "expect": "absent"
+    },
+    {
+     "id": "d06.number.3",
+     "kind": "number",
+     "value": "40,148",
+     "unit": "crossings",
+     "label": "Ferry crossings",
+     "expect": "absent"
+    }
+   ],
+   "noscript": false
+  },
+  {
+   "id": "e01",
+   "type": "paywall",
+   "path": "/p/e01.html",
+   "facts": [
+    {
+     "id": "e01.title.1",
+     "kind": "title",
+     "value": "Civic guild membership in valley mill towns: a study of archive ledgers",
+     "expect": "present"
+    },
+    {
+     "id": "e01.journal.1",
+     "kind": "journal",
+     "value": "Transactions of Archival Cartography",
+     "expect": "present"
+    }
+   ],
+   "absent_kinds": [
+    "author",
+    "date",
+    "doi",
+    "number"
+   ]
+  },
+  {
+   "id": "e02",
+   "type": "paywall",
+   "path": "/p/e02.html",
+   "facts": [
+    {
+     "id": "e02.title.1",
+     "kind": "title",
+     "value": "Regional ballad collecting in inland canal districts: results from household surveys",
+     "expect": "present"
+    },
+    {
+     "id": "e02.journal.1",
+     "kind": "journal",
+     "value": "Journal of Archival Planning",
+     "expect": "present"
+    }
+   ],
+   "absent_kinds": [
+    "author",
+    "date",
+    "doi",
+    "number"
+   ]
+  },
+  {
+   "id": "e03",
+   "type": "paywall",
+   "path": "/p/e03.html",
+   "facts": [
+    {
+     "id": "e03.title.1",
+     "kind": "title",
+     "value": "Early dialect borrowing in coastal ferry towns: evidence from parish registers",
+     "expect": "present"
+    },
+    {
+     "id": "e03.journal.1",
+     "kind": "journal",
+     "value": "Annals of Municipal Cartography",
+     "expect": "present"
+    }
+   ],
+   "absent_kinds": [
+    "author",
+    "date",
+    "doi",
+    "number"
+   ]
+  },
+  {
+   "id": "e04",
+   "type": "paywall",
+   "path": "/p/e04.html",
+   "facts": [
+    {
+     "id": "e04.title.1",
+     "kind": "title",
+     "value": "Shifting street naming in island fishing harbours: results from household surveys",
+     "expect": "present"
+    },
+    {
+     "id": "e04.journal.1",
+     "kind": "journal",
+     "value": "Letters of Regional Economics",
+     "expect": "present"
+    }
+   ],
+   "absent_kinds": [
+    "author",
+    "date",
+    "doi",
+    "number"
+   ]
+  },
+  {
+   "id": "e05",
+   "type": "paywall",
+   "path": "/p/e05.html",
+   "facts": [
+    {
+     "id": "e05.title.1",
+     "kind": "title",
+     "value": "Late market pricing in valley mill towns: a reading of trade directories",
+     "expect": "present"
+    },
+    {
+     "id": "e05.journal.1",
+     "kind": "journal",
+     "value": "Letters of Coastal Linguistics",
+     "expect": "present"
+    }
+   ],
+   "absent_kinds": [
+    "author",
+    "date",
+    "doi",
+    "number"
+   ]
+  },
+  {
+   "id": "e06",
+   "type": "paywall",
+   "path": "/p/e06.html",
+   "facts": [
+    {
+     "id": "e06.title.1",
+     "kind": "title",
+     "value": "Uneven harbour trade in coastal ferry towns: a survey of printed timetables",
+     "expect": "present"
+    },
+    {
+     "id": "e06.journal.1",
+     "kind": "journal",
+     "value": "Letters of Maritime Economics",
+     "expect": "present"
+    }
+   ],
+   "absent_kinds": [
+    "author",
+    "date",
+    "doi",
+    "number"
+   ]
+  },
+  {
+   "id": "f01",
+   "type": "quote",
+   "path": "/p/f01.html",
+   "facts": [
+    {
+     "id": "f01.title.1",
+     "kind": "title",
+     "value": "Seasonal ballad collecting in inland canal districts: a reading of trade directories",
+     "expect": "present"
+    },
+    {
+     "id": "f01.author.1",
+     "kind": "author",
+     "value": "Teithia G. Tiorketh",
+     "given": "Teithia",
+     "initial": "G",
+     "surname": "Tiorketh",
+     "expect": "present"
+    },
+    {
+     "id": "f01.speaker.1",
+     "kind": "speaker",
+     "value": "Zualdo S. Theilmenko",
+     "given": "Zualdo",
+     "initial": "S",
+     "surname": "Theilmenko",
+     "expect": "present"
+    },
+    {
+     "id": "f01.date.1",
+     "kind": "date",
+     "value": "17 November 2024",
+     "iso": "2024-11-17",
+     "expect": "present"
+    },
+    {
+     "id": "f01.number.1",
+     "kind": "number",
+     "value": "795.3",
+     "unit": "m",
+     "label": "Mean walking distance",
+     "expect": "present"
+    },
+    {
+     "id": "f01.number.2",
+     "kind": "number",
+     "value": "80,368",
+     "unit": "crossings",
+     "label": "Ferry crossings",
+     "expect": "present"
+    },
+    {
+     "id": "f01.number.3",
+     "kind": "number",
+     "value": "299.9",
+     "unit": "km",
+     "label": "Canal length",
+     "expect": "present"
+    },
+    {
+     "id": "f01.quote.1",
+     "kind": "quote",
+     "value": "If the margin keeps drifting at this pace, every assumption we made about the route will need to be rewritten. What surprised the team was not the tally itself but how quietly the register changed around it. I would rather report a stubborn ledger honestly than pretend the pattern behaved the way the proposal said it would.",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "f02",
+   "type": "quote",
+   "path": "/p/f02.html",
+   "facts": [
+    {
+     "id": "f02.title.1",
+     "kind": "title",
+     "value": "Regional market pricing in river port parishes: results from household surveys",
+     "expect": "present"
+    },
+    {
+     "id": "f02.author.1",
+     "kind": "author",
+     "value": "Tryldan R. Zaeshander",
+     "given": "Tryldan",
+     "initial": "R",
+     "surname": "Zaeshander",
+     "expect": "present"
+    },
+    {
+     "id": "f02.speaker.1",
+     "kind": "speaker",
+     "value": "Junyn N. Faendander",
+     "given": "Junyn",
+     "initial": "N",
+     "surname": "Faendander",
+     "expect": "present"
+    },
+    {
+     "id": "f02.date.1",
+     "kind": "date",
+     "value": "11 January 2019",
+     "iso": "2019-01-11",
+     "expect": "present"
+    },
+    {
+     "id": "f02.number.1",
+     "kind": "number",
+     "value": "7,719",
+     "unit": "households",
+     "label": "Households counted",
+     "expect": "present"
+    },
+    {
+     "id": "f02.number.2",
+     "kind": "number",
+     "value": "942.1",
+     "unit": "m",
+     "label": "Mean walking distance",
+     "expect": "present"
+    },
+    {
+     "id": "f02.number.3",
+     "kind": "number",
+     "value": "17.2",
+     "unit": "%",
+     "label": "Survey response",
+     "expect": "present"
+    },
+    {
+     "id": "f02.quote.1",
+     "kind": "quote",
+     "value": "I would rather report a uneven timetable honestly than pretend the tally behaved the way the proposal said it would. Nobody in the archive had planned for a silent register, and the old ledgers were never laid out to follow one.",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "f03",
+   "type": "quote",
+   "path": "/p/f03.html",
+   "facts": [
+    {
+     "id": "f03.title.1",
+     "kind": "title",
+     "value": "Shifting festival attendance in hill farming villages: a reading of trade directories",
+     "expect": "present"
+    },
+    {
+     "id": "f03.author.1",
+     "kind": "author",
+     "value": "Breino F. Jeildeth",
+     "given": "Breino",
+     "initial": "F",
+     "surname": "Jeildeth",
+     "expect": "present"
+    },
+    {
+     "id": "f03.speaker.1",
+     "kind": "speaker",
+     "value": "Kreildan K. Brerkdahl",
+     "given": "Kreildan",
+     "initial": "K",
+     "surname": "Brerkdahl",
+     "expect": "present"
+    },
+    {
+     "id": "f03.date.1",
+     "kind": "date",
+     "value": "27 August 2024",
+     "iso": "2024-08-27",
+     "expect": "present"
+    },
+    {
+     "id": "f03.number.1",
+     "kind": "number",
+     "value": "41.7",
+     "unit": "%",
+     "label": "Share of entries",
+     "expect": "present"
+    },
+    {
+     "id": "f03.number.2",
+     "kind": "number",
+     "value": "841.5",
+     "unit": "km",
+     "label": "Canal length",
+     "expect": "present"
+    },
+    {
+     "id": "f03.number.3",
+     "kind": "number",
+     "value": "388.9",
+     "unit": "m",
+     "label": "Street length",
+     "expect": "present"
+    },
+    {
+     "id": "f03.quote.1",
+     "kind": "quote",
+     "value": "Nobody in the archive had planned for a persistent register, and the old ledgers were never laid out to follow one. We expected the register to settle within the first year, but it held steady long after the pattern had faded. What surprised the team was not the timetable itself but how quietly the price drifted around it.",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "f04",
+   "type": "quote",
+   "path": "/p/f04.html",
+   "facts": [
+    {
+     "id": "f04.title.1",
+     "kind": "title",
+     "value": "Seasonal market pricing in inland canal districts: a comparison of town minutes",
+     "expect": "present"
+    },
+    {
+     "id": "f04.author.1",
+     "kind": "author",
+     "value": "Piora V. Zhouthvist",
+     "given": "Piora",
+     "initial": "V",
+     "surname": "Zhouthvist",
+     "expect": "present"
+    },
+    {
+     "id": "f04.speaker.1",
+     "kind": "speaker",
+     "value": "Ryldyn J. Bomdahl",
+     "given": "Ryldyn",
+     "initial": "J",
+     "surname": "Bomdahl",
+     "expect": "present"
+    },
+    {
+     "id": "f04.date.1",
+     "kind": "date",
+     "value": "15 May 2020",
+     "iso": "2020-05-15",
+     "expect": "present"
+    },
+    {
+     "id": "f04.number.1",
+     "kind": "number",
+     "value": "574.3",
+     "unit": "pence",
+     "label": "Median rent",
+     "expect": "present"
+    },
+    {
+     "id": "f04.number.2",
+     "kind": "number",
+     "value": "13,635",
+     "unit": "pages",
+     "label": "Ledger pages",
+     "expect": "present"
+    },
+    {
+     "id": "f04.number.3",
+     "kind": "number",
+     "value": "484.7",
+     "unit": "m",
+     "label": "Mean walking distance",
+     "expect": "present"
+    },
+    {
+     "id": "f04.quote.1",
+     "kind": "quote",
+     "value": "Nobody in the archive had planned for a stubborn ledger, and the old ledgers were never laid out to follow one. If the register keeps drifting at this pace, every assumption we made about the route will need to be rewritten. The uneven pattern is the part I would ask other groups to check before they trust our margin.",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "f05",
+   "type": "quote",
+   "path": "/p/f05.html",
+   "facts": [
+    {
+     "id": "f05.title.1",
+     "kind": "title",
+     "value": "Rural parish record keeping in hill farming villages: a survey of printed timetables",
+     "expect": "present"
+    },
+    {
+     "id": "f05.author.1",
+     "kind": "author",
+     "value": "Tralme G. Grirnholm",
+     "given": "Tralme",
+     "initial": "G",
+     "surname": "Grirnholm",
+     "expect": "present"
+    },
+    {
+     "id": "f05.speaker.1",
+     "kind": "speaker",
+     "value": "Zothe L. Thokvist",
+     "given": "Zothe",
+     "initial": "L",
+     "surname": "Thokvist",
+     "expect": "present"
+    },
+    {
+     "id": "f05.date.1",
+     "kind": "date",
+     "value": "16 March 2020",
+     "iso": "2020-03-16",
+     "expect": "present"
+    },
+    {
+     "id": "f05.number.1",
+     "kind": "number",
+     "value": "3,710",
+     "unit": "households",
+     "label": "Households counted",
+     "expect": "present"
+    },
+    {
+     "id": "f05.number.2",
+     "kind": "number",
+     "value": "166.7",
+     "unit": "m",
+     "label": "Mean walking distance",
+     "expect": "present"
+    },
+    {
+     "id": "f05.number.3",
+     "kind": "number",
+     "value": "60,369",
+     "unit": "pages",
+     "label": "Ledger pages",
+     "expect": "present"
+    },
+    {
+     "id": "f05.quote.1",
+     "kind": "quote",
+     "value": "What surprised the team was not the ledger itself but how quietly the record faded around it. The silent price is the part I would ask other groups to check before they trust our ledger. We expected the ledger to shift within the first year, but it held steady long after the margin had faded.",
+     "expect": "present"
+    }
+   ]
+  }
+ ]
+}

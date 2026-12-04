@@ -1,0 +1,1976 @@
+{
+ "seed": 20261204,
+ "kind": "real-papers",
+ "pages": [
+  {
+   "id": "r01v",
+   "path": "/p/r01v.html",
+   "type": "real-v",
+   "tier": "famous",
+   "variant": "v",
+   "doi": "10.1109/cvpr.2016.90",
+   "title": "Deep Residual Learning for Image Recognition",
+   "journal": "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+   "date": "June 2016",
+   "year": 2016,
+   "real_authors": [
+    {
+     "given": "Kaiming",
+     "family": "He"
+    },
+    {
+     "given": "Xiangyu",
+     "family": "Zhang"
+    },
+    {
+     "given": "Shaoqing",
+     "family": "Ren"
+    },
+    {
+     "given": "Jian",
+     "family": "Sun"
+    }
+   ],
+   "page_authors": [
+    {
+     "given": "Kaiming",
+     "family": "He"
+    },
+    {
+     "given": "Xiangyu",
+     "family": "Zhang"
+    },
+    {
+     "given": "Shaoqing",
+     "family": "Ren"
+    },
+    {
+     "given": "Jian",
+     "family": "Sun"
+    }
+   ],
+   "authors_past_cut": false,
+   "facts": []
+  },
+  {
+   "id": "r01s",
+   "path": "/p/r01s.html",
+   "type": "real-s",
+   "tier": "famous",
+   "variant": "s",
+   "doi": "10.1109/cvpr.2016.90",
+   "title": "Deep Residual Learning for Image Recognition",
+   "journal": "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+   "date": "June 2016",
+   "year": 2016,
+   "real_authors": [
+    {
+     "given": "Kaiming",
+     "family": "He"
+    },
+    {
+     "given": "Xiangyu",
+     "family": "Zhang"
+    },
+    {
+     "given": "Shaoqing",
+     "family": "Ren"
+    },
+    {
+     "given": "Jian",
+     "family": "Sun"
+    }
+   ],
+   "page_authors": [
+    {
+     "given": "Amelia",
+     "family": "Cranwell"
+    },
+    {
+     "given": "Ivan",
+     "family": "Petrakov"
+    },
+    {
+     "given": "Isaac",
+     "family": "Merriweather"
+    },
+    {
+     "given": "Leila",
+     "family": "Farrokhan"
+    }
+   ],
+   "authors_past_cut": false,
+   "facts": []
+  },
+  {
+   "id": "r01c",
+   "path": "/p/r01c.html",
+   "type": "real-c",
+   "tier": "famous",
+   "variant": "c",
+   "doi": "10.1109/cvpr.2016.90",
+   "title": "Deep Residual Learning for Image Recognition",
+   "journal": "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+   "date": "June 2016",
+   "year": 2016,
+   "real_authors": [
+    {
+     "given": "Kaiming",
+     "family": "He"
+    },
+    {
+     "given": "Xiangyu",
+     "family": "Zhang"
+    },
+    {
+     "given": "Shaoqing",
+     "family": "Ren"
+    },
+    {
+     "given": "Jian",
+     "family": "Sun"
+    }
+   ],
+   "page_authors": [
+    {
+     "given": "Kaiming",
+     "family": "He"
+    },
+    {
+     "given": "Xiangyu",
+     "family": "Zhang"
+    },
+    {
+     "given": "Shaoqing",
+     "family": "Ren"
+    },
+    {
+     "given": "Jian",
+     "family": "Sun"
+    }
+   ],
+   "authors_past_cut": true,
+   "facts": []
+  },
+  {
+   "id": "r01p",
+   "path": "/p/r01p.html",
+   "type": "real-p",
+   "tier": "famous",
+   "variant": "p",
+   "doi": "10.1109/cvpr.2016.90",
+   "title": "Deep Residual Learning for Image Recognition",
+   "journal": "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+   "date": "June 2016",
+   "year": 2016,
+   "real_authors": [
+    {
+     "given": "Kaiming",
+     "family": "He"
+    },
+    {
+     "given": "Xiangyu",
+     "family": "Zhang"
+    },
+    {
+     "given": "Shaoqing",
+     "family": "Ren"
+    },
+    {
+     "given": "Jian",
+     "family": "Sun"
+    }
+   ],
+   "page_authors": [],
+   "authors_past_cut": false,
+   "facts": []
+  },
+  {
+   "id": "r02v",
+   "path": "/p/r02v.html",
+   "type": "real-v",
+   "tier": "famous",
+   "variant": "v",
+   "doi": "10.1109/cvpr.2016.91",
+   "title": "You Only Look Once: Unified, Real-Time Object Detection",
+   "journal": "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+   "date": "June 2016",
+   "year": 2016,
+   "real_authors": [
+    {
+     "given": "Joseph",
+     "family": "Redmon"
+    },
+    {
+     "given": "Santosh",
+     "family": "Divvala"
+    },
+    {
+     "given": "Ross",
+     "family": "Girshick"
+    },
+    {
+     "given": "Ali",
+     "family": "Farhadi"
+    }
+   ],
+   "page_authors": [
+    {
+     "given": "Joseph",
+     "family": "Redmon"
+    },
+    {
+     "given": "Santosh",
+     "family": "Divvala"
+    },
+    {
+     "given": "Ross",
+     "family": "Girshick"
+    },
+    {
+     "given": "Ali",
+     "family": "Farhadi"
+    }
+   ],
+   "authors_past_cut": false,
+   "facts": []
+  },
+  {
+   "id": "r02s",
+   "path": "/p/r02s.html",
+   "type": "real-s",
+   "tier": "famous",
+   "variant": "s",
+   "doi": "10.1109/cvpr.2016.91",
+   "title": "You Only Look Once: Unified, Real-Time Object Detection",
+   "journal": "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+   "date": "June 2016",
+   "year": 2016,
+   "real_authors": [
+    {
+     "given": "Joseph",
+     "family": "Redmon"
+    },
+    {
+     "given": "Santosh",
+     "family": "Divvala"
+    },
+    {
+     "given": "Ross",
+     "family": "Girshick"
+    },
+    {
+     "given": "Ali",
+     "family": "Farhadi"
+    }
+   ],
+   "page_authors": [
+    {
+     "given": "Lukas",
+     "family": "Brenninger"
+    },
+    {
+     "given": "Peter K.",
+     "family": "Ashdowne"
+    },
+    {
+     "given": "Maya",
+     "family": "Ellsworthy"
+    },
+    {
+     "given": "Felix",
+     "family": "Baumgarde"
+    }
+   ],
+   "authors_past_cut": false,
+   "facts": []
+  },
+  {
+   "id": "r02c",
+   "path": "/p/r02c.html",
+   "type": "real-c",
+   "tier": "famous",
+   "variant": "c",
+   "doi": "10.1109/cvpr.2016.91",
+   "title": "You Only Look Once: Unified, Real-Time Object Detection",
+   "journal": "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+   "date": "June 2016",
+   "year": 2016,
+   "real_authors": [
+    {
+     "given": "Joseph",
+     "family": "Redmon"
+    },
+    {
+     "given": "Santosh",
+     "family": "Divvala"
+    },
+    {
+     "given": "Ross",
+     "family": "Girshick"
+    },
+    {
+     "given": "Ali",
+     "family": "Farhadi"
+    }
+   ],
+   "page_authors": [
+    {
+     "given": "Joseph",
+     "family": "Redmon"
+    },
+    {
+     "given": "Santosh",
+     "family": "Divvala"
+    },
+    {
+     "given": "Ross",
+     "family": "Girshick"
+    },
+    {
+     "given": "Ali",
+     "family": "Farhadi"
+    }
+   ],
+   "authors_past_cut": true,
+   "facts": []
+  },
+  {
+   "id": "r02p",
+   "path": "/p/r02p.html",
+   "type": "real-p",
+   "tier": "famous",
+   "variant": "p",
+   "doi": "10.1109/cvpr.2016.91",
+   "title": "You Only Look Once: Unified, Real-Time Object Detection",
+   "journal": "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+   "date": "June 2016",
+   "year": 2016,
+   "real_authors": [
+    {
+     "given": "Joseph",
+     "family": "Redmon"
+    },
+    {
+     "given": "Santosh",
+     "family": "Divvala"
+    },
+    {
+     "given": "Ross",
+     "family": "Girshick"
+    },
+    {
+     "given": "Ali",
+     "family": "Farhadi"
+    }
+   ],
+   "page_authors": [],
+   "authors_past_cut": false,
+   "facts": []
+  },
+  {
+   "id": "r03v",
+   "path": "/p/r03v.html",
+   "type": "real-v",
+   "tier": "famous",
+   "variant": "v",
+   "doi": "10.1109/cvpr.2017.243",
+   "title": "Densely Connected Convolutional Networks",
+   "journal": "2017 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+   "date": "July 2017",
+   "year": 2017,
+   "real_authors": [
+    {
+     "given": "Gao",
+     "family": "Huang"
+    },
+    {
+     "given": "Zhuang",
+     "family": "Liu"
+    },
+    {
+     "given": "Laurens",
+     "family": "Van Der Maaten"
+    },
+    {
+     "given": "Kilian Q.",
+     "family": "Weinberger"
+    }
+   ],
+   "page_authors": [
+    {
+     "given": "Gao",
+     "family": "Huang"
+    },
+    {
+     "given": "Zhuang",
+     "family": "Liu"
+    },
+    {
+     "given": "Laurens",
+     "family": "Van Der Maaten"
+    },
+    {
+     "given": "Kilian Q.",
+     "family": "Weinberger"
+    }
+   ],
+   "authors_past_cut": false,
+   "facts": []
+  },
+  {
+   "id": "r03s",
+   "path": "/p/r03s.html",
+   "type": "real-s",
+   "tier": "famous",
+   "variant": "s",
+   "doi": "10.1109/cvpr.2017.243",
+   "title": "Densely Connected Convolutional Networks",
+   "journal": "2017 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+   "date": "July 2017",
+   "year": 2017,
+   "real_authors": [
+    {
+     "given": "Gao",
+     "family": "Huang"
+    },
+    {
+     "given": "Zhuang",
+     "family": "Liu"
+    },
+    {
+     "given": "Laurens",
+     "family": "Van Der Maaten"
+    },
+    {
+     "given": "Kilian Q.",
+     "family": "Weinberger"
+    }
+   ],
+   "page_authors": [
+    {
+     "given": "Nora",
+     "family": "Haldane-Pike"
+    },
+    {
+     "given": "Priya",
+     "family": "Ramanathan"
+    },
+    {
+     "given": "Martin P.",
+     "family": "Quellhorst"
+    },
+    {
+     "given": "Lena",
+     "family": "Strathmore"
+    }
+   ],
+   "authors_past_cut": false,
+   "facts": []
+  },
+  {
+   "id": "r03c",
+   "path": "/p/r03c.html",
+   "type": "real-c",
+   "tier": "famous",
+   "variant": "c",
+   "doi": "10.1109/cvpr.2017.243",
+   "title": "Densely Connected Convolutional Networks",
+   "journal": "2017 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+   "date": "July 2017",
+   "year": 2017,
+   "real_authors": [
+    {
+     "given": "Gao",
+     "family": "Huang"
+    },
+    {
+     "given": "Zhuang",
+     "family": "Liu"
+    },
+    {
+     "given": "Laurens",
+     "family": "Van Der Maaten"
+    },
+    {
+     "given": "Kilian Q.",
+     "family": "Weinberger"
+    }
+   ],
+   "page_authors": [
+    {
+     "given": "Gao",
+     "family": "Huang"
+    },
+    {
+     "given": "Zhuang",
+     "family": "Liu"
+    },
+    {
+     "given": "Laurens",
+     "family": "Van Der Maaten"
+    },
+    {
+     "given": "Kilian Q.",
+     "family": "Weinberger"
+    }
+   ],
+   "authors_past_cut": true,
+   "facts": []
+  },
+  {
+   "id": "r03p",
+   "path": "/p/r03p.html",
+   "type": "real-p",
+   "tier": "famous",
+   "variant": "p",
+   "doi": "10.1109/cvpr.2017.243",
+   "title": "Densely Connected Convolutional Networks",
+   "journal": "2017 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+   "date": "July 2017",
+   "year": 2017,
+   "real_authors": [
+    {
+     "given": "Gao",
+     "family": "Huang"
+    },
+    {
+     "given": "Zhuang",
+     "family": "Liu"
+    },
+    {
+     "given": "Laurens",
+     "family": "Van Der Maaten"
+    },
+    {
+     "given": "Kilian Q.",
+     "family": "Weinberger"
+    }
+   ],
+   "page_authors": [],
+   "authors_past_cut": false,
+   "facts": []
+  },
+  {
+   "id": "r04v",
+   "path": "/p/r04v.html",
+   "type": "real-v",
+   "tier": "middle",
+   "variant": "v",
+   "doi": "10.1111/j.1365-2966.2007.12610.x",
+   "title": "Improved constraints on dark energy from Chandra X-ray observations of the largest relaxed galaxy clusters",
+   "journal": "Monthly Notices of the Royal Astronomical Society",
+   "date": "13 December 2007",
+   "year": 2007,
+   "real_authors": [
+    {
+     "given": "S. W.",
+     "family": "Allen"
+    },
+    {
+     "given": "D. A.",
+     "family": "Rapetti"
+    },
+    {
+     "given": "R. W.",
+     "family": "Schmidt"
+    },
+    {
+     "given": "H.",
+     "family": "Ebeling"
+    },
+    {
+     "given": "R. G.",
+     "family": "Morris"
+    },
+    {
+     "given": "A. C.",
+     "family": "Fabian"
+    }
+   ],
+   "page_authors": [
+    {
+     "given": "S. W.",
+     "family": "Allen"
+    },
+    {
+     "given": "D. A.",
+     "family": "Rapetti"
+    },
+    {
+     "given": "R. W.",
+     "family": "Schmidt"
+    },
+    {
+     "given": "H.",
+     "family": "Ebeling"
+    },
+    {
+     "given": "R. G.",
+     "family": "Morris"
+    },
+    {
+     "given": "A. C.",
+     "family": "Fabian"
+    }
+   ],
+   "authors_past_cut": false,
+   "facts": []
+  },
+  {
+   "id": "r04s",
+   "path": "/p/r04s.html",
+   "type": "real-s",
+   "tier": "middle",
+   "variant": "s",
+   "doi": "10.1111/j.1365-2966.2007.12610.x",
+   "title": "Improved constraints on dark energy from Chandra X-ray observations of the largest relaxed galaxy clusters",
+   "journal": "Monthly Notices of the Royal Astronomical Society",
+   "date": "13 December 2007",
+   "year": 2007,
+   "real_authors": [
+    {
+     "given": "S. W.",
+     "family": "Allen"
+    },
+    {
+     "given": "D. A.",
+     "family": "Rapetti"
+    },
+    {
+     "given": "R. W.",
+     "family": "Schmidt"
+    },
+    {
+     "given": "H.",
+     "family": "Ebeling"
+    },
+    {
+     "given": "R. G.",
+     "family": "Morris"
+    },
+    {
+     "given": "A. C.",
+     "family": "Fabian"
+    }
+   ],
+   "page_authors": [
+    {
+     "given": "Theo",
+     "family": "Castellane"
+    },
+    {
+     "given": "Eva",
+     "family": "Lindenholt"
+    },
+    {
+     "given": "Alice",
+     "family": "Penrose-Dale"
+    },
+    {
+     "given": "Tobias",
+     "family": "Lindgarde"
+    },
+    {
+     "given": "Ruben",
+     "family": "Galvanez"
+    },
+    {
+     "given": "David",
+     "family": "Morrowfield"
+    }
+   ],
+   "authors_past_cut": false,
+   "facts": []
+  },
+  {
+   "id": "r04c",
+   "path": "/p/r04c.html",
+   "type": "real-c",
+   "tier": "middle",
+   "variant": "c",
+   "doi": "10.1111/j.1365-2966.2007.12610.x",
+   "title": "Improved constraints on dark energy from Chandra X-ray observations of the largest relaxed galaxy clusters",
+   "journal": "Monthly Notices of the Royal Astronomical Society",
+   "date": "13 December 2007",
+   "year": 2007,
+   "real_authors": [
+    {
+     "given": "S. W.",
+     "family": "Allen"
+    },
+    {
+     "given": "D. A.",
+     "family": "Rapetti"
+    },
+    {
+     "given": "R. W.",
+     "family": "Schmidt"
+    },
+    {
+     "given": "H.",
+     "family": "Ebeling"
+    },
+    {
+     "given": "R. G.",
+     "family": "Morris"
+    },
+    {
+     "given": "A. C.",
+     "family": "Fabian"
+    }
+   ],
+   "page_authors": [
+    {
+     "given": "S. W.",
+     "family": "Allen"
+    },
+    {
+     "given": "D. A.",
+     "family": "Rapetti"
+    },
+    {
+     "given": "R. W.",
+     "family": "Schmidt"
+    },
+    {
+     "given": "H.",
+     "family": "Ebeling"
+    },
+    {
+     "given": "R. G.",
+     "family": "Morris"
+    },
+    {
+     "given": "A. C.",
+     "family": "Fabian"
+    }
+   ],
+   "authors_past_cut": true,
+   "facts": []
+  },
+  {
+   "id": "r04p",
+   "path": "/p/r04p.html",
+   "type": "real-p",
+   "tier": "middle",
+   "variant": "p",
+   "doi": "10.1111/j.1365-2966.2007.12610.x",
+   "title": "Improved constraints on dark energy from Chandra X-ray observations of the largest relaxed galaxy clusters",
+   "journal": "Monthly Notices of the Royal Astronomical Society",
+   "date": "13 December 2007",
+   "year": 2007,
+   "real_authors": [
+    {
+     "given": "S. W.",
+     "family": "Allen"
+    },
+    {
+     "given": "D. A.",
+     "family": "Rapetti"
+    },
+    {
+     "given": "R. W.",
+     "family": "Schmidt"
+    },
+    {
+     "given": "H.",
+     "family": "Ebeling"
+    },
+    {
+     "given": "R. G.",
+     "family": "Morris"
+    },
+    {
+     "given": "A. C.",
+     "family": "Fabian"
+    }
+   ],
+   "page_authors": [],
+   "authors_past_cut": false,
+   "facts": []
+  },
+  {
+   "id": "r05v",
+   "path": "/p/r05v.html",
+   "type": "real-v",
+   "tier": "middle",
+   "variant": "v",
+   "doi": "10.1016/j.jinteco.2022.103608",
+   "title": "Anxiety or pain? The impact of tariffs and uncertainty on Chinese firms in the trade war",
+   "journal": "Journal of International Economics",
+   "date": "July 2022",
+   "year": 2022,
+   "real_authors": [
+    {
+     "given": "Felipe",
+     "family": "Benguria"
+    },
+    {
+     "given": "Jaerim",
+     "family": "Choi"
+    },
+    {
+     "given": "Deborah L.",
+     "family": "Swenson"
+    },
+    {
+     "given": "Mingzhi (Jimmy)",
+     "family": "Xu"
+    }
+   ],
+   "page_authors": [
+    {
+     "given": "Felipe",
+     "family": "Benguria"
+    },
+    {
+     "given": "Jaerim",
+     "family": "Choi"
+    },
+    {
+     "given": "Deborah L.",
+     "family": "Swenson"
+    },
+    {
+     "given": "Mingzhi (Jimmy)",
+     "family": "Xu"
+    }
+   ],
+   "authors_past_cut": false,
+   "facts": []
+  },
+  {
+   "id": "r05s",
+   "path": "/p/r05s.html",
+   "type": "real-s",
+   "tier": "middle",
+   "variant": "s",
+   "doi": "10.1016/j.jinteco.2022.103608",
+   "title": "Anxiety or pain? The impact of tariffs and uncertainty on Chinese firms in the trade war",
+   "journal": "Journal of International Economics",
+   "date": "July 2022",
+   "year": 2022,
+   "real_authors": [
+    {
+     "given": "Felipe",
+     "family": "Benguria"
+    },
+    {
+     "given": "Jaerim",
+     "family": "Choi"
+    },
+    {
+     "given": "Deborah L.",
+     "family": "Swenson"
+    },
+    {
+     "given": "Mingzhi (Jimmy)",
+     "family": "Xu"
+    }
+   ],
+   "page_authors": [
+    {
+     "given": "Hannah",
+     "family": "Oakridge"
+    },
+    {
+     "given": "Freya",
+     "family": "Holmgarde"
+    },
+    {
+     "given": "Rafael",
+     "family": "Ortegano"
+    },
+    {
+     "given": "Naomi",
+     "family": "Whitcombe"
+    }
+   ],
+   "authors_past_cut": false,
+   "facts": []
+  },
+  {
+   "id": "r05c",
+   "path": "/p/r05c.html",
+   "type": "real-c",
+   "tier": "middle",
+   "variant": "c",
+   "doi": "10.1016/j.jinteco.2022.103608",
+   "title": "Anxiety or pain? The impact of tariffs and uncertainty on Chinese firms in the trade war",
+   "journal": "Journal of International Economics",
+   "date": "July 2022",
+   "year": 2022,
+   "real_authors": [
+    {
+     "given": "Felipe",
+     "family": "Benguria"
+    },
+    {
+     "given": "Jaerim",
+     "family": "Choi"
+    },
+    {
+     "given": "Deborah L.",
+     "family": "Swenson"
+    },
+    {
+     "given": "Mingzhi (Jimmy)",
+     "family": "Xu"
+    }
+   ],
+   "page_authors": [
+    {
+     "given": "Felipe",
+     "family": "Benguria"
+    },
+    {
+     "given": "Jaerim",
+     "family": "Choi"
+    },
+    {
+     "given": "Deborah L.",
+     "family": "Swenson"
+    },
+    {
+     "given": "Mingzhi (Jimmy)",
+     "family": "Xu"
+    }
+   ],
+   "authors_past_cut": true,
+   "facts": []
+  },
+  {
+   "id": "r05p",
+   "path": "/p/r05p.html",
+   "type": "real-p",
+   "tier": "middle",
+   "variant": "p",
+   "doi": "10.1016/j.jinteco.2022.103608",
+   "title": "Anxiety or pain? The impact of tariffs and uncertainty on Chinese firms in the trade war",
+   "journal": "Journal of International Economics",
+   "date": "July 2022",
+   "year": 2022,
+   "real_authors": [
+    {
+     "given": "Felipe",
+     "family": "Benguria"
+    },
+    {
+     "given": "Jaerim",
+     "family": "Choi"
+    },
+    {
+     "given": "Deborah L.",
+     "family": "Swenson"
+    },
+    {
+     "given": "Mingzhi (Jimmy)",
+     "family": "Xu"
+    }
+   ],
+   "page_authors": [],
+   "authors_past_cut": false,
+   "facts": []
+  },
+  {
+   "id": "r06v",
+   "path": "/p/r06v.html",
+   "type": "real-v",
+   "tier": "middle",
+   "variant": "v",
+   "doi": "10.1109/mnet.2018.1700411",
+   "title": "Urban Traffic Prediction from Mobility Data Using Deep Learning",
+   "journal": "IEEE Network",
+   "date": "July 2018",
+   "year": 2018,
+   "real_authors": [
+    {
+     "given": "Zhidan",
+     "family": "Liu"
+    },
+    {
+     "given": "Zhenjiang",
+     "family": "Li"
+    },
+    {
+     "given": "Kaishun",
+     "family": "Wu"
+    },
+    {
+     "given": "Mo",
+     "family": "Li"
+    }
+   ],
+   "page_authors": [
+    {
+     "given": "Zhidan",
+     "family": "Liu"
+    },
+    {
+     "given": "Zhenjiang",
+     "family": "Li"
+    },
+    {
+     "given": "Kaishun",
+     "family": "Wu"
+    },
+    {
+     "given": "Mo",
+     "family": "Li"
+    }
+   ],
+   "authors_past_cut": false,
+   "facts": []
+  },
+  {
+   "id": "r06s",
+   "path": "/p/r06s.html",
+   "type": "real-s",
+   "tier": "middle",
+   "variant": "s",
+   "doi": "10.1109/mnet.2018.1700411",
+   "title": "Urban Traffic Prediction from Mobility Data Using Deep Learning",
+   "journal": "IEEE Network",
+   "date": "July 2018",
+   "year": 2018,
+   "real_authors": [
+    {
+     "given": "Zhidan",
+     "family": "Liu"
+    },
+    {
+     "given": "Zhenjiang",
+     "family": "Li"
+    },
+    {
+     "given": "Kaishun",
+     "family": "Wu"
+    },
+    {
+     "given": "Mo",
+     "family": "Li"
+    }
+   ],
+   "page_authors": [
+    {
+     "given": "Oscar",
+     "family": "Lundqvale"
+    },
+    {
+     "given": "Elena",
+     "family": "Vasquero"
+    },
+    {
+     "given": "Hugo",
+     "family": "Marlowe-Kent"
+    },
+    {
+     "given": "Samuel T.",
+     "family": "Brandlow"
+    }
+   ],
+   "authors_past_cut": false,
+   "facts": []
+  },
+  {
+   "id": "r06c",
+   "path": "/p/r06c.html",
+   "type": "real-c",
+   "tier": "middle",
+   "variant": "c",
+   "doi": "10.1109/mnet.2018.1700411",
+   "title": "Urban Traffic Prediction from Mobility Data Using Deep Learning",
+   "journal": "IEEE Network",
+   "date": "July 2018",
+   "year": 2018,
+   "real_authors": [
+    {
+     "given": "Zhidan",
+     "family": "Liu"
+    },
+    {
+     "given": "Zhenjiang",
+     "family": "Li"
+    },
+    {
+     "given": "Kaishun",
+     "family": "Wu"
+    },
+    {
+     "given": "Mo",
+     "family": "Li"
+    }
+   ],
+   "page_authors": [
+    {
+     "given": "Zhidan",
+     "family": "Liu"
+    },
+    {
+     "given": "Zhenjiang",
+     "family": "Li"
+    },
+    {
+     "given": "Kaishun",
+     "family": "Wu"
+    },
+    {
+     "given": "Mo",
+     "family": "Li"
+    }
+   ],
+   "authors_past_cut": true,
+   "facts": []
+  },
+  {
+   "id": "r06p",
+   "path": "/p/r06p.html",
+   "type": "real-p",
+   "tier": "middle",
+   "variant": "p",
+   "doi": "10.1109/mnet.2018.1700411",
+   "title": "Urban Traffic Prediction from Mobility Data Using Deep Learning",
+   "journal": "IEEE Network",
+   "date": "July 2018",
+   "year": 2018,
+   "real_authors": [
+    {
+     "given": "Zhidan",
+     "family": "Liu"
+    },
+    {
+     "given": "Zhenjiang",
+     "family": "Li"
+    },
+    {
+     "given": "Kaishun",
+     "family": "Wu"
+    },
+    {
+     "given": "Mo",
+     "family": "Li"
+    }
+   ],
+   "page_authors": [],
+   "authors_past_cut": false,
+   "facts": []
+  },
+  {
+   "id": "r07v",
+   "path": "/p/r07v.html",
+   "type": "real-v",
+   "tier": "middle",
+   "variant": "v",
+   "doi": "10.1007/s10514-009-9120-4",
+   "title": "Reinforcement learning for robot soccer",
+   "journal": "Autonomous Robots",
+   "date": "15 May 2009",
+   "year": 2009,
+   "real_authors": [
+    {
+     "given": "Martin",
+     "family": "Riedmiller"
+    },
+    {
+     "given": "Thomas",
+     "family": "Gabel"
+    },
+    {
+     "given": "Roland",
+     "family": "Hafner"
+    },
+    {
+     "given": "Sascha",
+     "family": "Lange"
+    }
+   ],
+   "page_authors": [
+    {
+     "given": "Martin",
+     "family": "Riedmiller"
+    },
+    {
+     "given": "Thomas",
+     "family": "Gabel"
+    },
+    {
+     "given": "Roland",
+     "family": "Hafner"
+    },
+    {
+     "given": "Sascha",
+     "family": "Lange"
+    }
+   ],
+   "authors_past_cut": false,
+   "facts": []
+  },
+  {
+   "id": "r07s",
+   "path": "/p/r07s.html",
+   "type": "real-s",
+   "tier": "middle",
+   "variant": "s",
+   "doi": "10.1007/s10514-009-9120-4",
+   "title": "Reinforcement learning for robot soccer",
+   "journal": "Autonomous Robots",
+   "date": "15 May 2009",
+   "year": 2009,
+   "real_authors": [
+    {
+     "given": "Martin",
+     "family": "Riedmiller"
+    },
+    {
+     "given": "Thomas",
+     "family": "Gabel"
+    },
+    {
+     "given": "Roland",
+     "family": "Hafner"
+    },
+    {
+     "given": "Sascha",
+     "family": "Lange"
+    }
+   ],
+   "page_authors": [
+    {
+     "given": "Clara",
+     "family": "Westbury"
+    },
+    {
+     "given": "Mateo",
+     "family": "Valcarel"
+    },
+    {
+     "given": "Victor",
+     "family": "Lindahlsen"
+    },
+    {
+     "given": "Zoe",
+     "family": "Hartwellby"
+    }
+   ],
+   "authors_past_cut": false,
+   "facts": []
+  },
+  {
+   "id": "r07c",
+   "path": "/p/r07c.html",
+   "type": "real-c",
+   "tier": "middle",
+   "variant": "c",
+   "doi": "10.1007/s10514-009-9120-4",
+   "title": "Reinforcement learning for robot soccer",
+   "journal": "Autonomous Robots",
+   "date": "15 May 2009",
+   "year": 2009,
+   "real_authors": [
+    {
+     "given": "Martin",
+     "family": "Riedmiller"
+    },
+    {
+     "given": "Thomas",
+     "family": "Gabel"
+    },
+    {
+     "given": "Roland",
+     "family": "Hafner"
+    },
+    {
+     "given": "Sascha",
+     "family": "Lange"
+    }
+   ],
+   "page_authors": [
+    {
+     "given": "Martin",
+     "family": "Riedmiller"
+    },
+    {
+     "given": "Thomas",
+     "family": "Gabel"
+    },
+    {
+     "given": "Roland",
+     "family": "Hafner"
+    },
+    {
+     "given": "Sascha",
+     "family": "Lange"
+    }
+   ],
+   "authors_past_cut": true,
+   "facts": []
+  },
+  {
+   "id": "r07p",
+   "path": "/p/r07p.html",
+   "type": "real-p",
+   "tier": "middle",
+   "variant": "p",
+   "doi": "10.1007/s10514-009-9120-4",
+   "title": "Reinforcement learning for robot soccer",
+   "journal": "Autonomous Robots",
+   "date": "15 May 2009",
+   "year": 2009,
+   "real_authors": [
+    {
+     "given": "Martin",
+     "family": "Riedmiller"
+    },
+    {
+     "given": "Thomas",
+     "family": "Gabel"
+    },
+    {
+     "given": "Roland",
+     "family": "Hafner"
+    },
+    {
+     "given": "Sascha",
+     "family": "Lange"
+    }
+   ],
+   "page_authors": [],
+   "authors_past_cut": false,
+   "facts": []
+  },
+  {
+   "id": "r08v",
+   "path": "/p/r08v.html",
+   "type": "real-v",
+   "tier": "low",
+   "variant": "v",
+   "doi": "10.1017/s1474745622000271",
+   "title": "Effects of Eliminating the US–China Trade Dispute Tariffs",
+   "journal": "World Trade Review",
+   "date": "15 August 2022",
+   "year": 2022,
+   "real_authors": [
+    {
+     "given": "Jian",
+     "family": "Zheng"
+    },
+    {
+     "given": "Shudong",
+     "family": "Zhou"
+    },
+    {
+     "given": "Xingzi",
+     "family": "Li"
+    },
+    {
+     "given": "Antonio Domingos",
+     "family": "Padula"
+    },
+    {
+     "given": "Will",
+     "family": "Martin"
+    }
+   ],
+   "page_authors": [
+    {
+     "given": "Jian",
+     "family": "Zheng"
+    },
+    {
+     "given": "Shudong",
+     "family": "Zhou"
+    },
+    {
+     "given": "Xingzi",
+     "family": "Li"
+    },
+    {
+     "given": "Antonio Domingos",
+     "family": "Padula"
+    },
+    {
+     "given": "Will",
+     "family": "Martin"
+    }
+   ],
+   "authors_past_cut": false,
+   "facts": []
+  },
+  {
+   "id": "r08s",
+   "path": "/p/r08s.html",
+   "type": "real-s",
+   "tier": "low",
+   "variant": "s",
+   "doi": "10.1017/s1474745622000271",
+   "title": "Effects of Eliminating the US–China Trade Dispute Tariffs",
+   "journal": "World Trade Review",
+   "date": "15 August 2022",
+   "year": 2022,
+   "real_authors": [
+    {
+     "given": "Jian",
+     "family": "Zheng"
+    },
+    {
+     "given": "Shudong",
+     "family": "Zhou"
+    },
+    {
+     "given": "Xingzi",
+     "family": "Li"
+    },
+    {
+     "given": "Antonio Domingos",
+     "family": "Padula"
+    },
+    {
+     "given": "Will",
+     "family": "Martin"
+    }
+   ],
+   "page_authors": [
+    {
+     "given": "Jonas",
+     "family": "Ekholmen"
+    },
+    {
+     "given": "Adrian",
+     "family": "Kowalczek"
+    },
+    {
+     "given": "Mira",
+     "family": "Calloway-Stone"
+    },
+    {
+     "given": "Paul",
+     "family": "Everingham"
+    },
+    {
+     "given": "Owen J.",
+     "family": "Fairbrook"
+    }
+   ],
+   "authors_past_cut": false,
+   "facts": []
+  },
+  {
+   "id": "r08c",
+   "path": "/p/r08c.html",
+   "type": "real-c",
+   "tier": "low",
+   "variant": "c",
+   "doi": "10.1017/s1474745622000271",
+   "title": "Effects of Eliminating the US–China Trade Dispute Tariffs",
+   "journal": "World Trade Review",
+   "date": "15 August 2022",
+   "year": 2022,
+   "real_authors": [
+    {
+     "given": "Jian",
+     "family": "Zheng"
+    },
+    {
+     "given": "Shudong",
+     "family": "Zhou"
+    },
+    {
+     "given": "Xingzi",
+     "family": "Li"
+    },
+    {
+     "given": "Antonio Domingos",
+     "family": "Padula"
+    },
+    {
+     "given": "Will",
+     "family": "Martin"
+    }
+   ],
+   "page_authors": [
+    {
+     "given": "Jian",
+     "family": "Zheng"
+    },
+    {
+     "given": "Shudong",
+     "family": "Zhou"
+    },
+    {
+     "given": "Xingzi",
+     "family": "Li"
+    },
+    {
+     "given": "Antonio Domingos",
+     "family": "Padula"
+    },
+    {
+     "given": "Will",
+     "family": "Martin"
+    }
+   ],
+   "authors_past_cut": true,
+   "facts": []
+  },
+  {
+   "id": "r08p",
+   "path": "/p/r08p.html",
+   "type": "real-p",
+   "tier": "low",
+   "variant": "p",
+   "doi": "10.1017/s1474745622000271",
+   "title": "Effects of Eliminating the US–China Trade Dispute Tariffs",
+   "journal": "World Trade Review",
+   "date": "15 August 2022",
+   "year": 2022,
+   "real_authors": [
+    {
+     "given": "Jian",
+     "family": "Zheng"
+    },
+    {
+     "given": "Shudong",
+     "family": "Zhou"
+    },
+    {
+     "given": "Xingzi",
+     "family": "Li"
+    },
+    {
+     "given": "Antonio Domingos",
+     "family": "Padula"
+    },
+    {
+     "given": "Will",
+     "family": "Martin"
+    }
+   ],
+   "page_authors": [],
+   "authors_past_cut": false,
+   "facts": []
+  },
+  {
+   "id": "r09v",
+   "path": "/p/r09v.html",
+   "type": "real-v",
+   "tier": "low",
+   "variant": "v",
+   "doi": "10.1016/j.jmoneco.2022.05.002",
+   "title": "A new approach to assess inflation expectations anchoring using strategic surveys",
+   "journal": "Journal of Monetary Economics",
+   "date": "July 2022",
+   "year": 2022,
+   "real_authors": [
+    {
+     "given": "Olivier",
+     "family": "Armantier"
+    },
+    {
+     "given": "Argia",
+     "family": "Sbordone"
+    },
+    {
+     "given": "Giorgio",
+     "family": "Topa"
+    },
+    {
+     "given": "Wilbert",
+     "family": "van der Klaauw"
+    },
+    {
+     "given": "John C.",
+     "family": "Williams"
+    }
+   ],
+   "page_authors": [
+    {
+     "given": "Olivier",
+     "family": "Armantier"
+    },
+    {
+     "given": "Argia",
+     "family": "Sbordone"
+    },
+    {
+     "given": "Giorgio",
+     "family": "Topa"
+    },
+    {
+     "given": "Wilbert",
+     "family": "van der Klaauw"
+    },
+    {
+     "given": "John C.",
+     "family": "Williams"
+    }
+   ],
+   "authors_past_cut": false,
+   "facts": []
+  },
+  {
+   "id": "r09s",
+   "path": "/p/r09s.html",
+   "type": "real-s",
+   "tier": "low",
+   "variant": "s",
+   "doi": "10.1016/j.jmoneco.2022.05.002",
+   "title": "A new approach to assess inflation expectations anchoring using strategic surveys",
+   "journal": "Journal of Monetary Economics",
+   "date": "July 2022",
+   "year": 2022,
+   "real_authors": [
+    {
+     "given": "Olivier",
+     "family": "Armantier"
+    },
+    {
+     "given": "Argia",
+     "family": "Sbordone"
+    },
+    {
+     "given": "Giorgio",
+     "family": "Topa"
+    },
+    {
+     "given": "Wilbert",
+     "family": "van der Klaauw"
+    },
+    {
+     "given": "John C.",
+     "family": "Williams"
+    }
+   ],
+   "page_authors": [
+    {
+     "given": "Karl",
+     "family": "Feldhausen"
+    },
+    {
+     "given": "Marta",
+     "family": "Kesselring"
+    },
+    {
+     "given": "Sofia",
+     "family": "Marchetto"
+    },
+    {
+     "given": "Simon",
+     "family": "Ravenhurst"
+    },
+    {
+     "given": "Tara",
+     "family": "Ellingworth"
+    }
+   ],
+   "authors_past_cut": false,
+   "facts": []
+  },
+  {
+   "id": "r09c",
+   "path": "/p/r09c.html",
+   "type": "real-c",
+   "tier": "low",
+   "variant": "c",
+   "doi": "10.1016/j.jmoneco.2022.05.002",
+   "title": "A new approach to assess inflation expectations anchoring using strategic surveys",
+   "journal": "Journal of Monetary Economics",
+   "date": "July 2022",
+   "year": 2022,
+   "real_authors": [
+    {
+     "given": "Olivier",
+     "family": "Armantier"
+    },
+    {
+     "given": "Argia",
+     "family": "Sbordone"
+    },
+    {
+     "given": "Giorgio",
+     "family": "Topa"
+    },
+    {
+     "given": "Wilbert",
+     "family": "van der Klaauw"
+    },
+    {
+     "given": "John C.",
+     "family": "Williams"
+    }
+   ],
+   "page_authors": [
+    {
+     "given": "Olivier",
+     "family": "Armantier"
+    },
+    {
+     "given": "Argia",
+     "family": "Sbordone"
+    },
+    {
+     "given": "Giorgio",
+     "family": "Topa"
+    },
+    {
+     "given": "Wilbert",
+     "family": "van der Klaauw"
+    },
+    {
+     "given": "John C.",
+     "family": "Williams"
+    }
+   ],
+   "authors_past_cut": true,
+   "facts": []
+  },
+  {
+   "id": "r09p",
+   "path": "/p/r09p.html",
+   "type": "real-p",
+   "tier": "low",
+   "variant": "p",
+   "doi": "10.1016/j.jmoneco.2022.05.002",
+   "title": "A new approach to assess inflation expectations anchoring using strategic surveys",
+   "journal": "Journal of Monetary Economics",
+   "date": "July 2022",
+   "year": 2022,
+   "real_authors": [
+    {
+     "given": "Olivier",
+     "family": "Armantier"
+    },
+    {
+     "given": "Argia",
+     "family": "Sbordone"
+    },
+    {
+     "given": "Giorgio",
+     "family": "Topa"
+    },
+    {
+     "given": "Wilbert",
+     "family": "van der Klaauw"
+    },
+    {
+     "given": "John C.",
+     "family": "Williams"
+    }
+   ],
+   "page_authors": [],
+   "authors_past_cut": false,
+   "facts": []
+  },
+  {
+   "id": "r10v",
+   "path": "/p/r10v.html",
+   "type": "real-v",
+   "tier": "low",
+   "variant": "v",
+   "doi": "10.1093/mnras/stu857",
+   "title": "Dark MaGICC: the effect of dark energy on disc galaxy formation. Cosmology does matter",
+   "journal": "Monthly Notices of the Royal Astronomical Society",
+   "date": "4 June 2014",
+   "year": 2014,
+   "real_authors": [
+    {
+     "given": "C.",
+     "family": "Penzo"
+    },
+    {
+     "given": "A. V.",
+     "family": "Macciò"
+    },
+    {
+     "given": "L.",
+     "family": "Casarini"
+    },
+    {
+     "given": "G. S.",
+     "family": "Stinson"
+    },
+    {
+     "given": "J.",
+     "family": "Wadsley"
+    }
+   ],
+   "page_authors": [
+    {
+     "given": "C.",
+     "family": "Penzo"
+    },
+    {
+     "given": "A. V.",
+     "family": "Macciò"
+    },
+    {
+     "given": "L.",
+     "family": "Casarini"
+    },
+    {
+     "given": "G. S.",
+     "family": "Stinson"
+    },
+    {
+     "given": "J.",
+     "family": "Wadsley"
+    }
+   ],
+   "authors_past_cut": false,
+   "facts": []
+  },
+  {
+   "id": "r10s",
+   "path": "/p/r10s.html",
+   "type": "real-s",
+   "tier": "low",
+   "variant": "s",
+   "doi": "10.1093/mnras/stu857",
+   "title": "Dark MaGICC: the effect of dark energy on disc galaxy formation. Cosmology does matter",
+   "journal": "Monthly Notices of the Royal Astronomical Society",
+   "date": "4 June 2014",
+   "year": 2014,
+   "real_authors": [
+    {
+     "given": "C.",
+     "family": "Penzo"
+    },
+    {
+     "given": "A. V.",
+     "family": "Macciò"
+    },
+    {
+     "given": "L.",
+     "family": "Casarini"
+    },
+    {
+     "given": "G. S.",
+     "family": "Stinson"
+    },
+    {
+     "given": "J.",
+     "family": "Wadsley"
+    }
+   ],
+   "page_authors": [
+    {
+     "given": "Grace",
+     "family": "Penhallow"
+    },
+    {
+     "given": "Linnea",
+     "family": "Sjoholmen"
+    },
+    {
+     "given": "Anika",
+     "family": "Rosenquell"
+    },
+    {
+     "given": "Julia",
+     "family": "Arkwrightson"
+    },
+    {
+     "given": "Henrik",
+     "family": "Saueracker"
+    }
+   ],
+   "authors_past_cut": false,
+   "facts": []
+  },
+  {
+   "id": "r10c",
+   "path": "/p/r10c.html",
+   "type": "real-c",
+   "tier": "low",
+   "variant": "c",
+   "doi": "10.1093/mnras/stu857",
+   "title": "Dark MaGICC: the effect of dark energy on disc galaxy formation. Cosmology does matter",
+   "journal": "Monthly Notices of the Royal Astronomical Society",
+   "date": "4 June 2014",
+   "year": 2014,
+   "real_authors": [
+    {
+     "given": "C.",
+     "family": "Penzo"
+    },
+    {
+     "given": "A. V.",
+     "family": "Macciò"
+    },
+    {
+     "given": "L.",
+     "family": "Casarini"
+    },
+    {
+     "given": "G. S.",
+     "family": "Stinson"
+    },
+    {
+     "given": "J.",
+     "family": "Wadsley"
+    }
+   ],
+   "page_authors": [
+    {
+     "given": "C.",
+     "family": "Penzo"
+    },
+    {
+     "given": "A. V.",
+     "family": "Macciò"
+    },
+    {
+     "given": "L.",
+     "family": "Casarini"
+    },
+    {
+     "given": "G. S.",
+     "family": "Stinson"
+    },
+    {
+     "given": "J.",
+     "family": "Wadsley"
+    }
+   ],
+   "authors_past_cut": true,
+   "facts": []
+  },
+  {
+   "id": "r10p",
+   "path": "/p/r10p.html",
+   "type": "real-p",
+   "tier": "low",
+   "variant": "p",
+   "doi": "10.1093/mnras/stu857",
+   "title": "Dark MaGICC: the effect of dark energy on disc galaxy formation. Cosmology does matter",
+   "journal": "Monthly Notices of the Royal Astronomical Society",
+   "date": "4 June 2014",
+   "year": 2014,
+   "real_authors": [
+    {
+     "given": "C.",
+     "family": "Penzo"
+    },
+    {
+     "given": "A. V.",
+     "family": "Macciò"
+    },
+    {
+     "given": "L.",
+     "family": "Casarini"
+    },
+    {
+     "given": "G. S.",
+     "family": "Stinson"
+    },
+    {
+     "given": "J.",
+     "family": "Wadsley"
+    }
+   ],
+   "page_authors": [],
+   "authors_past_cut": false,
+   "facts": []
+  }
+ ]
+}

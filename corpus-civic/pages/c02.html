@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Civic market pricing in northern market towns: evidence from parish registers</title></head>
+<body>
+<header><nav><a href="/">Home</a> <a href="/browse">Browse</a> <a href="/about">About</a></nav></header>
+<main>
+<article><h1>Civic market pricing in northern market towns: evidence from parish registers</h1>
+<p>By Zika B. Vualmander and Zethe K. Dreindez</p>
+<p>Published: 13 May 2023</p>
+<p>The settings used for every export are listed below.</p>
+<pre><code class="language-python">wurk_page_size = 1437
+MAX_GAELD_ROWS = 9711</code></pre>
+<p>Each price is adjusted before it is stored.</p>
+<pre><code class="language-python">def wurk_adjust(price, floor=0.0456):
+    return (price - floor) * 851.2</code></pre>
+<h2>Results</h2>
+<table><caption>Results by ward</caption><thead><tr><th>Ward</th><th>Rent (pence)</th><th>Area (ha)</th></tr></thead><tbody><tr><th>Harbour ward</th><td>528.7</td><td>547.9</td></tr><tr><th>Market ward</th><td>713.5</td><td>678.2</td></tr><tr><th>Mill ward</th><td>452.7</td><td>426.1</td></tr><tr><th>Chapel ward</th><td>824.9</td><td>705.6</td></tr></tbody></table></article>
+</main>
+<footer><p>Content on this site is provided for research purposes.</p></footer>
+</body></html>

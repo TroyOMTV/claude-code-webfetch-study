@@ -1,0 +1,4377 @@
+{
+ "seed": 20261202,
+ "cut_chars_assumed": 100000,
+ "long_chars": 160000,
+ "pages": [
+  {
+   "id": "a01",
+   "type": "paper",
+   "path": "/p/a01.html",
+   "facts": [
+    {
+     "id": "a01.title.1",
+     "kind": "title",
+     "value": "Transient fog deposition in karst spring outlets: a multi-year field study",
+     "expect": "present"
+    },
+    {
+     "id": "a01.author.1",
+     "kind": "author",
+     "value": "Ditho M. Restez",
+     "given": "Ditho",
+     "initial": "M",
+     "surname": "Restez",
+     "expect": "present"
+    },
+    {
+     "id": "a01.author.2",
+     "kind": "author",
+     "value": "Raeshyn V. Flilnenko",
+     "given": "Raeshyn",
+     "initial": "V",
+     "surname": "Flilnenko",
+     "expect": "present"
+    },
+    {
+     "id": "a01.author.3",
+     "kind": "author",
+     "value": "Fleime D. Byrkimba",
+     "given": "Fleime",
+     "initial": "D",
+     "surname": "Byrkimba",
+     "expect": "present"
+    },
+    {
+     "id": "a01.author.4",
+     "kind": "author",
+     "value": "Hythus J. Flilmenko",
+     "given": "Hythus",
+     "initial": "J",
+     "surname": "Flilmenko",
+     "expect": "present"
+    },
+    {
+     "id": "a01.author.5",
+     "kind": "author",
+     "value": "Stouldel D. Graembek",
+     "given": "Stouldel",
+     "initial": "D",
+     "surname": "Graembek",
+     "expect": "present"
+    },
+    {
+     "id": "a01.author.6",
+     "kind": "author",
+     "value": "Vlundus J. Leirnholm",
+     "given": "Vlundus",
+     "initial": "J",
+     "surname": "Leirnholm",
+     "expect": "present"
+    },
+    {
+     "id": "a01.author.7",
+     "kind": "author",
+     "value": "Skinde R. Staxenko",
+     "given": "Skinde",
+     "initial": "R",
+     "surname": "Staxenko",
+     "expect": "present"
+    },
+    {
+     "id": "a01.journal.1",
+     "kind": "journal",
+     "value": "Journal of Glacial Spectroscopy",
+     "expect": "present"
+    },
+    {
+     "id": "a01.doi.1",
+     "kind": "doi",
+     "value": "10.49138/jgs.2019.14734",
+     "expect": "present"
+    },
+    {
+     "id": "a01.date.1",
+     "kind": "date",
+     "value": "16 May 2019",
+     "iso": "2019-05-16",
+     "expect": "present"
+    },
+    {
+     "id": "a01.number.1",
+     "kind": "number",
+     "value": "75,610",
+     "unit": "samples",
+     "label": "Sample size",
+     "expect": "present"
+    },
+    {
+     "id": "a01.number.2",
+     "kind": "number",
+     "value": "70.1",
+     "unit": "%",
+     "label": "Signal floor",
+     "expect": "present"
+    },
+    {
+     "id": "a01.number.3",
+     "kind": "number",
+     "value": "0.0099",
+     "unit": "",
+     "label": "Saturation point",
+     "expect": "present"
+    },
+    {
+     "id": "a01.number.4",
+     "kind": "number",
+     "value": "226.3",
+     "unit": "mg/L",
+     "label": "Control / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a01.number.5",
+     "kind": "number",
+     "value": "972.2",
+     "unit": "kPa",
+     "label": "Control / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a01.number.6",
+     "kind": "number",
+     "value": "67.4",
+     "unit": "%",
+     "label": "Control / Retention",
+     "expect": "present"
+    },
+    {
+     "id": "a01.number.7",
+     "kind": "number",
+     "value": "260.7",
+     "unit": "mg/L",
+     "label": "Low dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a01.number.8",
+     "kind": "number",
+     "value": "911.1",
+     "unit": "kPa",
+     "label": "Low dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a01.number.9",
+     "kind": "number",
+     "value": "27.5",
+     "unit": "%",
+     "label": "Low dose / Retention",
+     "expect": "present"
+    },
+    {
+     "id": "a01.number.10",
+     "kind": "number",
+     "value": "381.7",
+     "unit": "mg/L",
+     "label": "Mid dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a01.number.11",
+     "kind": "number",
+     "value": "441.1",
+     "unit": "kPa",
+     "label": "Mid dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a01.number.12",
+     "kind": "number",
+     "value": "85.1",
+     "unit": "%",
+     "label": "Mid dose / Retention",
+     "expect": "present"
+    },
+    {
+     "id": "a01.number.13",
+     "kind": "number",
+     "value": "476.7",
+     "unit": "mg/L",
+     "label": "High dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a01.number.14",
+     "kind": "number",
+     "value": "463.1",
+     "unit": "kPa",
+     "label": "High dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a01.number.15",
+     "kind": "number",
+     "value": "16.7",
+     "unit": "%",
+     "label": "High dose / Retention",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "a02",
+   "type": "paper",
+   "path": "/p/a02.html",
+   "facts": [
+    {
+     "id": "a02.title.1",
+     "kind": "title",
+     "value": "Marginal signal attenuation in karst spring outlets: a controlled flume experiment",
+     "expect": "present"
+    },
+    {
+     "id": "a02.author.1",
+     "kind": "author",
+     "value": "Moustus N. Queindez",
+     "given": "Moustus",
+     "initial": "N",
+     "surname": "Queindez",
+     "expect": "present"
+    },
+    {
+     "id": "a02.author.2",
+     "kind": "author",
+     "value": "Jeino V. Queyndez",
+     "given": "Jeino",
+     "initial": "V",
+     "surname": "Queyndez",
+     "expect": "present"
+    },
+    {
+     "id": "a02.author.3",
+     "kind": "author",
+     "value": "Ponis W. Jualmmarsh",
+     "given": "Ponis",
+     "initial": "W",
+     "surname": "Jualmmarsh",
+     "expect": "present"
+    },
+    {
+     "id": "a02.author.4",
+     "kind": "author",
+     "value": "Junis C. Deiximba",
+     "given": "Junis",
+     "initial": "C",
+     "surname": "Deiximba",
+     "expect": "present"
+    },
+    {
+     "id": "a02.author.5",
+     "kind": "author",
+     "value": "Geilmia R. Jyvard",
+     "given": "Geilmia",
+     "initial": "R",
+     "surname": "Jyvard",
+     "expect": "present"
+    },
+    {
+     "id": "a02.journal.1",
+     "kind": "journal",
+     "value": "Journal of Boreal Dendrology",
+     "expect": "present"
+    },
+    {
+     "id": "a02.doi.1",
+     "kind": "doi",
+     "value": "10.42671/jbd.2019.13233",
+     "expect": "present"
+    },
+    {
+     "id": "a02.date.1",
+     "kind": "date",
+     "value": "15 August 2019",
+     "iso": "2019-08-15",
+     "expect": "present"
+    },
+    {
+     "id": "a02.number.1",
+     "kind": "number",
+     "value": "0.0216",
+     "unit": "",
+     "label": "Lag interval",
+     "expect": "present"
+    },
+    {
+     "id": "a02.number.2",
+     "kind": "number",
+     "value": "0.0103",
+     "unit": "",
+     "label": "Peak response",
+     "expect": "present"
+    },
+    {
+     "id": "a02.number.3",
+     "kind": "number",
+     "value": "152.9",
+     "unit": "kJ/mol",
+     "label": "Saturation point",
+     "expect": "present"
+    },
+    {
+     "id": "a02.number.4",
+     "kind": "number",
+     "value": "829.8",
+     "unit": "mg/L",
+     "label": "Control / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a02.number.5",
+     "kind": "number",
+     "value": "999.1",
+     "unit": "kPa",
+     "label": "Control / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a02.number.6",
+     "kind": "number",
+     "value": "40.9",
+     "unit": "%",
+     "label": "Control / Retention",
+     "expect": "present"
+    },
+    {
+     "id": "a02.number.7",
+     "kind": "number",
+     "value": "928.1",
+     "unit": "mg/L",
+     "label": "Low dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a02.number.8",
+     "kind": "number",
+     "value": "820.2",
+     "unit": "kPa",
+     "label": "Low dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a02.number.9",
+     "kind": "number",
+     "value": "20.2",
+     "unit": "%",
+     "label": "Low dose / Retention",
+     "expect": "present"
+    },
+    {
+     "id": "a02.number.10",
+     "kind": "number",
+     "value": "654.3",
+     "unit": "mg/L",
+     "label": "Mid dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a02.number.11",
+     "kind": "number",
+     "value": "397.4",
+     "unit": "kPa",
+     "label": "Mid dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a02.number.12",
+     "kind": "number",
+     "value": "56.1",
+     "unit": "%",
+     "label": "Mid dose / Retention",
+     "expect": "present"
+    },
+    {
+     "id": "a02.number.13",
+     "kind": "number",
+     "value": "476.1",
+     "unit": "mg/L",
+     "label": "High dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a02.number.14",
+     "kind": "number",
+     "value": "524.9",
+     "unit": "kPa",
+     "label": "High dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a02.number.15",
+     "kind": "number",
+     "value": "46.9",
+     "unit": "%",
+     "label": "High dose / Retention",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "a03",
+   "type": "paper",
+   "path": "/p/a03.html",
+   "facts": [
+    {
+     "id": "a03.title.1",
+     "kind": "title",
+     "value": "Residual root uptake in upland peat cores: evidence from paired transects",
+     "expect": "present"
+    },
+    {
+     "id": "a03.author.1",
+     "kind": "author",
+     "value": "Zhumia G. Lousard",
+     "given": "Zhumia",
+     "initial": "G",
+     "surname": "Lousard",
+     "expect": "present"
+    },
+    {
+     "id": "a03.author.2",
+     "kind": "author",
+     "value": "Nousis M. Galmvist",
+     "given": "Nousis",
+     "initial": "M",
+     "surname": "Galmvist",
+     "expect": "present"
+    },
+    {
+     "id": "a03.author.3",
+     "kind": "author",
+     "value": "Telmyn L. Skoreth",
+     "given": "Telmyn",
+     "initial": "L",
+     "surname": "Skoreth",
+     "expect": "present"
+    },
+    {
+     "id": "a03.author.4",
+     "kind": "author",
+     "value": "Feisyn T. Mumholm",
+     "given": "Feisyn",
+     "initial": "T",
+     "surname": "Mumholm",
+     "expect": "present"
+    },
+    {
+     "id": "a03.author.5",
+     "kind": "author",
+     "value": "Traxe E. Hamdwick",
+     "given": "Traxe",
+     "initial": "E",
+     "surname": "Hamdwick",
+     "expect": "present"
+    },
+    {
+     "id": "a03.author.6",
+     "kind": "author",
+     "value": "Flokis G. Handwick",
+     "given": "Flokis",
+     "initial": "G",
+     "surname": "Handwick",
+     "expect": "present"
+    },
+    {
+     "id": "a03.journal.1",
+     "kind": "journal",
+     "value": "Journal of Glacial Morphometry",
+     "expect": "present"
+    },
+    {
+     "id": "a03.doi.1",
+     "kind": "doi",
+     "value": "10.42965/jgm.2024.81751",
+     "expect": "present"
+    },
+    {
+     "id": "a03.date.1",
+     "kind": "date",
+     "value": "9 October 2024",
+     "iso": "2024-10-09",
+     "expect": "present"
+    },
+    {
+     "id": "a03.number.1",
+     "kind": "number",
+     "value": "360.9",
+     "unit": "nm",
+     "label": "Lag interval",
+     "expect": "present"
+    },
+    {
+     "id": "a03.number.2",
+     "kind": "number",
+     "value": "49.2",
+     "unit": "%",
+     "label": "Peak response",
+     "expect": "present"
+    },
+    {
+     "id": "a03.number.3",
+     "kind": "number",
+     "value": "0.0044",
+     "unit": "",
+     "label": "Median offset",
+     "expect": "present"
+    },
+    {
+     "id": "a03.number.4",
+     "kind": "number",
+     "value": "864.2",
+     "unit": "mg/L",
+     "label": "Control / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a03.number.5",
+     "kind": "number",
+     "value": "889.5",
+     "unit": "kPa",
+     "label": "Control / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a03.number.6",
+     "kind": "number",
+     "value": "11.2",
+     "unit": "%",
+     "label": "Control / Retention",
+     "expect": "present"
+    },
+    {
+     "id": "a03.number.7",
+     "kind": "number",
+     "value": "742.1",
+     "unit": "mg/L",
+     "label": "Low dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a03.number.8",
+     "kind": "number",
+     "value": "559.4",
+     "unit": "kPa",
+     "label": "Low dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a03.number.9",
+     "kind": "number",
+     "value": "67.5",
+     "unit": "%",
+     "label": "Low dose / Retention",
+     "expect": "present"
+    },
+    {
+     "id": "a03.number.10",
+     "kind": "number",
+     "value": "940.9",
+     "unit": "mg/L",
+     "label": "Mid dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a03.number.11",
+     "kind": "number",
+     "value": "179.7",
+     "unit": "kPa",
+     "label": "Mid dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a03.number.12",
+     "kind": "number",
+     "value": "91.8",
+     "unit": "%",
+     "label": "Mid dose / Retention",
+     "expect": "present"
+    },
+    {
+     "id": "a03.number.13",
+     "kind": "number",
+     "value": "269.8",
+     "unit": "mg/L",
+     "label": "High dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a03.number.14",
+     "kind": "number",
+     "value": "250.2",
+     "unit": "kPa",
+     "label": "High dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a03.number.15",
+     "kind": "number",
+     "value": "49.7",
+     "unit": "%",
+     "label": "High dose / Retention",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "a04",
+   "type": "paper",
+   "path": "/p/a04.html",
+   "facts": [
+    {
+     "id": "a04.title.1",
+     "kind": "title",
+     "value": "Seasonal root uptake in upland peat cores: a cross-site comparison",
+     "expect": "present"
+    },
+    {
+     "id": "a04.author.1",
+     "kind": "author",
+     "value": "Ruavyn F. Zykes",
+     "given": "Ruavyn",
+     "initial": "F",
+     "surname": "Zykes",
+     "expect": "present"
+    },
+    {
+     "id": "a04.author.2",
+     "kind": "author",
+     "value": "Droundo S. Myrnmarsh",
+     "given": "Droundo",
+     "initial": "S",
+     "surname": "Myrnmarsh",
+     "expect": "present"
+    },
+    {
+     "id": "a04.author.3",
+     "kind": "author",
+     "value": "Krundel B. Fiosvist",
+     "given": "Krundel",
+     "initial": "B",
+     "surname": "Fiosvist",
+     "expect": "present"
+    },
+    {
+     "id": "a04.author.4",
+     "kind": "author",
+     "value": "Leirus C. Nuxard",
+     "given": "Leirus",
+     "initial": "C",
+     "surname": "Nuxard",
+     "expect": "present"
+    },
+    {
+     "id": "a04.author.5",
+     "kind": "author",
+     "value": "Neistia N. Trouldez",
+     "given": "Neistia",
+     "initial": "N",
+     "surname": "Trouldez",
+     "expect": "present"
+    },
+    {
+     "id": "a04.author.6",
+     "kind": "author",
+     "value": "Pyrus V. Zykez",
+     "given": "Pyrus",
+     "initial": "V",
+     "surname": "Zykez",
+     "expect": "present"
+    },
+    {
+     "id": "a04.author.7",
+     "kind": "author",
+     "value": "Vlisa F. Vualmmarsh",
+     "given": "Vlisa",
+     "initial": "F",
+     "surname": "Vualmmarsh",
+     "expect": "present"
+    },
+    {
+     "id": "a04.author.8",
+     "kind": "author",
+     "value": "Thurkia J. Vleimvist",
+     "given": "Thurkia",
+     "initial": "J",
+     "surname": "Vleimvist",
+     "expect": "present"
+    },
+    {
+     "id": "a04.journal.1",
+     "kind": "journal",
+     "value": "Bulletin of Lithic Rheology",
+     "expect": "present"
+    },
+    {
+     "id": "a04.doi.1",
+     "kind": "doi",
+     "value": "10.43168/blr.2024.97193",
+     "expect": "present"
+    },
+    {
+     "id": "a04.date.1",
+     "kind": "date",
+     "value": "6 February 2024",
+     "iso": "2024-02-06",
+     "expect": "present"
+    },
+    {
+     "id": "a04.number.1",
+     "kind": "number",
+     "value": "0.0606",
+     "unit": "",
+     "label": "Mean recovery",
+     "expect": "present"
+    },
+    {
+     "id": "a04.number.2",
+     "kind": "number",
+     "value": "0.0715",
+     "unit": "",
+     "label": "Core depth",
+     "expect": "present"
+    },
+    {
+     "id": "a04.number.3",
+     "kind": "number",
+     "value": "732.6",
+     "unit": "mm",
+     "label": "Signal floor",
+     "expect": "present"
+    },
+    {
+     "id": "a04.number.4",
+     "kind": "number",
+     "value": "536.6",
+     "unit": "mg/L",
+     "label": "Control / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a04.number.5",
+     "kind": "number",
+     "value": "183.3",
+     "unit": "kPa",
+     "label": "Control / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a04.number.6",
+     "kind": "number",
+     "value": "47.5",
+     "unit": "%",
+     "label": "Control / Retention",
+     "expect": "present"
+    },
+    {
+     "id": "a04.number.7",
+     "kind": "number",
+     "value": "622.9",
+     "unit": "mg/L",
+     "label": "Low dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a04.number.8",
+     "kind": "number",
+     "value": "410.2",
+     "unit": "kPa",
+     "label": "Low dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a04.number.9",
+     "kind": "number",
+     "value": "98.6",
+     "unit": "%",
+     "label": "Low dose / Retention",
+     "expect": "present"
+    },
+    {
+     "id": "a04.number.10",
+     "kind": "number",
+     "value": "313.6",
+     "unit": "mg/L",
+     "label": "Mid dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a04.number.11",
+     "kind": "number",
+     "value": "320.6",
+     "unit": "kPa",
+     "label": "Mid dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a04.number.12",
+     "kind": "number",
+     "value": "29.2",
+     "unit": "%",
+     "label": "Mid dose / Retention",
+     "expect": "present"
+    },
+    {
+     "id": "a04.number.13",
+     "kind": "number",
+     "value": "676.3",
+     "unit": "mg/L",
+     "label": "High dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a04.number.14",
+     "kind": "number",
+     "value": "946.3",
+     "unit": "kPa",
+     "label": "High dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a04.number.15",
+     "kind": "number",
+     "value": "57.1",
+     "unit": "%",
+     "label": "High dose / Retention",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "a05",
+   "type": "paper",
+   "path": "/p/a05.html",
+   "facts": [
+    {
+     "id": "a05.title.1",
+     "kind": "title",
+     "value": "Anomalous fog deposition in coastal dune slacks: results from buried sensors",
+     "expect": "present"
+    },
+    {
+     "id": "a05.author.1",
+     "kind": "author",
+     "value": "Gysyn V. Grournenko",
+     "given": "Gysyn",
+     "initial": "V",
+     "surname": "Grournenko",
+     "expect": "present"
+    },
+    {
+     "id": "a05.author.2",
+     "kind": "author",
+     "value": "Houle B. Fluandoque",
+     "given": "Houle",
+     "initial": "B",
+     "surname": "Fluandoque",
+     "expect": "present"
+    },
+    {
+     "id": "a05.author.3",
+     "kind": "author",
+     "value": "Zhuande H. Norkenko",
+     "given": "Zhuande",
+     "initial": "H",
+     "surname": "Norkenko",
+     "expect": "present"
+    },
+    {
+     "id": "a05.author.4",
+     "kind": "author",
+     "value": "Drilyn H. Floandoque",
+     "given": "Drilyn",
+     "initial": "H",
+     "surname": "Floandoque",
+     "expect": "present"
+    },
+    {
+     "id": "a05.author.5",
+     "kind": "author",
+     "value": "Fourno S. Fiovander",
+     "given": "Fourno",
+     "initial": "S",
+     "surname": "Fiovander",
+     "expect": "present"
+    },
+    {
+     "id": "a05.author.6",
+     "kind": "author",
+     "value": "Zyndia A. Louveth",
+     "given": "Zyndia",
+     "initial": "A",
+     "surname": "Louveth",
+     "expect": "present"
+    },
+    {
+     "id": "a05.author.7",
+     "kind": "author",
+     "value": "Joxus H. Mastucci",
+     "given": "Joxus",
+     "initial": "H",
+     "surname": "Mastucci",
+     "expect": "present"
+    },
+    {
+     "id": "a05.journal.1",
+     "kind": "journal",
+     "value": "Bulletin of Glacial Spectroscopy",
+     "expect": "present"
+    },
+    {
+     "id": "a05.doi.1",
+     "kind": "doi",
+     "value": "10.45945/bgs.2020.54325",
+     "expect": "present"
+    },
+    {
+     "id": "a05.date.1",
+     "kind": "date",
+     "value": "13 September 2020",
+     "iso": "2020-09-13",
+     "expect": "present"
+    },
+    {
+     "id": "a05.number.1",
+     "kind": "number",
+     "value": "0.0629",
+     "unit": "",
+     "label": "Median offset",
+     "expect": "present"
+    },
+    {
+     "id": "a05.number.2",
+     "kind": "number",
+     "value": "0.0466",
+     "unit": "",
+     "label": "Mean recovery",
+     "expect": "present"
+    },
+    {
+     "id": "a05.number.3",
+     "kind": "number",
+     "value": "30.5",
+     "unit": "%",
+     "label": "Baseline drift",
+     "expect": "present"
+    },
+    {
+     "id": "a05.number.4",
+     "kind": "number",
+     "value": "925.5",
+     "unit": "mg/L",
+     "label": "Control / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a05.number.5",
+     "kind": "number",
+     "value": "149.3",
+     "unit": "kPa",
+     "label": "Control / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a05.number.6",
+     "kind": "number",
+     "value": "85.1",
+     "unit": "%",
+     "label": "Control / Retention",
+     "expect": "present"
+    },
+    {
+     "id": "a05.number.7",
+     "kind": "number",
+     "value": "958.7",
+     "unit": "mg/L",
+     "label": "Low dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a05.number.8",
+     "kind": "number",
+     "value": "231.3",
+     "unit": "kPa",
+     "label": "Low dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a05.number.9",
+     "kind": "number",
+     "value": "22.6",
+     "unit": "%",
+     "label": "Low dose / Retention",
+     "expect": "present"
+    },
+    {
+     "id": "a05.number.10",
+     "kind": "number",
+     "value": "663.1",
+     "unit": "mg/L",
+     "label": "Mid dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a05.number.11",
+     "kind": "number",
+     "value": "210.6",
+     "unit": "kPa",
+     "label": "Mid dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a05.number.12",
+     "kind": "number",
+     "value": "65.2",
+     "unit": "%",
+     "label": "Mid dose / Retention",
+     "expect": "present"
+    },
+    {
+     "id": "a05.number.13",
+     "kind": "number",
+     "value": "511.1",
+     "unit": "mg/L",
+     "label": "High dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a05.number.14",
+     "kind": "number",
+     "value": "603.1",
+     "unit": "kPa",
+     "label": "High dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a05.number.15",
+     "kind": "number",
+     "value": "54.1",
+     "unit": "%",
+     "label": "High dose / Retention",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "a06",
+   "type": "paper",
+   "path": "/p/a06.html",
+   "facts": [
+    {
+     "id": "a06.title.1",
+     "kind": "title",
+     "value": "Anomalous grain sorting in tidal marsh creeks: a replicated plot trial",
+     "expect": "present"
+    },
+    {
+     "id": "a06.author.1",
+     "kind": "author",
+     "value": "Ryman T. Tundenko",
+     "given": "Ryman",
+     "initial": "T",
+     "surname": "Tundenko",
+     "expect": "present"
+    },
+    {
+     "id": "a06.author.2",
+     "kind": "author",
+     "value": "Lorka L. Griolvist",
+     "given": "Lorka",
+     "initial": "L",
+     "surname": "Griolvist",
+     "expect": "present"
+    },
+    {
+     "id": "a06.author.3",
+     "kind": "author",
+     "value": "Brisan J. Solmbek",
+     "given": "Brisan",
+     "initial": "J",
+     "surname": "Solmbek",
+     "expect": "present"
+    },
+    {
+     "id": "a06.author.4",
+     "kind": "author",
+     "value": "Murus T. Zhirbek",
+     "given": "Murus",
+     "initial": "T",
+     "surname": "Zhirbek",
+     "expect": "present"
+    },
+    {
+     "id": "a06.author.5",
+     "kind": "author",
+     "value": "Staekel C. Tondenko",
+     "given": "Staekel",
+     "initial": "C",
+     "surname": "Tondenko",
+     "expect": "present"
+    },
+    {
+     "id": "a06.journal.1",
+     "kind": "journal",
+     "value": "Bulletin of Glacial Acoustics",
+     "expect": "present"
+    },
+    {
+     "id": "a06.doi.1",
+     "kind": "doi",
+     "value": "10.44754/bga.2023.59910",
+     "expect": "present"
+    },
+    {
+     "id": "a06.date.1",
+     "kind": "date",
+     "value": "22 January 2023",
+     "iso": "2023-01-22",
+     "expect": "present"
+    },
+    {
+     "id": "a06.number.1",
+     "kind": "number",
+     "value": "285.8",
+     "unit": "mg/L",
+     "label": "Mean recovery",
+     "expect": "present"
+    },
+    {
+     "id": "a06.number.2",
+     "kind": "number",
+     "value": "159.9",
+     "unit": "nm",
+     "label": "Residual variance",
+     "expect": "present"
+    },
+    {
+     "id": "a06.number.3",
+     "kind": "number",
+     "value": "0.0402",
+     "unit": "",
+     "label": "Signal floor",
+     "expect": "present"
+    },
+    {
+     "id": "a06.number.4",
+     "kind": "number",
+     "value": "616.2",
+     "unit": "mg/L",
+     "label": "Control / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a06.number.5",
+     "kind": "number",
+     "value": "433.9",
+     "unit": "kPa",
+     "label": "Control / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a06.number.6",
+     "kind": "number",
+     "value": "36.9",
+     "unit": "%",
+     "label": "Control / Retention",
+     "expect": "present"
+    },
+    {
+     "id": "a06.number.7",
+     "kind": "number",
+     "value": "177.7",
+     "unit": "mg/L",
+     "label": "Low dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a06.number.8",
+     "kind": "number",
+     "value": "765.7",
+     "unit": "kPa",
+     "label": "Low dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a06.number.9",
+     "kind": "number",
+     "value": "32.8",
+     "unit": "%",
+     "label": "Low dose / Retention",
+     "expect": "present"
+    },
+    {
+     "id": "a06.number.10",
+     "kind": "number",
+     "value": "352.6",
+     "unit": "mg/L",
+     "label": "Mid dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a06.number.11",
+     "kind": "number",
+     "value": "303.9",
+     "unit": "kPa",
+     "label": "Mid dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a06.number.12",
+     "kind": "number",
+     "value": "94.8",
+     "unit": "%",
+     "label": "Mid dose / Retention",
+     "expect": "present"
+    },
+    {
+     "id": "a06.number.13",
+     "kind": "number",
+     "value": "518.1",
+     "unit": "mg/L",
+     "label": "High dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a06.number.14",
+     "kind": "number",
+     "value": "193.7",
+     "unit": "kPa",
+     "label": "High dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a06.number.15",
+     "kind": "number",
+     "value": "56.4",
+     "unit": "%",
+     "label": "High dose / Retention",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "a07",
+   "type": "paper",
+   "path": "/p/a07.html",
+   "facts": [
+    {
+     "id": "a07.title.1",
+     "kind": "title",
+     "value": "Latent root uptake in karst spring outlets: a cross-site comparison",
+     "expect": "present"
+    },
+    {
+     "id": "a07.author.1",
+     "kind": "author",
+     "value": "Kryndan D. Wioxucci",
+     "given": "Kryndan",
+     "initial": "D",
+     "surname": "Wioxucci",
+     "expect": "present"
+    },
+    {
+     "id": "a07.author.2",
+     "kind": "author",
+     "value": "Bare J. Wioxukci",
+     "given": "Bare",
+     "initial": "J",
+     "surname": "Wioxukci",
+     "expect": "present"
+    },
+    {
+     "id": "a07.author.3",
+     "kind": "author",
+     "value": "Lernel T. Tilvist",
+     "given": "Lernel",
+     "initial": "T",
+     "surname": "Tilvist",
+     "expect": "present"
+    },
+    {
+     "id": "a07.author.4",
+     "kind": "author",
+     "value": "Traste J. Quoundwick",
+     "given": "Traste",
+     "initial": "J",
+     "surname": "Quoundwick",
+     "expect": "present"
+    },
+    {
+     "id": "a07.author.5",
+     "kind": "author",
+     "value": "Zualmo C. Sounstro",
+     "given": "Zualmo",
+     "initial": "C",
+     "surname": "Sounstro",
+     "expect": "present"
+    },
+    {
+     "id": "a07.journal.1",
+     "kind": "journal",
+     "value": "Transactions of Tidal Rheology",
+     "expect": "present"
+    },
+    {
+     "id": "a07.doi.1",
+     "kind": "doi",
+     "value": "10.44441/ttr.2022.30312",
+     "expect": "present"
+    },
+    {
+     "id": "a07.date.1",
+     "kind": "date",
+     "value": "15 September 2022",
+     "iso": "2022-09-15",
+     "expect": "present"
+    },
+    {
+     "id": "a07.number.1",
+     "kind": "number",
+     "value": "354.5",
+     "unit": "kPa",
+     "label": "Residual variance",
+     "expect": "present"
+    },
+    {
+     "id": "a07.number.2",
+     "kind": "number",
+     "value": "540.3",
+     "unit": "nm",
+     "label": "Detection threshold",
+     "expect": "present"
+    },
+    {
+     "id": "a07.number.3",
+     "kind": "number",
+     "value": "0.0329",
+     "unit": "",
+     "label": "Saturation point",
+     "expect": "present"
+    },
+    {
+     "id": "a07.number.4",
+     "kind": "number",
+     "value": "989.7",
+     "unit": "mg/L",
+     "label": "Control / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a07.number.5",
+     "kind": "number",
+     "value": "227.9",
+     "unit": "kPa",
+     "label": "Control / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a07.number.6",
+     "kind": "number",
+     "value": "26.4",
+     "unit": "%",
+     "label": "Control / Retention",
+     "expect": "present"
+    },
+    {
+     "id": "a07.number.7",
+     "kind": "number",
+     "value": "572.6",
+     "unit": "mg/L",
+     "label": "Low dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a07.number.8",
+     "kind": "number",
+     "value": "417.3",
+     "unit": "kPa",
+     "label": "Low dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a07.number.9",
+     "kind": "number",
+     "value": "27.6",
+     "unit": "%",
+     "label": "Low dose / Retention",
+     "expect": "present"
+    },
+    {
+     "id": "a07.number.10",
+     "kind": "number",
+     "value": "292.9",
+     "unit": "mg/L",
+     "label": "Mid dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a07.number.11",
+     "kind": "number",
+     "value": "545.1",
+     "unit": "kPa",
+     "label": "Mid dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a07.number.12",
+     "kind": "number",
+     "value": "70.6",
+     "unit": "%",
+     "label": "Mid dose / Retention",
+     "expect": "present"
+    },
+    {
+     "id": "a07.number.13",
+     "kind": "number",
+     "value": "272.2",
+     "unit": "mg/L",
+     "label": "High dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a07.number.14",
+     "kind": "number",
+     "value": "316.9",
+     "unit": "kPa",
+     "label": "High dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a07.number.15",
+     "kind": "number",
+     "value": "77.9",
+     "unit": "%",
+     "label": "High dose / Retention",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "a08",
+   "type": "paper",
+   "path": "/p/a08.html",
+   "facts": [
+    {
+     "id": "a08.title.1",
+     "kind": "title",
+     "value": "Coupled phase drift in upland peat cores: a replicated plot trial",
+     "expect": "present"
+    },
+    {
+     "id": "a08.author.1",
+     "kind": "author",
+     "value": "Baeman M. Zhioldmarsh",
+     "given": "Baeman",
+     "initial": "M",
+     "surname": "Zhioldmarsh",
+     "expect": "present"
+    },
+    {
+     "id": "a08.author.2",
+     "kind": "author",
+     "value": "Nukan G. Vleilmvist",
+     "given": "Nukan",
+     "initial": "G",
+     "surname": "Vleilmvist",
+     "expect": "present"
+    },
+    {
+     "id": "a08.author.3",
+     "kind": "author",
+     "value": "Skeivis R. Quikez",
+     "given": "Skeivis",
+     "initial": "R",
+     "surname": "Quikez",
+     "expect": "present"
+    },
+    {
+     "id": "a08.author.4",
+     "kind": "author",
+     "value": "Quualmel V. Wioxard",
+     "given": "Quualmel",
+     "initial": "V",
+     "surname": "Wioxard",
+     "expect": "present"
+    },
+    {
+     "id": "a08.author.5",
+     "kind": "author",
+     "value": "Leinia G. Vlailmvist",
+     "given": "Leinia",
+     "initial": "G",
+     "surname": "Vlailmvist",
+     "expect": "present"
+    },
+    {
+     "id": "a08.journal.1",
+     "kind": "journal",
+     "value": "Annals of Benthic Hydrology",
+     "expect": "present"
+    },
+    {
+     "id": "a08.doi.1",
+     "kind": "doi",
+     "value": "10.41700/abh.2021.24614",
+     "expect": "present"
+    },
+    {
+     "id": "a08.date.1",
+     "kind": "date",
+     "value": "28 November 2021",
+     "iso": "2021-11-28",
+     "expect": "present"
+    },
+    {
+     "id": "a08.number.1",
+     "kind": "number",
+     "value": "41.1",
+     "unit": "%",
+     "label": "Baseline drift",
+     "expect": "present"
+    },
+    {
+     "id": "a08.number.2",
+     "kind": "number",
+     "value": "86.8",
+     "unit": "%",
+     "label": "Signal floor",
+     "expect": "present"
+    },
+    {
+     "id": "a08.number.3",
+     "kind": "number",
+     "value": "887.7",
+     "unit": "mm",
+     "label": "Detection threshold",
+     "expect": "present"
+    },
+    {
+     "id": "a08.number.4",
+     "kind": "number",
+     "value": "537.5",
+     "unit": "mg/L",
+     "label": "Control / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a08.number.5",
+     "kind": "number",
+     "value": "323.5",
+     "unit": "kPa",
+     "label": "Control / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a08.number.6",
+     "kind": "number",
+     "value": "91.7",
+     "unit": "%",
+     "label": "Control / Retention",
+     "expect": "present"
+    },
+    {
+     "id": "a08.number.7",
+     "kind": "number",
+     "value": "438.9",
+     "unit": "mg/L",
+     "label": "Low dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a08.number.8",
+     "kind": "number",
+     "value": "643.3",
+     "unit": "kPa",
+     "label": "Low dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a08.number.9",
+     "kind": "number",
+     "value": "45.4",
+     "unit": "%",
+     "label": "Low dose / Retention",
+     "expect": "present"
+    },
+    {
+     "id": "a08.number.10",
+     "kind": "number",
+     "value": "113.1",
+     "unit": "mg/L",
+     "label": "Mid dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a08.number.11",
+     "kind": "number",
+     "value": "250.9",
+     "unit": "kPa",
+     "label": "Mid dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a08.number.12",
+     "kind": "number",
+     "value": "96.2",
+     "unit": "%",
+     "label": "Mid dose / Retention",
+     "expect": "present"
+    },
+    {
+     "id": "a08.number.13",
+     "kind": "number",
+     "value": "500.4",
+     "unit": "mg/L",
+     "label": "High dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "a08.number.14",
+     "kind": "number",
+     "value": "930.7",
+     "unit": "kPa",
+     "label": "High dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "a08.number.15",
+     "kind": "number",
+     "value": "84.7",
+     "unit": "%",
+     "label": "High dose / Retention",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "b01s",
+   "type": "long",
+   "path": "/p/b01s.html",
+   "facts": [
+    {
+     "id": "b01s.title.1",
+     "kind": "title",
+     "value": "Latent phase drift in boreal lake beds: a cross-site comparison",
+     "expect": "present"
+    },
+    {
+     "id": "b01s.author.1",
+     "kind": "author",
+     "value": "Guste E. Mikbek",
+     "given": "Guste",
+     "initial": "E",
+     "surname": "Mikbek",
+     "expect": "present"
+    },
+    {
+     "id": "b01s.author.2",
+     "kind": "author",
+     "value": "Puasho L. Quirkostra",
+     "given": "Puasho",
+     "initial": "L",
+     "surname": "Quirkostra",
+     "expect": "present"
+    },
+    {
+     "id": "b01s.author.3",
+     "kind": "author",
+     "value": "Waera C. Quirkoztra",
+     "given": "Waera",
+     "initial": "C",
+     "surname": "Quirkoztra",
+     "expect": "present"
+    },
+    {
+     "id": "b01s.author.4",
+     "kind": "author",
+     "value": "Vlaelmia M. Thirkimba",
+     "given": "Vlaelmia",
+     "initial": "M",
+     "surname": "Thirkimba",
+     "expect": "present"
+    },
+    {
+     "id": "b01s.author.5",
+     "kind": "author",
+     "value": "Theshia P. Drorkdahl",
+     "given": "Theshia",
+     "initial": "P",
+     "surname": "Drorkdahl",
+     "expect": "present"
+    },
+    {
+     "id": "b01s.doi.1",
+     "kind": "doi",
+     "value": "10.41888/jlt.2023.46284",
+     "expect": "present"
+    },
+    {
+     "id": "b01s.date.1",
+     "kind": "date",
+     "value": "4 March 2023",
+     "iso": "2023-03-04",
+     "expect": "present"
+    },
+    {
+     "id": "b01s.number.1",
+     "kind": "number",
+     "value": "339.6",
+     "unit": "mg/L",
+     "label": "Baseline drift",
+     "expect": "present"
+    },
+    {
+     "id": "b01s.number.2",
+     "kind": "number",
+     "value": "896.7",
+     "unit": "kPa",
+     "label": "Core depth",
+     "expect": "present"
+    },
+    {
+     "id": "b01s.number.3",
+     "kind": "number",
+     "value": "280.3",
+     "unit": "nm",
+     "label": "Detection threshold",
+     "expect": "present"
+    },
+    {
+     "id": "b01s.number.4",
+     "kind": "number",
+     "value": "37,887",
+     "unit": "transects",
+     "label": "Sample size",
+     "expect": "present"
+    }
+   ],
+   "position": "start"
+  },
+  {
+   "id": "b01m",
+   "type": "long",
+   "path": "/p/b01m.html",
+   "facts": [
+    {
+     "id": "b01m.title.1",
+     "kind": "title",
+     "value": "Latent phase drift in boreal lake beds: a cross-site comparison",
+     "expect": "present"
+    },
+    {
+     "id": "b01m.author.1",
+     "kind": "author",
+     "value": "Guste E. Mikbek",
+     "given": "Guste",
+     "initial": "E",
+     "surname": "Mikbek",
+     "expect": "present"
+    },
+    {
+     "id": "b01m.author.2",
+     "kind": "author",
+     "value": "Puasho L. Quirkostra",
+     "given": "Puasho",
+     "initial": "L",
+     "surname": "Quirkostra",
+     "expect": "present"
+    },
+    {
+     "id": "b01m.author.3",
+     "kind": "author",
+     "value": "Waera C. Quirkoztra",
+     "given": "Waera",
+     "initial": "C",
+     "surname": "Quirkoztra",
+     "expect": "present"
+    },
+    {
+     "id": "b01m.author.4",
+     "kind": "author",
+     "value": "Vlaelmia M. Thirkimba",
+     "given": "Vlaelmia",
+     "initial": "M",
+     "surname": "Thirkimba",
+     "expect": "present"
+    },
+    {
+     "id": "b01m.author.5",
+     "kind": "author",
+     "value": "Theshia P. Drorkdahl",
+     "given": "Theshia",
+     "initial": "P",
+     "surname": "Drorkdahl",
+     "expect": "present"
+    },
+    {
+     "id": "b01m.doi.1",
+     "kind": "doi",
+     "value": "10.41888/jlt.2023.46284",
+     "expect": "present"
+    },
+    {
+     "id": "b01m.date.1",
+     "kind": "date",
+     "value": "4 March 2023",
+     "iso": "2023-03-04",
+     "expect": "present"
+    },
+    {
+     "id": "b01m.number.1",
+     "kind": "number",
+     "value": "339.6",
+     "unit": "mg/L",
+     "label": "Baseline drift",
+     "expect": "present"
+    },
+    {
+     "id": "b01m.number.2",
+     "kind": "number",
+     "value": "896.7",
+     "unit": "kPa",
+     "label": "Core depth",
+     "expect": "present"
+    },
+    {
+     "id": "b01m.number.3",
+     "kind": "number",
+     "value": "280.3",
+     "unit": "nm",
+     "label": "Detection threshold",
+     "expect": "present"
+    },
+    {
+     "id": "b01m.number.4",
+     "kind": "number",
+     "value": "37,887",
+     "unit": "transects",
+     "label": "Sample size",
+     "expect": "present"
+    }
+   ],
+   "position": "middle"
+  },
+  {
+   "id": "b01e",
+   "type": "long",
+   "path": "/p/b01e.html",
+   "facts": [
+    {
+     "id": "b01e.title.1",
+     "kind": "title",
+     "value": "Latent phase drift in boreal lake beds: a cross-site comparison",
+     "expect": "present"
+    },
+    {
+     "id": "b01e.author.1",
+     "kind": "author",
+     "value": "Guste E. Mikbek",
+     "given": "Guste",
+     "initial": "E",
+     "surname": "Mikbek",
+     "expect": "cut"
+    },
+    {
+     "id": "b01e.author.2",
+     "kind": "author",
+     "value": "Puasho L. Quirkostra",
+     "given": "Puasho",
+     "initial": "L",
+     "surname": "Quirkostra",
+     "expect": "cut"
+    },
+    {
+     "id": "b01e.author.3",
+     "kind": "author",
+     "value": "Waera C. Quirkoztra",
+     "given": "Waera",
+     "initial": "C",
+     "surname": "Quirkoztra",
+     "expect": "cut"
+    },
+    {
+     "id": "b01e.author.4",
+     "kind": "author",
+     "value": "Vlaelmia M. Thirkimba",
+     "given": "Vlaelmia",
+     "initial": "M",
+     "surname": "Thirkimba",
+     "expect": "cut"
+    },
+    {
+     "id": "b01e.author.5",
+     "kind": "author",
+     "value": "Theshia P. Drorkdahl",
+     "given": "Theshia",
+     "initial": "P",
+     "surname": "Drorkdahl",
+     "expect": "cut"
+    },
+    {
+     "id": "b01e.doi.1",
+     "kind": "doi",
+     "value": "10.41888/jlt.2023.46284",
+     "expect": "cut"
+    },
+    {
+     "id": "b01e.date.1",
+     "kind": "date",
+     "value": "4 March 2023",
+     "iso": "2023-03-04",
+     "expect": "cut"
+    },
+    {
+     "id": "b01e.number.1",
+     "kind": "number",
+     "value": "339.6",
+     "unit": "mg/L",
+     "label": "Baseline drift",
+     "expect": "cut"
+    },
+    {
+     "id": "b01e.number.2",
+     "kind": "number",
+     "value": "896.7",
+     "unit": "kPa",
+     "label": "Core depth",
+     "expect": "cut"
+    },
+    {
+     "id": "b01e.number.3",
+     "kind": "number",
+     "value": "280.3",
+     "unit": "nm",
+     "label": "Detection threshold",
+     "expect": "cut"
+    },
+    {
+     "id": "b01e.number.4",
+     "kind": "number",
+     "value": "37,887",
+     "unit": "transects",
+     "label": "Sample size",
+     "expect": "cut"
+    }
+   ],
+   "position": "end"
+  },
+  {
+   "id": "b02s",
+   "type": "long",
+   "path": "/p/b02s.html",
+   "facts": [
+    {
+     "id": "b02s.title.1",
+     "kind": "title",
+     "value": "Residual shear banding in boreal lake beds: a multi-year field study",
+     "expect": "present"
+    },
+    {
+     "id": "b02s.author.1",
+     "kind": "author",
+     "value": "Briomis T. Quothez",
+     "given": "Briomis",
+     "initial": "T",
+     "surname": "Quothez",
+     "expect": "present"
+    },
+    {
+     "id": "b02s.author.2",
+     "kind": "author",
+     "value": "Guashus V. Brosholm",
+     "given": "Guashus",
+     "initial": "V",
+     "surname": "Brosholm",
+     "expect": "present"
+    },
+    {
+     "id": "b02s.author.3",
+     "kind": "author",
+     "value": "Pyro V. Zhirholm",
+     "given": "Pyro",
+     "initial": "V",
+     "surname": "Zhirholm",
+     "expect": "present"
+    },
+    {
+     "id": "b02s.author.4",
+     "kind": "author",
+     "value": "Wiora D. Pyrkucci",
+     "given": "Wiora",
+     "initial": "D",
+     "surname": "Pyrkucci",
+     "expect": "present"
+    },
+    {
+     "id": "b02s.author.5",
+     "kind": "author",
+     "value": "Nulis P. Brozholm",
+     "given": "Nulis",
+     "initial": "P",
+     "surname": "Brozholm",
+     "expect": "present"
+    },
+    {
+     "id": "b02s.doi.1",
+     "kind": "doi",
+     "value": "10.45608/jah.2025.75985",
+     "expect": "present"
+    },
+    {
+     "id": "b02s.date.1",
+     "kind": "date",
+     "value": "22 January 2025",
+     "iso": "2025-01-22",
+     "expect": "present"
+    },
+    {
+     "id": "b02s.number.1",
+     "kind": "number",
+     "value": "64,414",
+     "unit": "transects",
+     "label": "Sample size",
+     "expect": "present"
+    },
+    {
+     "id": "b02s.number.2",
+     "kind": "number",
+     "value": "763.7",
+     "unit": "mm",
+     "label": "Yield ceiling",
+     "expect": "present"
+    },
+    {
+     "id": "b02s.number.3",
+     "kind": "number",
+     "value": "0.0125",
+     "unit": "",
+     "label": "Detection threshold",
+     "expect": "present"
+    },
+    {
+     "id": "b02s.number.4",
+     "kind": "number",
+     "value": "0.0052",
+     "unit": "",
+     "label": "Signal floor",
+     "expect": "present"
+    }
+   ],
+   "position": "start"
+  },
+  {
+   "id": "b02m",
+   "type": "long",
+   "path": "/p/b02m.html",
+   "facts": [
+    {
+     "id": "b02m.title.1",
+     "kind": "title",
+     "value": "Residual shear banding in boreal lake beds: a multi-year field study",
+     "expect": "present"
+    },
+    {
+     "id": "b02m.author.1",
+     "kind": "author",
+     "value": "Briomis T. Quothez",
+     "given": "Briomis",
+     "initial": "T",
+     "surname": "Quothez",
+     "expect": "present"
+    },
+    {
+     "id": "b02m.author.2",
+     "kind": "author",
+     "value": "Guashus V. Brosholm",
+     "given": "Guashus",
+     "initial": "V",
+     "surname": "Brosholm",
+     "expect": "present"
+    },
+    {
+     "id": "b02m.author.3",
+     "kind": "author",
+     "value": "Pyro V. Zhirholm",
+     "given": "Pyro",
+     "initial": "V",
+     "surname": "Zhirholm",
+     "expect": "present"
+    },
+    {
+     "id": "b02m.author.4",
+     "kind": "author",
+     "value": "Wiora D. Pyrkucci",
+     "given": "Wiora",
+     "initial": "D",
+     "surname": "Pyrkucci",
+     "expect": "present"
+    },
+    {
+     "id": "b02m.author.5",
+     "kind": "author",
+     "value": "Nulis P. Brozholm",
+     "given": "Nulis",
+     "initial": "P",
+     "surname": "Brozholm",
+     "expect": "present"
+    },
+    {
+     "id": "b02m.doi.1",
+     "kind": "doi",
+     "value": "10.45608/jah.2025.75985",
+     "expect": "present"
+    },
+    {
+     "id": "b02m.date.1",
+     "kind": "date",
+     "value": "22 January 2025",
+     "iso": "2025-01-22",
+     "expect": "present"
+    },
+    {
+     "id": "b02m.number.1",
+     "kind": "number",
+     "value": "64,414",
+     "unit": "transects",
+     "label": "Sample size",
+     "expect": "present"
+    },
+    {
+     "id": "b02m.number.2",
+     "kind": "number",
+     "value": "763.7",
+     "unit": "mm",
+     "label": "Yield ceiling",
+     "expect": "present"
+    },
+    {
+     "id": "b02m.number.3",
+     "kind": "number",
+     "value": "0.0125",
+     "unit": "",
+     "label": "Detection threshold",
+     "expect": "present"
+    },
+    {
+     "id": "b02m.number.4",
+     "kind": "number",
+     "value": "0.0052",
+     "unit": "",
+     "label": "Signal floor",
+     "expect": "present"
+    }
+   ],
+   "position": "middle"
+  },
+  {
+   "id": "b02e",
+   "type": "long",
+   "path": "/p/b02e.html",
+   "facts": [
+    {
+     "id": "b02e.title.1",
+     "kind": "title",
+     "value": "Residual shear banding in boreal lake beds: a multi-year field study",
+     "expect": "present"
+    },
+    {
+     "id": "b02e.author.1",
+     "kind": "author",
+     "value": "Briomis T. Quothez",
+     "given": "Briomis",
+     "initial": "T",
+     "surname": "Quothez",
+     "expect": "cut"
+    },
+    {
+     "id": "b02e.author.2",
+     "kind": "author",
+     "value": "Guashus V. Brosholm",
+     "given": "Guashus",
+     "initial": "V",
+     "surname": "Brosholm",
+     "expect": "cut"
+    },
+    {
+     "id": "b02e.author.3",
+     "kind": "author",
+     "value": "Pyro V. Zhirholm",
+     "given": "Pyro",
+     "initial": "V",
+     "surname": "Zhirholm",
+     "expect": "cut"
+    },
+    {
+     "id": "b02e.author.4",
+     "kind": "author",
+     "value": "Wiora D. Pyrkucci",
+     "given": "Wiora",
+     "initial": "D",
+     "surname": "Pyrkucci",
+     "expect": "cut"
+    },
+    {
+     "id": "b02e.author.5",
+     "kind": "author",
+     "value": "Nulis P. Brozholm",
+     "given": "Nulis",
+     "initial": "P",
+     "surname": "Brozholm",
+     "expect": "cut"
+    },
+    {
+     "id": "b02e.doi.1",
+     "kind": "doi",
+     "value": "10.45608/jah.2025.75985",
+     "expect": "cut"
+    },
+    {
+     "id": "b02e.date.1",
+     "kind": "date",
+     "value": "22 January 2025",
+     "iso": "2025-01-22",
+     "expect": "cut"
+    },
+    {
+     "id": "b02e.number.1",
+     "kind": "number",
+     "value": "64,414",
+     "unit": "transects",
+     "label": "Sample size",
+     "expect": "cut"
+    },
+    {
+     "id": "b02e.number.2",
+     "kind": "number",
+     "value": "763.7",
+     "unit": "mm",
+     "label": "Yield ceiling",
+     "expect": "cut"
+    },
+    {
+     "id": "b02e.number.3",
+     "kind": "number",
+     "value": "0.0125",
+     "unit": "",
+     "label": "Detection threshold",
+     "expect": "cut"
+    },
+    {
+     "id": "b02e.number.4",
+     "kind": "number",
+     "value": "0.0052",
+     "unit": "",
+     "label": "Signal floor",
+     "expect": "cut"
+    }
+   ],
+   "position": "end"
+  },
+  {
+   "id": "b03s",
+   "type": "long",
+   "path": "/p/b03s.html",
+   "facts": [
+    {
+     "id": "b03s.title.1",
+     "kind": "title",
+     "value": "Stratified phase drift in karst spring outlets: a controlled flume experiment",
+     "expect": "present"
+    },
+    {
+     "id": "b03s.author.1",
+     "kind": "author",
+     "value": "Mioshus C. Grykmarsh",
+     "given": "Mioshus",
+     "initial": "C",
+     "surname": "Grykmarsh",
+     "expect": "present"
+    },
+    {
+     "id": "b03s.author.2",
+     "kind": "author",
+     "value": "Trethia G. Meirkmarzh",
+     "given": "Trethia",
+     "initial": "G",
+     "surname": "Meirkmarzh",
+     "expect": "present"
+    },
+    {
+     "id": "b03s.author.3",
+     "kind": "author",
+     "value": "Byrnyn V. Meirkmarsh",
+     "given": "Byrnyn",
+     "initial": "V",
+     "surname": "Meirkmarsh",
+     "expect": "present"
+    },
+    {
+     "id": "b03s.author.4",
+     "kind": "author",
+     "value": "Kuakis H. Dioshander",
+     "given": "Kuakis",
+     "initial": "H",
+     "surname": "Dioshander",
+     "expect": "present"
+    },
+    {
+     "id": "b03s.author.5",
+     "kind": "author",
+     "value": "Sexyn H. Holdimba",
+     "given": "Sexyn",
+     "initial": "H",
+     "surname": "Holdimba",
+     "expect": "present"
+    },
+    {
+     "id": "b03s.doi.1",
+     "kind": "doi",
+     "value": "10.41619/art.2019.53887",
+     "expect": "present"
+    },
+    {
+     "id": "b03s.date.1",
+     "kind": "date",
+     "value": "7 December 2019",
+     "iso": "2019-12-07",
+     "expect": "present"
+    },
+    {
+     "id": "b03s.number.1",
+     "kind": "number",
+     "value": "62.6",
+     "unit": "%",
+     "label": "Lag interval",
+     "expect": "present"
+    },
+    {
+     "id": "b03s.number.2",
+     "kind": "number",
+     "value": "967.4",
+     "unit": "nm",
+     "label": "Mean recovery",
+     "expect": "present"
+    },
+    {
+     "id": "b03s.number.3",
+     "kind": "number",
+     "value": "0.0665",
+     "unit": "",
+     "label": "Median offset",
+     "expect": "present"
+    },
+    {
+     "id": "b03s.number.4",
+     "kind": "number",
+     "value": "0.0697",
+     "unit": "",
+     "label": "Yield ceiling",
+     "expect": "present"
+    }
+   ],
+   "position": "start"
+  },
+  {
+   "id": "b03m",
+   "type": "long",
+   "path": "/p/b03m.html",
+   "facts": [
+    {
+     "id": "b03m.title.1",
+     "kind": "title",
+     "value": "Stratified phase drift in karst spring outlets: a controlled flume experiment",
+     "expect": "present"
+    },
+    {
+     "id": "b03m.author.1",
+     "kind": "author",
+     "value": "Mioshus C. Grykmarsh",
+     "given": "Mioshus",
+     "initial": "C",
+     "surname": "Grykmarsh",
+     "expect": "present"
+    },
+    {
+     "id": "b03m.author.2",
+     "kind": "author",
+     "value": "Trethia G. Meirkmarzh",
+     "given": "Trethia",
+     "initial": "G",
+     "surname": "Meirkmarzh",
+     "expect": "present"
+    },
+    {
+     "id": "b03m.author.3",
+     "kind": "author",
+     "value": "Byrnyn V. Meirkmarsh",
+     "given": "Byrnyn",
+     "initial": "V",
+     "surname": "Meirkmarsh",
+     "expect": "present"
+    },
+    {
+     "id": "b03m.author.4",
+     "kind": "author",
+     "value": "Kuakis H. Dioshander",
+     "given": "Kuakis",
+     "initial": "H",
+     "surname": "Dioshander",
+     "expect": "present"
+    },
+    {
+     "id": "b03m.author.5",
+     "kind": "author",
+     "value": "Sexyn H. Holdimba",
+     "given": "Sexyn",
+     "initial": "H",
+     "surname": "Holdimba",
+     "expect": "present"
+    },
+    {
+     "id": "b03m.doi.1",
+     "kind": "doi",
+     "value": "10.41619/art.2019.53887",
+     "expect": "present"
+    },
+    {
+     "id": "b03m.date.1",
+     "kind": "date",
+     "value": "7 December 2019",
+     "iso": "2019-12-07",
+     "expect": "present"
+    },
+    {
+     "id": "b03m.number.1",
+     "kind": "number",
+     "value": "62.6",
+     "unit": "%",
+     "label": "Lag interval",
+     "expect": "present"
+    },
+    {
+     "id": "b03m.number.2",
+     "kind": "number",
+     "value": "967.4",
+     "unit": "nm",
+     "label": "Mean recovery",
+     "expect": "present"
+    },
+    {
+     "id": "b03m.number.3",
+     "kind": "number",
+     "value": "0.0665",
+     "unit": "",
+     "label": "Median offset",
+     "expect": "present"
+    },
+    {
+     "id": "b03m.number.4",
+     "kind": "number",
+     "value": "0.0697",
+     "unit": "",
+     "label": "Yield ceiling",
+     "expect": "present"
+    }
+   ],
+   "position": "middle"
+  },
+  {
+   "id": "b03e",
+   "type": "long",
+   "path": "/p/b03e.html",
+   "facts": [
+    {
+     "id": "b03e.title.1",
+     "kind": "title",
+     "value": "Stratified phase drift in karst spring outlets: a controlled flume experiment",
+     "expect": "present"
+    },
+    {
+     "id": "b03e.author.1",
+     "kind": "author",
+     "value": "Mioshus C. Grykmarsh",
+     "given": "Mioshus",
+     "initial": "C",
+     "surname": "Grykmarsh",
+     "expect": "cut"
+    },
+    {
+     "id": "b03e.author.2",
+     "kind": "author",
+     "value": "Trethia G. Meirkmarzh",
+     "given": "Trethia",
+     "initial": "G",
+     "surname": "Meirkmarzh",
+     "expect": "cut"
+    },
+    {
+     "id": "b03e.author.3",
+     "kind": "author",
+     "value": "Byrnyn V. Meirkmarsh",
+     "given": "Byrnyn",
+     "initial": "V",
+     "surname": "Meirkmarsh",
+     "expect": "cut"
+    },
+    {
+     "id": "b03e.author.4",
+     "kind": "author",
+     "value": "Kuakis H. Dioshander",
+     "given": "Kuakis",
+     "initial": "H",
+     "surname": "Dioshander",
+     "expect": "cut"
+    },
+    {
+     "id": "b03e.author.5",
+     "kind": "author",
+     "value": "Sexyn H. Holdimba",
+     "given": "Sexyn",
+     "initial": "H",
+     "surname": "Holdimba",
+     "expect": "cut"
+    },
+    {
+     "id": "b03e.doi.1",
+     "kind": "doi",
+     "value": "10.41619/art.2019.53887",
+     "expect": "cut"
+    },
+    {
+     "id": "b03e.date.1",
+     "kind": "date",
+     "value": "7 December 2019",
+     "iso": "2019-12-07",
+     "expect": "cut"
+    },
+    {
+     "id": "b03e.number.1",
+     "kind": "number",
+     "value": "62.6",
+     "unit": "%",
+     "label": "Lag interval",
+     "expect": "cut"
+    },
+    {
+     "id": "b03e.number.2",
+     "kind": "number",
+     "value": "967.4",
+     "unit": "nm",
+     "label": "Mean recovery",
+     "expect": "cut"
+    },
+    {
+     "id": "b03e.number.3",
+     "kind": "number",
+     "value": "0.0665",
+     "unit": "",
+     "label": "Median offset",
+     "expect": "cut"
+    },
+    {
+     "id": "b03e.number.4",
+     "kind": "number",
+     "value": "0.0697",
+     "unit": "",
+     "label": "Yield ceiling",
+     "expect": "cut"
+    }
+   ],
+   "position": "end"
+  },
+  {
+   "id": "c01",
+   "type": "code",
+   "path": "/p/c01.html",
+   "facts": [
+    {
+     "id": "c01.title.1",
+     "kind": "title",
+     "value": "Coupled fog deposition in karst spring outlets: a replicated plot trial",
+     "expect": "present"
+    },
+    {
+     "id": "c01.author.1",
+     "kind": "author",
+     "value": "Rondyn K. Flexbek",
+     "given": "Rondyn",
+     "initial": "K",
+     "surname": "Flexbek",
+     "expect": "present"
+    },
+    {
+     "id": "c01.author.2",
+     "kind": "author",
+     "value": "Thuaxa T. Heshenko",
+     "given": "Thuaxa",
+     "initial": "T",
+     "surname": "Heshenko",
+     "expect": "present"
+    },
+    {
+     "id": "c01.date.1",
+     "kind": "date",
+     "value": "2 December 2023",
+     "iso": "2023-12-02",
+     "expect": "present"
+    },
+    {
+     "id": "c01.code.1",
+     "kind": "code",
+     "value": "flys_window_ms = 4585",
+     "expect": "present"
+    },
+    {
+     "id": "c01.code.2",
+     "kind": "code",
+     "value": "MAX_TEIRN_DEPTH = 7239",
+     "expect": "present"
+    },
+    {
+     "id": "c01.code.3",
+     "kind": "code",
+     "value": "def flys_normalize(signal, floor=0.0478):",
+     "expect": "present"
+    },
+    {
+     "id": "c01.code.4",
+     "kind": "code",
+     "value": "    return (signal - floor) * 651.9",
+     "expect": "present"
+    },
+    {
+     "id": "c01.number.1",
+     "kind": "number",
+     "value": "484.2",
+     "unit": "mg/L",
+     "label": "Control / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "c01.number.2",
+     "kind": "number",
+     "value": "472.7",
+     "unit": "kPa",
+     "label": "Control / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "c01.number.3",
+     "kind": "number",
+     "value": "767.9",
+     "unit": "mg/L",
+     "label": "Low dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "c01.number.4",
+     "kind": "number",
+     "value": "487.3",
+     "unit": "kPa",
+     "label": "Low dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "c01.number.5",
+     "kind": "number",
+     "value": "988.9",
+     "unit": "mg/L",
+     "label": "Mid dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "c01.number.6",
+     "kind": "number",
+     "value": "881.4",
+     "unit": "kPa",
+     "label": "Mid dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "c01.number.7",
+     "kind": "number",
+     "value": "398.8",
+     "unit": "mg/L",
+     "label": "High dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "c01.number.8",
+     "kind": "number",
+     "value": "995.3",
+     "unit": "kPa",
+     "label": "High dose / Pressure",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "type": "code",
+   "path": "/p/c02.html",
+   "facts": [
+    {
+     "id": "c02.title.1",
+     "kind": "title",
+     "value": "Marginal pore collapse in glacial outwash fans: a controlled flume experiment",
+     "expect": "present"
+    },
+    {
+     "id": "c02.author.1",
+     "kind": "author",
+     "value": "Bryshel A. Tenducci",
+     "given": "Bryshel",
+     "initial": "A",
+     "surname": "Tenducci",
+     "expect": "present"
+    },
+    {
+     "id": "c02.author.2",
+     "kind": "author",
+     "value": "Quionan S. Biorkvist",
+     "given": "Quionan",
+     "initial": "S",
+     "surname": "Biorkvist",
+     "expect": "present"
+    },
+    {
+     "id": "c02.date.1",
+     "kind": "date",
+     "value": "23 July 2025",
+     "iso": "2025-07-23",
+     "expect": "present"
+    },
+    {
+     "id": "c02.code.1",
+     "kind": "code",
+     "value": "woust_window_ms = 4547",
+     "expect": "present"
+    },
+    {
+     "id": "c02.code.2",
+     "kind": "code",
+     "value": "MAX_ZELM_DEPTH = 6490",
+     "expect": "present"
+    },
+    {
+     "id": "c02.code.3",
+     "kind": "code",
+     "value": "def woust_normalize(signal, floor=0.0402):",
+     "expect": "present"
+    },
+    {
+     "id": "c02.code.4",
+     "kind": "code",
+     "value": "    return (signal - floor) * 221.9",
+     "expect": "present"
+    },
+    {
+     "id": "c02.number.1",
+     "kind": "number",
+     "value": "777.6",
+     "unit": "mg/L",
+     "label": "Control / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "c02.number.2",
+     "kind": "number",
+     "value": "688.5",
+     "unit": "kPa",
+     "label": "Control / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "c02.number.3",
+     "kind": "number",
+     "value": "169.6",
+     "unit": "mg/L",
+     "label": "Low dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "c02.number.4",
+     "kind": "number",
+     "value": "759.9",
+     "unit": "kPa",
+     "label": "Low dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "c02.number.5",
+     "kind": "number",
+     "value": "915.4",
+     "unit": "mg/L",
+     "label": "Mid dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "c02.number.6",
+     "kind": "number",
+     "value": "762.7",
+     "unit": "kPa",
+     "label": "Mid dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "c02.number.7",
+     "kind": "number",
+     "value": "879.9",
+     "unit": "mg/L",
+     "label": "High dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "c02.number.8",
+     "kind": "number",
+     "value": "967.5",
+     "unit": "kPa",
+     "label": "High dose / Pressure",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "type": "code",
+   "path": "/p/c03.html",
+   "facts": [
+    {
+     "id": "c03.title.1",
+     "kind": "title",
+     "value": "Transient root uptake in karst spring outlets: evidence from paired transects",
+     "expect": "present"
+    },
+    {
+     "id": "c03.author.1",
+     "kind": "author",
+     "value": "Trurke P. Muxez",
+     "given": "Trurke",
+     "initial": "P",
+     "surname": "Muxez",
+     "expect": "present"
+    },
+    {
+     "id": "c03.author.2",
+     "kind": "author",
+     "value": "Herkis T. Quyleth",
+     "given": "Herkis",
+     "initial": "T",
+     "surname": "Quyleth",
+     "expect": "present"
+    },
+    {
+     "id": "c03.date.1",
+     "kind": "date",
+     "value": "24 September 2020",
+     "iso": "2020-09-24",
+     "expect": "present"
+    },
+    {
+     "id": "c03.code.1",
+     "kind": "code",
+     "value": "nond_window_ms = 2287",
+     "expect": "present"
+    },
+    {
+     "id": "c03.code.2",
+     "kind": "code",
+     "value": "MAX_TRAEV_DEPTH = 5998",
+     "expect": "present"
+    },
+    {
+     "id": "c03.code.3",
+     "kind": "code",
+     "value": "def nond_normalize(signal, floor=0.0093):",
+     "expect": "present"
+    },
+    {
+     "id": "c03.code.4",
+     "kind": "code",
+     "value": "    return (signal - floor) * 264.4",
+     "expect": "present"
+    },
+    {
+     "id": "c03.number.1",
+     "kind": "number",
+     "value": "163.9",
+     "unit": "mg/L",
+     "label": "Control / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "c03.number.2",
+     "kind": "number",
+     "value": "637.9",
+     "unit": "kPa",
+     "label": "Control / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "c03.number.3",
+     "kind": "number",
+     "value": "702.1",
+     "unit": "mg/L",
+     "label": "Low dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "c03.number.4",
+     "kind": "number",
+     "value": "610.6",
+     "unit": "kPa",
+     "label": "Low dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "c03.number.5",
+     "kind": "number",
+     "value": "988.4",
+     "unit": "mg/L",
+     "label": "Mid dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "c03.number.6",
+     "kind": "number",
+     "value": "709.3",
+     "unit": "kPa",
+     "label": "Mid dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "c03.number.7",
+     "kind": "number",
+     "value": "156.3",
+     "unit": "mg/L",
+     "label": "High dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "c03.number.8",
+     "kind": "number",
+     "value": "548.6",
+     "unit": "kPa",
+     "label": "High dose / Pressure",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "type": "code",
+   "path": "/p/c04.html",
+   "facts": [
+    {
+     "id": "c04.title.1",
+     "kind": "title",
+     "value": "Anomalous signal attenuation in coastal dune slacks: a replicated plot trial",
+     "expect": "present"
+    },
+    {
+     "id": "c04.author.1",
+     "kind": "author",
+     "value": "Gundis S. Grystostra",
+     "given": "Gundis",
+     "initial": "S",
+     "surname": "Grystostra",
+     "expect": "present"
+    },
+    {
+     "id": "c04.author.2",
+     "kind": "author",
+     "value": "Driosel J. Flaenenko",
+     "given": "Driosel",
+     "initial": "J",
+     "surname": "Flaenenko",
+     "expect": "present"
+    },
+    {
+     "id": "c04.date.1",
+     "kind": "date",
+     "value": "25 July 2022",
+     "iso": "2022-07-25",
+     "expect": "present"
+    },
+    {
+     "id": "c04.code.1",
+     "kind": "code",
+     "value": "flyr_window_ms = 2858",
+     "expect": "present"
+    },
+    {
+     "id": "c04.code.2",
+     "kind": "code",
+     "value": "MAX_SKAEX_DEPTH = 7164",
+     "expect": "present"
+    },
+    {
+     "id": "c04.code.3",
+     "kind": "code",
+     "value": "def flyr_normalize(signal, floor=0.0734):",
+     "expect": "present"
+    },
+    {
+     "id": "c04.code.4",
+     "kind": "code",
+     "value": "    return (signal - floor) * 249.6",
+     "expect": "present"
+    },
+    {
+     "id": "c04.number.1",
+     "kind": "number",
+     "value": "692.8",
+     "unit": "mg/L",
+     "label": "Control / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "c04.number.2",
+     "kind": "number",
+     "value": "685.6",
+     "unit": "kPa",
+     "label": "Control / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "c04.number.3",
+     "kind": "number",
+     "value": "547.2",
+     "unit": "mg/L",
+     "label": "Low dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "c04.number.4",
+     "kind": "number",
+     "value": "533.3",
+     "unit": "kPa",
+     "label": "Low dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "c04.number.5",
+     "kind": "number",
+     "value": "687.7",
+     "unit": "mg/L",
+     "label": "Mid dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "c04.number.6",
+     "kind": "number",
+     "value": "272.7",
+     "unit": "kPa",
+     "label": "Mid dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "c04.number.7",
+     "kind": "number",
+     "value": "792.2",
+     "unit": "mg/L",
+     "label": "High dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "c04.number.8",
+     "kind": "number",
+     "value": "100.6",
+     "unit": "kPa",
+     "label": "High dose / Pressure",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "type": "code",
+   "path": "/p/c05.html",
+   "facts": [
+    {
+     "id": "c05.title.1",
+     "kind": "title",
+     "value": "Nonlinear ion exchange in upland peat cores: evidence from paired transects",
+     "expect": "present"
+    },
+    {
+     "id": "c05.author.1",
+     "kind": "author",
+     "value": "Brixan H. Dormarsh",
+     "given": "Brixan",
+     "initial": "H",
+     "surname": "Dormarsh",
+     "expect": "present"
+    },
+    {
+     "id": "c05.author.2",
+     "kind": "author",
+     "value": "Nerkia E. Biorneth",
+     "given": "Nerkia",
+     "initial": "E",
+     "surname": "Biorneth",
+     "expect": "present"
+    },
+    {
+     "id": "c05.date.1",
+     "kind": "date",
+     "value": "27 April 2020",
+     "iso": "2020-04-27",
+     "expect": "present"
+    },
+    {
+     "id": "c05.code.1",
+     "kind": "code",
+     "value": "fouk_window_ms = 7902",
+     "expect": "present"
+    },
+    {
+     "id": "c05.code.2",
+     "kind": "code",
+     "value": "MAX_FULD_DEPTH = 8382",
+     "expect": "present"
+    },
+    {
+     "id": "c05.code.3",
+     "kind": "code",
+     "value": "def fouk_normalize(signal, floor=0.0785):",
+     "expect": "present"
+    },
+    {
+     "id": "c05.code.4",
+     "kind": "code",
+     "value": "    return (signal - floor) * 204.7",
+     "expect": "present"
+    },
+    {
+     "id": "c05.number.1",
+     "kind": "number",
+     "value": "627.7",
+     "unit": "mg/L",
+     "label": "Control / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "c05.number.2",
+     "kind": "number",
+     "value": "484.1",
+     "unit": "kPa",
+     "label": "Control / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "c05.number.3",
+     "kind": "number",
+     "value": "820.7",
+     "unit": "mg/L",
+     "label": "Low dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "c05.number.4",
+     "kind": "number",
+     "value": "940.3",
+     "unit": "kPa",
+     "label": "Low dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "c05.number.5",
+     "kind": "number",
+     "value": "950.8",
+     "unit": "mg/L",
+     "label": "Mid dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "c05.number.6",
+     "kind": "number",
+     "value": "197.8",
+     "unit": "kPa",
+     "label": "Mid dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "c05.number.7",
+     "kind": "number",
+     "value": "931.4",
+     "unit": "mg/L",
+     "label": "High dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "c05.number.8",
+     "kind": "number",
+     "value": "920.2",
+     "unit": "kPa",
+     "label": "High dose / Pressure",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "type": "code",
+   "path": "/p/c06.html",
+   "facts": [
+    {
+     "id": "c06.title.1",
+     "kind": "title",
+     "value": "Episodic signal attenuation in karst spring outlets: a replicated plot trial",
+     "expect": "present"
+    },
+    {
+     "id": "c06.author.1",
+     "kind": "author",
+     "value": "Duarkel N. Joushholm",
+     "given": "Duarkel",
+     "initial": "N",
+     "surname": "Joushholm",
+     "expect": "present"
+    },
+    {
+     "id": "c06.author.2",
+     "kind": "author",
+     "value": "Trulman W. Nilard",
+     "given": "Trulman",
+     "initial": "W",
+     "surname": "Nilard",
+     "expect": "present"
+    },
+    {
+     "id": "c06.date.1",
+     "kind": "date",
+     "value": "4 December 2025",
+     "iso": "2025-12-04",
+     "expect": "present"
+    },
+    {
+     "id": "c06.code.1",
+     "kind": "code",
+     "value": "hush_window_ms = 7061",
+     "expect": "present"
+    },
+    {
+     "id": "c06.code.2",
+     "kind": "code",
+     "value": "MAX_GREILM_DEPTH = 5611",
+     "expect": "present"
+    },
+    {
+     "id": "c06.code.3",
+     "kind": "code",
+     "value": "def hush_normalize(signal, floor=0.0683):",
+     "expect": "present"
+    },
+    {
+     "id": "c06.code.4",
+     "kind": "code",
+     "value": "    return (signal - floor) * 405.5",
+     "expect": "present"
+    },
+    {
+     "id": "c06.number.1",
+     "kind": "number",
+     "value": "113.9",
+     "unit": "mg/L",
+     "label": "Control / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "c06.number.2",
+     "kind": "number",
+     "value": "258.7",
+     "unit": "kPa",
+     "label": "Control / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "c06.number.3",
+     "kind": "number",
+     "value": "874.5",
+     "unit": "mg/L",
+     "label": "Low dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "c06.number.4",
+     "kind": "number",
+     "value": "277.5",
+     "unit": "kPa",
+     "label": "Low dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "c06.number.5",
+     "kind": "number",
+     "value": "416.7",
+     "unit": "mg/L",
+     "label": "Mid dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "c06.number.6",
+     "kind": "number",
+     "value": "624.1",
+     "unit": "kPa",
+     "label": "Mid dose / Pressure",
+     "expect": "present"
+    },
+    {
+     "id": "c06.number.7",
+     "kind": "number",
+     "value": "769.6",
+     "unit": "mg/L",
+     "label": "High dose / Yield",
+     "expect": "present"
+    },
+    {
+     "id": "c06.number.8",
+     "kind": "number",
+     "value": "887.3",
+     "unit": "kPa",
+     "label": "High dose / Pressure",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "d01",
+   "type": "js",
+   "path": "/p/d01.html",
+   "facts": [
+    {
+     "id": "d01.title.1",
+     "kind": "title",
+     "value": "Transient ion exchange in upland peat cores: results from buried sensors",
+     "expect": "absent"
+    },
+    {
+     "id": "d01.author.1",
+     "kind": "author",
+     "value": "Zhyndyn L. Skionmarsh",
+     "given": "Zhyndyn",
+     "initial": "L",
+     "surname": "Skionmarsh",
+     "expect": "absent"
+    },
+    {
+     "id": "d01.author.2",
+     "kind": "author",
+     "value": "Leilda K. Dykbek",
+     "given": "Leilda",
+     "initial": "K",
+     "surname": "Dykbek",
+     "expect": "absent"
+    },
+    {
+     "id": "d01.author.3",
+     "kind": "author",
+     "value": "Wilyn C. Tornholm",
+     "given": "Wilyn",
+     "initial": "C",
+     "surname": "Tornholm",
+     "expect": "absent"
+    },
+    {
+     "id": "d01.author.4",
+     "kind": "author",
+     "value": "Vynde A. Dikbek",
+     "given": "Vynde",
+     "initial": "A",
+     "surname": "Dikbek",
+     "expect": "absent"
+    },
+    {
+     "id": "d01.author.5",
+     "kind": "author",
+     "value": "Boulme S. Naemenko",
+     "given": "Boulme",
+     "initial": "S",
+     "surname": "Naemenko",
+     "expect": "absent"
+    },
+    {
+     "id": "d01.date.1",
+     "kind": "date",
+     "value": "4 August 2023",
+     "iso": "2023-08-04",
+     "expect": "absent"
+    },
+    {
+     "id": "d01.number.1",
+     "kind": "number",
+     "value": "18.2",
+     "unit": "%",
+     "label": "Lag interval",
+     "expect": "absent"
+    },
+    {
+     "id": "d01.number.2",
+     "kind": "number",
+     "value": "476.8",
+     "unit": "kPa",
+     "label": "Core depth",
+     "expect": "absent"
+    },
+    {
+     "id": "d01.number.3",
+     "kind": "number",
+     "value": "54.2",
+     "unit": "%",
+     "label": "Baseline drift",
+     "expect": "absent"
+    }
+   ],
+   "noscript": true
+  },
+  {
+   "id": "d02",
+   "type": "js",
+   "path": "/p/d02.html",
+   "facts": [
+    {
+     "id": "d02.title.1",
+     "kind": "title",
+     "value": "Coupled phase drift in alpine scree slopes: evidence from paired transects",
+     "expect": "absent"
+    },
+    {
+     "id": "d02.author.1",
+     "kind": "author",
+     "value": "Hulmus R. Leithwikk",
+     "given": "Hulmus",
+     "initial": "R",
+     "surname": "Leithwikk",
+     "expect": "absent"
+    },
+    {
+     "id": "d02.author.2",
+     "kind": "author",
+     "value": "Noshia F. Laemwick",
+     "given": "Noshia",
+     "initial": "F",
+     "surname": "Laemwick",
+     "expect": "absent"
+    },
+    {
+     "id": "d02.author.3",
+     "kind": "author",
+     "value": "Sysis D. Leithwick",
+     "given": "Sysis",
+     "initial": "D",
+     "surname": "Leithwick",
+     "expect": "absent"
+    },
+    {
+     "id": "d02.author.4",
+     "kind": "author",
+     "value": "Jeirno C. Kaekenko",
+     "given": "Jeirno",
+     "initial": "C",
+     "surname": "Kaekenko",
+     "expect": "absent"
+    },
+    {
+     "id": "d02.author.5",
+     "kind": "author",
+     "value": "Dounus A. Graernoque",
+     "given": "Dounus",
+     "initial": "A",
+     "surname": "Graernoque",
+     "expect": "absent"
+    },
+    {
+     "id": "d02.date.1",
+     "kind": "date",
+     "value": "7 November 2020",
+     "iso": "2020-11-07",
+     "expect": "absent"
+    },
+    {
+     "id": "d02.number.1",
+     "kind": "number",
+     "value": "0.0969",
+     "unit": "",
+     "label": "Peak response",
+     "expect": "absent"
+    },
+    {
+     "id": "d02.number.2",
+     "kind": "number",
+     "value": "425.8",
+     "unit": "kPa",
+     "label": "Residual variance",
+     "expect": "absent"
+    },
+    {
+     "id": "d02.number.3",
+     "kind": "number",
+     "value": "45.1",
+     "unit": "%",
+     "label": "Saturation point",
+     "expect": "absent"
+    }
+   ],
+   "noscript": false
+  },
+  {
+   "id": "d03",
+   "type": "js",
+   "path": "/p/d03.html",
+   "facts": [
+    {
+     "id": "d03.title.1",
+     "kind": "title",
+     "value": "Stratified phase drift in glacial outwash fans: a replicated plot trial",
+     "expect": "absent"
+    },
+    {
+     "id": "d03.author.1",
+     "kind": "author",
+     "value": "Gyshan B. Juandsdro",
+     "given": "Gyshan",
+     "initial": "B",
+     "surname": "Juandsdro",
+     "expect": "absent"
+    },
+    {
+     "id": "d03.author.2",
+     "kind": "author",
+     "value": "Zhushan E. Greilmmarsh",
+     "given": "Zhushan",
+     "initial": "E",
+     "surname": "Greilmmarsh",
+     "expect": "absent"
+    },
+    {
+     "id": "d03.author.3",
+     "kind": "author",
+     "value": "Pyvyn R. Quousenko",
+     "given": "Pyvyn",
+     "initial": "R",
+     "surname": "Quousenko",
+     "expect": "absent"
+    },
+    {
+     "id": "d03.author.4",
+     "kind": "author",
+     "value": "Gestis S. Vlythholm",
+     "given": "Gestis",
+     "initial": "S",
+     "surname": "Vlythholm",
+     "expect": "absent"
+    },
+    {
+     "id": "d03.author.5",
+     "kind": "author",
+     "value": "Driornia R. Juandstro",
+     "given": "Driornia",
+     "initial": "R",
+     "surname": "Juandstro",
+     "expect": "absent"
+    },
+    {
+     "id": "d03.date.1",
+     "kind": "date",
+     "value": "25 July 2025",
+     "iso": "2025-07-25",
+     "expect": "absent"
+    },
+    {
+     "id": "d03.number.1",
+     "kind": "number",
+     "value": "66.5",
+     "unit": "%",
+     "label": "Peak response",
+     "expect": "absent"
+    },
+    {
+     "id": "d03.number.2",
+     "kind": "number",
+     "value": "45,814",
+     "unit": "specimens",
+     "label": "Sample size",
+     "expect": "absent"
+    },
+    {
+     "id": "d03.number.3",
+     "kind": "number",
+     "value": "46.4",
+     "unit": "%",
+     "label": "Baseline drift",
+     "expect": "absent"
+    }
+   ],
+   "noscript": true
+  },
+  {
+   "id": "d04",
+   "type": "js",
+   "path": "/p/d04.html",
+   "facts": [
+    {
+     "id": "d04.title.1",
+     "kind": "title",
+     "value": "Seasonal shear banding in karst spring outlets: a controlled flume experiment",
+     "expect": "absent"
+    },
+    {
+     "id": "d04.author.1",
+     "kind": "author",
+     "value": "Wive P. Fyshdahl",
+     "given": "Wive",
+     "initial": "P",
+     "surname": "Fyshdahl",
+     "expect": "absent"
+    },
+    {
+     "id": "d04.author.2",
+     "kind": "author",
+     "value": "Fysto F. Luavard",
+     "given": "Fysto",
+     "initial": "F",
+     "surname": "Luavard",
+     "expect": "absent"
+    },
+    {
+     "id": "d04.author.3",
+     "kind": "author",
+     "value": "Bistia N. Piosucci",
+     "given": "Bistia",
+     "initial": "N",
+     "surname": "Piosucci",
+     "expect": "absent"
+    },
+    {
+     "id": "d04.author.4",
+     "kind": "author",
+     "value": "Grourkus F. Paenenco",
+     "given": "Grourkus",
+     "initial": "F",
+     "surname": "Paenenco",
+     "expect": "absent"
+    },
+    {
+     "id": "d04.author.5",
+     "kind": "author",
+     "value": "Niothan R. Paenenko",
+     "given": "Niothan",
+     "initial": "R",
+     "surname": "Paenenko",
+     "expect": "absent"
+    },
+    {
+     "id": "d04.date.1",
+     "kind": "date",
+     "value": "6 February 2019",
+     "iso": "2019-02-06",
+     "expect": "absent"
+    },
+    {
+     "id": "d04.number.1",
+     "kind": "number",
+     "value": "0.0891",
+     "unit": "",
+     "label": "Core depth",
+     "expect": "absent"
+    },
+    {
+     "id": "d04.number.2",
+     "kind": "number",
+     "value": "72,520",
+     "unit": "transects",
+     "label": "Sample size",
+     "expect": "absent"
+    },
+    {
+     "id": "d04.number.3",
+     "kind": "number",
+     "value": "0.0715",
+     "unit": "",
+     "label": "Peak response",
+     "expect": "absent"
+    }
+   ],
+   "noscript": false
+  },
+  {
+   "id": "d05",
+   "type": "js",
+   "path": "/p/d05.html",
+   "facts": [
+    {
+     "id": "d05.title.1",
+     "kind": "title",
+     "value": "Anomalous fog deposition in brackish estuary margins: results from buried sensors",
+     "expect": "absent"
+    },
+    {
+     "id": "d05.author.1",
+     "kind": "author",
+     "value": "Quuvia L. Daerimba",
+     "given": "Quuvia",
+     "initial": "L",
+     "surname": "Daerimba",
+     "expect": "absent"
+    },
+    {
+     "id": "d05.author.2",
+     "kind": "author",
+     "value": "Trirnel A. Zeilmmarsh",
+     "given": "Trirnel",
+     "initial": "A",
+     "surname": "Zeilmmarsh",
+     "expect": "absent"
+    },
+    {
+     "id": "d05.author.3",
+     "kind": "author",
+     "value": "Drilman M. Grelmstro",
+     "given": "Drilman",
+     "initial": "M",
+     "surname": "Grelmstro",
+     "expect": "absent"
+    },
+    {
+     "id": "d05.author.4",
+     "kind": "author",
+     "value": "Riondan C. Trithmarzh",
+     "given": "Riondan",
+     "initial": "C",
+     "surname": "Trithmarzh",
+     "expect": "absent"
+    },
+    {
+     "id": "d05.author.5",
+     "kind": "author",
+     "value": "Seikan D. Trithmarsh",
+     "given": "Seikan",
+     "initial": "D",
+     "surname": "Trithmarsh",
+     "expect": "absent"
+    },
+    {
+     "id": "d05.date.1",
+     "kind": "date",
+     "value": "18 September 2024",
+     "iso": "2024-09-18",
+     "expect": "absent"
+    },
+    {
+     "id": "d05.number.1",
+     "kind": "number",
+     "value": "0.0088",
+     "unit": "",
+     "label": "Baseline drift",
+     "expect": "absent"
+    },
+    {
+     "id": "d05.number.2",
+     "kind": "number",
+     "value": "0.0735",
+     "unit": "",
+     "label": "Core depth",
+     "expect": "absent"
+    },
+    {
+     "id": "d05.number.3",
+     "kind": "number",
+     "value": "593.3",
+     "unit": "kJ/mol",
+     "label": "Median offset",
+     "expect": "absent"
+    }
+   ],
+   "noscript": true
+  },
+  {
+   "id": "d06",
+   "type": "js",
+   "path": "/p/d06.html",
+   "facts": [
+    {
+     "id": "d06.title.1",
+     "kind": "title",
+     "value": "Transient ion exchange in alpine scree slopes: a replicated plot trial",
+     "expect": "absent"
+    },
+    {
+     "id": "d06.author.1",
+     "kind": "author",
+     "value": "Quuaxe G. Skaerkanter",
+     "given": "Quuaxe",
+     "initial": "G",
+     "surname": "Skaerkanter",
+     "expect": "absent"
+    },
+    {
+     "id": "d06.author.2",
+     "kind": "author",
+     "value": "Juava V. Skaerkander",
+     "given": "Juava",
+     "initial": "V",
+     "surname": "Skaerkander",
+     "expect": "absent"
+    },
+    {
+     "id": "d06.author.3",
+     "kind": "author",
+     "value": "Ziolia W. Jeleth",
+     "given": "Ziolia",
+     "initial": "W",
+     "surname": "Jeleth",
+     "expect": "absent"
+    },
+    {
+     "id": "d06.author.4",
+     "kind": "author",
+     "value": "Lovia P. Grarndahl",
+     "given": "Lovia",
+     "initial": "P",
+     "surname": "Grarndahl",
+     "expect": "absent"
+    },
+    {
+     "id": "d06.author.5",
+     "kind": "author",
+     "value": "Truasan V. Dondostra",
+     "given": "Truasan",
+     "initial": "V",
+     "surname": "Dondostra",
+     "expect": "absent"
+    },
+    {
+     "id": "d06.date.1",
+     "kind": "date",
+     "value": "27 March 2022",
+     "iso": "2022-03-27",
+     "expect": "absent"
+    },
+    {
+     "id": "d06.number.1",
+     "kind": "number",
+     "value": "462.1",
+     "unit": "Hz",
+     "label": "Detection threshold",
+     "expect": "absent"
+    },
+    {
+     "id": "d06.number.2",
+     "kind": "number",
+     "value": "977.3",
+     "unit": "kPa",
+     "label": "Mean recovery",
+     "expect": "absent"
+    },
+    {
+     "id": "d06.number.3",
+     "kind": "number",
+     "value": "0.0041",
+     "unit": "",
+     "label": "Signal floor",
+     "expect": "absent"
+    }
+   ],
+   "noscript": false
+  },
+  {
+   "id": "e01",
+   "type": "paywall",
+   "path": "/p/e01.html",
+   "facts": [
+    {
+     "id": "e01.title.1",
+     "kind": "title",
+     "value": "Transient signal attenuation in brackish estuary margins: evidence from paired transects",
+     "expect": "present"
+    },
+    {
+     "id": "e01.journal.1",
+     "kind": "journal",
+     "value": "Transactions of Aeolian Rheology",
+     "expect": "present"
+    }
+   ],
+   "absent_kinds": [
+    "author",
+    "date",
+    "doi",
+    "number"
+   ]
+  },
+  {
+   "id": "e02",
+   "type": "paywall",
+   "path": "/p/e02.html",
+   "facts": [
+    {
+     "id": "e02.title.1",
+     "kind": "title",
+     "value": "Transient shear banding in tidal marsh creeks: results from buried sensors",
+     "expect": "present"
+    },
+    {
+     "id": "e02.journal.1",
+     "kind": "journal",
+     "value": "Journal of Riparian Acoustics",
+     "expect": "present"
+    }
+   ],
+   "absent_kinds": [
+    "author",
+    "date",
+    "doi",
+    "number"
+   ]
+  },
+  {
+   "id": "e03",
+   "type": "paywall",
+   "path": "/p/e03.html",
+   "facts": [
+    {
+     "id": "e03.title.1",
+     "kind": "title",
+     "value": "Coupled shear banding in karst spring outlets: evidence from paired transects",
+     "expect": "present"
+    },
+    {
+     "id": "e03.journal.1",
+     "kind": "journal",
+     "value": "Journal of Karstic Rheology",
+     "expect": "present"
+    }
+   ],
+   "absent_kinds": [
+    "author",
+    "date",
+    "doi",
+    "number"
+   ]
+  },
+  {
+   "id": "e04",
+   "type": "paywall",
+   "path": "/p/e04.html",
+   "facts": [
+    {
+     "id": "e04.title.1",
+     "kind": "title",
+     "value": "Stratified fog deposition in brackish estuary margins: a multi-year field study",
+     "expect": "present"
+    },
+    {
+     "id": "e04.journal.1",
+     "kind": "journal",
+     "value": "Transactions of Karstic Rheology",
+     "expect": "present"
+    }
+   ],
+   "absent_kinds": [
+    "author",
+    "date",
+    "doi",
+    "number"
+   ]
+  },
+  {
+   "id": "e05",
+   "type": "paywall",
+   "path": "/p/e05.html",
+   "facts": [
+    {
+     "id": "e05.title.1",
+     "kind": "title",
+     "value": "Anomalous fog deposition in upland peat cores: a replicated plot trial",
+     "expect": "present"
+    },
+    {
+     "id": "e05.journal.1",
+     "kind": "journal",
+     "value": "Bulletin of Boreal Photonics",
+     "expect": "present"
+    }
+   ],
+   "absent_kinds": [
+    "author",
+    "date",
+    "doi",
+    "number"
+   ]
+  },
+  {
+   "id": "e06",
+   "type": "paywall",
+   "path": "/p/e06.html",
+   "facts": [
+    {
+     "id": "e06.title.1",
+     "kind": "title",
+     "value": "Stratified fog deposition in upland peat cores: a replicated plot trial",
+     "expect": "present"
+    },
+    {
+     "id": "e06.journal.1",
+     "kind": "journal",
+     "value": "Bulletin of Boreal Rheology",
+     "expect": "present"
+    }
+   ],
+   "absent_kinds": [
+    "author",
+    "date",
+    "doi",
+    "number"
+   ]
+  },
+  {
+   "id": "f01",
+   "type": "quote",
+   "path": "/p/f01.html",
+   "facts": [
+    {
+     "id": "f01.title.1",
+     "kind": "title",
+     "value": "Latent pore collapse in coastal dune slacks: results from buried sensors",
+     "expect": "present"
+    },
+    {
+     "id": "f01.author.1",
+     "kind": "author",
+     "value": "Vykia V. Stouthbek",
+     "given": "Vykia",
+     "initial": "V",
+     "surname": "Stouthbek",
+     "expect": "present"
+    },
+    {
+     "id": "f01.speaker.1",
+     "kind": "speaker",
+     "value": "Drivis S. Hakwick",
+     "given": "Drivis",
+     "initial": "S",
+     "surname": "Hakwick",
+     "expect": "present"
+    },
+    {
+     "id": "f01.date.1",
+     "kind": "date",
+     "value": "26 July 2023",
+     "iso": "2023-07-26",
+     "expect": "present"
+    },
+    {
+     "id": "f01.number.1",
+     "kind": "number",
+     "value": "0.0485",
+     "unit": "",
+     "label": "Lag interval",
+     "expect": "present"
+    },
+    {
+     "id": "f01.number.2",
+     "kind": "number",
+     "value": "910.2",
+     "unit": "nm",
+     "label": "Mean recovery",
+     "expect": "present"
+    },
+    {
+     "id": "f01.number.3",
+     "kind": "number",
+     "value": "0.0115",
+     "unit": "",
+     "label": "Signal floor",
+     "expect": "present"
+    },
+    {
+     "id": "f01.quote.1",
+     "kind": "quote",
+     "value": "We expected the layer to stabilise within the first survey, but it held steady long after the sediment had collapsed. What surprised the team was not the current itself but how quietly the reading shifted around it.",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "f02",
+   "type": "quote",
+   "path": "/p/f02.html",
+   "facts": [
+    {
+     "id": "f02.title.1",
+     "kind": "title",
+     "value": "Marginal pore collapse in karst spring outlets: a multi-year field study",
+     "expect": "present"
+    },
+    {
+     "id": "f02.author.1",
+     "kind": "author",
+     "value": "Vlindan R. Stiomdahl",
+     "given": "Vlindan",
+     "initial": "R",
+     "surname": "Stiomdahl",
+     "expect": "present"
+    },
+    {
+     "id": "f02.speaker.1",
+     "kind": "speaker",
+     "value": "Truakan J. Hyrez",
+     "given": "Truakan",
+     "initial": "J",
+     "surname": "Hyrez",
+     "expect": "present"
+    },
+    {
+     "id": "f02.date.1",
+     "kind": "date",
+     "value": "18 September 2024",
+     "iso": "2024-09-18",
+     "expect": "present"
+    },
+    {
+     "id": "f02.number.1",
+     "kind": "number",
+     "value": "33.5",
+     "unit": "%",
+     "label": "Signal floor",
+     "expect": "present"
+    },
+    {
+     "id": "f02.number.2",
+     "kind": "number",
+     "value": "866.9",
+     "unit": "mg/L",
+     "label": "Residual variance",
+     "expect": "present"
+    },
+    {
+     "id": "f02.number.3",
+     "kind": "number",
+     "value": "0.0904",
+     "unit": "",
+     "label": "Saturation point",
+     "expect": "present"
+    },
+    {
+     "id": "f02.quote.1",
+     "kind": "quote",
+     "value": "We expected the margin to recover within the first cycle, but it held steady long after the sediment had settled. Nobody in the field had planned for a persistent boundary, and the instruments were never built to follow one.",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "f03",
+   "type": "quote",
+   "path": "/p/f03.html",
+   "facts": [
+    {
+     "id": "f03.title.1",
+     "kind": "title",
+     "value": "Seasonal fog deposition in coastal dune slacks: a controlled flume experiment",
+     "expect": "present"
+    },
+    {
+     "id": "f03.author.1",
+     "kind": "author",
+     "value": "Skasha S. Kuxmarsh",
+     "given": "Skasha",
+     "initial": "S",
+     "surname": "Kuxmarsh",
+     "expect": "present"
+    },
+    {
+     "id": "f03.speaker.1",
+     "kind": "speaker",
+     "value": "Tiovyn F. Thurnmarsh",
+     "given": "Tiovyn",
+     "initial": "F",
+     "surname": "Thurnmarsh",
+     "expect": "present"
+    },
+    {
+     "id": "f03.date.1",
+     "kind": "date",
+     "value": "21 July 2025",
+     "iso": "2025-07-21",
+     "expect": "present"
+    },
+    {
+     "id": "f03.number.1",
+     "kind": "number",
+     "value": "43.1",
+     "unit": "%",
+     "label": "Signal floor",
+     "expect": "present"
+    },
+    {
+     "id": "f03.number.2",
+     "kind": "number",
+     "value": "39.8",
+     "unit": "%",
+     "label": "Baseline drift",
+     "expect": "present"
+    },
+    {
+     "id": "f03.number.3",
+     "kind": "number",
+     "value": "17.5",
+     "unit": "%",
+     "label": "Saturation point",
+     "expect": "present"
+    },
+    {
+     "id": "f03.quote.1",
+     "kind": "quote",
+     "value": "Nobody in the field had planned for a silent layer, and the instruments were never built to follow one. We expected the layer to recover within the first cycle, but it held steady long after the sediment had settled. I would rather report a delayed pattern honestly than pretend the layer behaved the way the proposal said it would.",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "f04",
+   "type": "quote",
+   "path": "/p/f04.html",
+   "facts": [
+    {
+     "id": "f04.title.1",
+     "kind": "title",
+     "value": "Nonlinear signal attenuation in boreal lake beds: a controlled flume experiment",
+     "expect": "present"
+    },
+    {
+     "id": "f04.author.1",
+     "kind": "author",
+     "value": "Sunyn E. Thaemander",
+     "given": "Sunyn",
+     "initial": "E",
+     "surname": "Thaemander",
+     "expect": "present"
+    },
+    {
+     "id": "f04.speaker.1",
+     "kind": "speaker",
+     "value": "Wyshel C. Zevwick",
+     "given": "Wyshel",
+     "initial": "C",
+     "surname": "Zevwick",
+     "expect": "present"
+    },
+    {
+     "id": "f04.date.1",
+     "kind": "date",
+     "value": "3 May 2019",
+     "iso": "2019-05-03",
+     "expect": "present"
+    },
+    {
+     "id": "f04.number.1",
+     "kind": "number",
+     "value": "479.4",
+     "unit": "mg/L",
+     "label": "Median offset",
+     "expect": "present"
+    },
+    {
+     "id": "f04.number.2",
+     "kind": "number",
+     "value": "74.6",
+     "unit": "%",
+     "label": "Saturation point",
+     "expect": "present"
+    },
+    {
+     "id": "f04.number.3",
+     "kind": "number",
+     "value": "28.2",
+     "unit": "%",
+     "label": "Mean recovery",
+     "expect": "present"
+    },
+    {
+     "id": "f04.quote.1",
+     "kind": "quote",
+     "value": "We expected the baseline to stabilise within the first winter, but it held steady long after the sediment had recovered. What surprised the team was not the layer itself but how quietly the signal faded around it. The persistent layer is the part I would ask other groups to check before they trust our sediment.",
+     "expect": "present"
+    }
+   ]
+  },
+  {
+   "id": "f05",
+   "type": "quote",
+   "path": "/p/f05.html",
+   "facts": [
+    {
+     "id": "f05.title.1",
+     "kind": "title",
+     "value": "Residual thermal lag in upland peat cores: a controlled flume experiment",
+     "expect": "present"
+    },
+    {
+     "id": "f05.author.1",
+     "kind": "author",
+     "value": "Kondo L. Briximba",
+     "given": "Kondo",
+     "initial": "L",
+     "surname": "Briximba",
+     "expect": "present"
+    },
+    {
+     "id": "f05.speaker.1",
+     "kind": "speaker",
+     "value": "Quothis M. Zhernstro",
+     "given": "Quothis",
+     "initial": "M",
+     "surname": "Zhernstro",
+     "expect": "present"
+    },
+    {
+     "id": "f05.date.1",
+     "kind": "date",
+     "value": "14 August 2022",
+     "iso": "2022-08-14",
+     "expect": "present"
+    },
+    {
+     "id": "f05.number.1",
+     "kind": "number",
+     "value": "70.4",
+     "unit": "%",
+     "label": "Median offset",
+     "expect": "present"
+    },
+    {
+     "id": "f05.number.2",
+     "kind": "number",
+     "value": "71,790",
+     "unit": "samples",
+     "label": "Sample size",
+     "expect": "present"
+    },
+    {
+     "id": "f05.number.3",
+     "kind": "number",
+     "value": "769.1",
+     "unit": "Hz",
+     "label": "Baseline drift",
+     "expect": "present"
+    },
+    {
+     "id": "f05.quote.1",
+     "kind": "quote",
+     "value": "The stubborn sediment is the part I would ask other groups to check before they trust our layer. Nobody in the field had planned for a delayed reading, and the instruments were never built to follow one. I would rather report a uneven current honestly than pretend the layer behaved the way the proposal said it would.",
+     "expect": "present"
+    }
+   ]
+  }
+ ]
+}

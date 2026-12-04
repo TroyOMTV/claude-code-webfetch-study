@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Coupled fog deposition in karst spring outlets: a replicated plot trial</title></head>
+<body>
+<header><nav><a href="/">Home</a> <a href="/browse">Browse</a> <a href="/about">About</a></nav></header>
+<main>
+<article><h1>Coupled fog deposition in karst spring outlets: a replicated plot trial</h1>
+<p>By Rondyn K. Flexbek and Thuaxa T. Heshenko</p>
+<p>Published: 2 December 2023</p>
+<p>The processing settings used for every run are listed below.</p>
+<pre><code class="language-python">flys_window_ms = 4585
+MAX_TEIRN_DEPTH = 7239</code></pre>
+<p>Each reading is rescaled before it is stored.</p>
+<pre><code class="language-python">def flys_normalize(signal, floor=0.0478):
+    return (signal - floor) * 651.9</code></pre>
+<h2>Results</h2>
+<table><caption>Results by treatment group</caption><thead><tr><th>Group</th><th>Yield (mg/L)</th><th>Pressure (kPa)</th></tr></thead><tbody><tr><th>Control</th><td>484.2</td><td>472.7</td></tr><tr><th>Low dose</th><td>767.9</td><td>487.3</td></tr><tr><th>Mid dose</th><td>988.9</td><td>881.4</td></tr><tr><th>High dose</th><td>398.8</td><td>995.3</td></tr></tbody></table></article>
+</main>
+<footer><p>Content on this site is provided for research purposes.</p></footer>
+</body></html>

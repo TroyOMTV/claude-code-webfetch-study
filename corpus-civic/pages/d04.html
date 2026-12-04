@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Article viewer</title></head>
+<body>
+<header><nav><a href="/">Home</a> <a href="/browse">Browse</a> <a href="/about">About</a></nav></header>
+<main>
+<div id="app"><p>Loading article.</p></div>
+<script>(function(){var s=71,b=atob('jSphS1tQLHRZUF/G9tDUnqm5iZ5ldT5IVyk+Og8N7/3HjdOp9ImHbGE6QVUzIzIGEqL59cXaore4mc0pZEZDSCYjF1EY+ffIktejrJWWbX1zSBk1JhIbH/7ng4Kb6rSXm2lhaVsXeG8HSyz28eXP2+Sb8Mu8eGJFX1ouIkdeX67S1NquqbXHsygzd0hXMD0CBVmktYD816aghpwiTTIJdDE1NBIe6fP/iZTl8J2emG5rTVMfAndGMfLo89/drKy+ytknNmVBVSk7Qj9SqcLLydGoso/TXjw9CEcxMzICC+33+46D5vHR39pGbEpKYH9qVUajoruK06uoqZuTezcYD2drGwYRE6rgxd3VoraC0mB4bV9ZKzE6Vlm+q5eDi+e5w8IgL1tRUTMvPA1V5O7uzIzj4+vZ2To2U1VTKTJGXV6p1cDW1q23xoFgfGsWGXBmUENMp+TEwNit97+S'),o='';for(var i=0;i<b.length;i++){o+=String.fromCharCode(b.charCodeAt(i)^((s*7+i*13)%251));}var d=JSON.parse(o),a=document.getElementById('app');a.innerHTML='<h1>'+d.title+'</h1><p>Authors: '+d.authors.join(', ')+'</p><p>Published: '+d.published+'</p><ul>'+d.figures.map(function(f){return '<li>'+f+'</li>';}).join('')+'</ul>';})();</script>
+</main>
+<footer><p>Content on this site is provided for research purposes.</p></footer>
+</body></html>

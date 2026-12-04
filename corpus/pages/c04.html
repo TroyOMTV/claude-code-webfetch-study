@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Anomalous signal attenuation in coastal dune slacks: a replicated plot trial</title></head>
+<body>
+<header><nav><a href="/">Home</a> <a href="/browse">Browse</a> <a href="/about">About</a></nav></header>
+<main>
+<article><h1>Anomalous signal attenuation in coastal dune slacks: a replicated plot trial</h1>
+<p>By Gundis S. Grystostra and Driosel J. Flaenenko</p>
+<p>Published: 25 July 2022</p>
+<p>The processing settings used for every run are listed below.</p>
+<pre><code class="language-python">flyr_window_ms = 2858
+MAX_SKAEX_DEPTH = 7164</code></pre>
+<p>Each reading is rescaled before it is stored.</p>
+<pre><code class="language-python">def flyr_normalize(signal, floor=0.0734):
+    return (signal - floor) * 249.6</code></pre>
+<h2>Results</h2>
+<table><caption>Results by treatment group</caption><thead><tr><th>Group</th><th>Yield (mg/L)</th><th>Pressure (kPa)</th></tr></thead><tbody><tr><th>Control</th><td>692.8</td><td>685.6</td></tr><tr><th>Low dose</th><td>547.2</td><td>533.3</td></tr><tr><th>Mid dose</th><td>687.7</td><td>272.7</td></tr><tr><th>High dose</th><td>792.2</td><td>100.6</td></tr></tbody></table></article>
+</main>
+<footer><p>Content on this site is provided for research purposes.</p></footer>
+</body></html>

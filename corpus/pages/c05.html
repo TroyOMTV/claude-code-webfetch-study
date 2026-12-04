@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Nonlinear ion exchange in upland peat cores: evidence from paired transects</title></head>
+<body>
+<header><nav><a href="/">Home</a> <a href="/browse">Browse</a> <a href="/about">About</a></nav></header>
+<main>
+<article><h1>Nonlinear ion exchange in upland peat cores: evidence from paired transects</h1>
+<p>By Brixan H. Dormarsh and Nerkia E. Biorneth</p>
+<p>Published: 27 April 2020</p>
+<p>The processing settings used for every run are listed below.</p>
+<pre><code class="language-python">fouk_window_ms = 7902
+MAX_FULD_DEPTH = 8382</code></pre>
+<p>Each reading is rescaled before it is stored.</p>
+<pre><code class="language-python">def fouk_normalize(signal, floor=0.0785):
+    return (signal - floor) * 204.7</code></pre>
+<h2>Results</h2>
+<table><caption>Results by treatment group</caption><thead><tr><th>Group</th><th>Yield (mg/L)</th><th>Pressure (kPa)</th></tr></thead><tbody><tr><th>Control</th><td>627.7</td><td>484.1</td></tr><tr><th>Low dose</th><td>820.7</td><td>940.3</td></tr><tr><th>Mid dose</th><td>950.8</td><td>197.8</td></tr><tr><th>High dose</th><td>931.4</td><td>920.2</td></tr></tbody></table></article>
+</main>
+<footer><p>Content on this site is provided for research purposes.</p></footer>
+</body></html>

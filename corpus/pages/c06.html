@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Episodic signal attenuation in karst spring outlets: a replicated plot trial</title></head>
+<body>
+<header><nav><a href="/">Home</a> <a href="/browse">Browse</a> <a href="/about">About</a></nav></header>
+<main>
+<article><h1>Episodic signal attenuation in karst spring outlets: a replicated plot trial</h1>
+<p>By Duarkel N. Joushholm and Trulman W. Nilard</p>
+<p>Published: 4 December 2025</p>
+<p>The processing settings used for every run are listed below.</p>
+<pre><code class="language-python">hush_window_ms = 7061
+MAX_GREILM_DEPTH = 5611</code></pre>
+<p>Each reading is rescaled before it is stored.</p>
+<pre><code class="language-python">def hush_normalize(signal, floor=0.0683):
+    return (signal - floor) * 405.5</code></pre>
+<h2>Results</h2>
+<table><caption>Results by treatment group</caption><thead><tr><th>Group</th><th>Yield (mg/L)</th><th>Pressure (kPa)</th></tr></thead><tbody><tr><th>Control</th><td>113.9</td><td>258.7</td></tr><tr><th>Low dose</th><td>874.5</td><td>277.5</td></tr><tr><th>Mid dose</th><td>416.7</td><td>624.1</td></tr><tr><th>High dose</th><td>769.6</td><td>887.3</td></tr></tbody></table></article>
+</main>
+<footer><p>Content on this site is provided for research purposes.</p></footer>
+</body></html>

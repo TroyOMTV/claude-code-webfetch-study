@@ -119,3 +119,7 @@ You need Python 3, Claude Code, and a web server name with a dot in it that WebF
 The replay conditions in study 2 (`wft/run_bc.py`) need recordings of WebFetch's own model calls, which we do not publish because they contain Claude Code's internal instructions.
 
 In the published data the test server's host name is replaced with `pages.example.test`.
+
+## Licence
+
+MIT: see [LICENSE](LICENSE). You may reuse the code, data and reports, including commercially, as long as you keep the copyright notice and licence text.

@@ -2,9 +2,9 @@
 
 A measured study, December 2026.
 
-A Claude Code user reported that when they asked about a published paper, WebFetch came back with all five author names replaced. We set out to find out why, and whether it still happens. This repository holds the test code, the test pages, the cleaned results of every run, and the reports.
+In a [LinkedIn post](https://www.linkedin.com/posts/thebestestbryan_proof-claude-is-contaminating-data-thats-ugcPost-7533206585448431616-MLtv/), Bryan Carter described asking Claude (Opus 4.6) to add and check the citations in a book manuscript. A second review with another model found that one citation now had all five author names replaced. When he asked Claude to diagnose the failure, Claude told him the wrong names were what WebFetch had given it. His post argues that WebFetch's small reader model summarises pages heavily, without saying so, and that Claude passes the result on as fact.
 
-**Credit:** this study was prompted by [Bryan Carter's LinkedIn post](https://www.linkedin.com/posts/thebestestbryan_proof-claude-is-contaminating-data-thats-ugcPost-7533206585448431616-MLtv/). Thanks to Bryan for raising the problem.
+We set out to measure what actually happens, and whether it still does. This repository holds the test code, the test pages, the cleaned results of every run, and the reports. Thanks to Bryan for raising the problem and for documenting it.
 
 ## Short answer
 
@@ -15,6 +15,10 @@ There were two separate causes. One is fixed; the other is not.
 2. **Pages that do not show the authors (not fixed).** When a page hides the authors (for example a paywall landing page with only the title and journal), the main model often supplies them from its own memory. Usually it gets them right. Sometimes it names real researchers from the same field who did not write the paper. On current Claude Code, out of 100 citation requests each: **Opus 4.6 named a wrong author in 30, Opus 5 in 2, Opus 5.5 in 6.** Every one of those answers said the names came from memory or should be checked, but about a quarter said so only after giving the citation.
 
 **WebFetch's page reader did not invent the names.** WebFetch hands the page to a small model (Haiku) and passes its answer to the main model. None of the 126 wrong author names appears anywhere in what WebFetch returned. The invention happens in the main model, after the page has been read.
+
+That differs from what Claude told Bryan. We cannot see his session, so we cannot say what happened there. But in our runs, the case that looks like his (Opus 4.6, a paper whose page does not show the authors, real researchers from the same field named instead) came from the main model's memory every time, not from WebFetch. A model's own account of where a fact came from is not evidence of where it came from.
+
+Bryan is right that the reader summarises rather than passing the page on: it leaves out things nobody asked for, such as long quotations. And in older versions everything past the 100,000-character cut was dropped before the reader saw it, without the main model being told. On the details it was asked for, in our tests, the reader was exact.
 
 We reported both findings to Anthropic:
 - a comment with the long-page data on the open truncation issue, [anthropics/claude-code#95127](https://github.com/anthropics/claude-code/issues/95127#issuecomment-7424488914);

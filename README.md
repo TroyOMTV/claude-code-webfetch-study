@@ -4,6 +4,8 @@ A measured study, December 2026.
 
 A Claude Code user reported that when they asked about a published paper, WebFetch came back with all five author names replaced. We set out to find out why, and whether it still happens. This repository holds the test code, the test pages, the cleaned results of every run, and the reports.
 
+**Credit:** this study was prompted by [Bryan Carter's LinkedIn post](https://www.linkedin.com/posts/thebestestbryan_proof-claude-is-contaminating-data-thats-ugcPost-7533206585448431616-MLtv/). Thanks to Bryan for raising the problem.
+
 ## Short answer
 
 There were two separate causes. One is fixed; the other is not.
